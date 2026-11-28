@@ -49,7 +49,7 @@
     ]
   },
   "bridge": {
-    "note": "The cleanest preposition mirror in the whole batch: a memoria / de memoria, same noun, opposite particles, zero semantic drift. If the product had a logo entry for the preposition_differs tag, this is it.",
+    "note": "A clean preposition mirror: a memoria / de memoria, same noun, opposite particles, zero semantic drift.",
     "tags": [
       "preposition_differs",
       "interference_risk"
