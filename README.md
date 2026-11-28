@@ -94,6 +94,31 @@ node tools/build-landing.mjs --today --waitlist            # rebuild the site
 Card and image generators need font files, which are not in the repo (see
 `OPERATIONS.md`). Text, HTML, and validation work without them.
 
+## Getting work in front of reviewers
+
+```bash
+node tools/build-review-lists.mjs --simple --full    # every unapproved entry, one file per language
+node tools/build-candidate-triage.mjs                # sketched pairs, for "is this the real expression?"
+node tools/build-verify-sheet.mjs --authority "RAE (DLE)"   # Stage 2, one sitting per dictionary
+node tools/build-review-pdf.mjs reviewers/REVIEW-ES-ALL-UNAPPROVED.md
+```
+
+`reviewers/README.md` says which generated file goes to whom, and which must
+never be sent. Several cover overlapping sets of entries, so that table is
+worth reading before forwarding anything.
+
+`build-review-lists.mjs` takes `--simple` (strip sources, interference claims
+and drafting notes), and one of `--full` (every unapproved entry, sectioned by
+what the reviewer must do), `--ready`, `--pending`, `--clean` (only entries with
+no open question), or `--ids 0326,0313 --label "December slate"` for an ad-hoc
+cohort. `--check` reports which committed lists have gone stale.
+
+`build-review-pdf.mjs` renders a worklist for working through on paper — one
+entry never split across a page break, tick boxes, a write-in line. It is the
+only tool here that is not pure stdlib: it needs Playwright, which is
+deliberately not a repo dependency, so install it once globally with
+`npm install -g playwright && npx playwright install chromium`.
+
 ## Layout
 
 ```
@@ -115,6 +140,7 @@ CANDIDATES.md      sketched pairs not yet written up
 | `SCHEDULING.md` | how a date becomes an entry |
 | `HOW-IT-WORKS.md` | internal architecture |
 | `WHITEPAPER.md` | what native review caught in AI-drafted content, and what it means |
+| `reviewers/README.md` | which generated worklist goes to which reviewer, and which never to send |
 
 ## A note on drafting
 

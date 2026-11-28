@@ -2599,7 +2599,7 @@ the cited page actually support the entry (open the URL).
 - **lit.** "in compensation"
 - **meaning:** To make up for it; on the other hand.
 - **example:** Paga poco; in compenso è vicino a casa.
-  — *It pays little; on the other hand it's near home.*
+  — *It pays little; in exchange, it's close to home.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
 - **source to verify:** De Mauro → https://dizionario.internazionale.it/parola/compenso (headword: compenso) ✓ verified
 - **trap when producing Italian:** 'In cambio' exists in Italian but wants an explicit trade; the balancing-the-books discourse move is in compenso.
