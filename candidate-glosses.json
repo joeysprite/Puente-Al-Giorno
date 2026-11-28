@@ -1,0 +1,648 @@
+{
+ "_README": "Literal readings and meanings for the candidate rows, written by Claude 2026-11-28 so the triage packets can show a reviewer what concept is being asked about. These are NOT verified: they are my claim, which is the point — a reviewer who can see the intended meaning can supply the real expression for it, which a bare word pair does not let them do. Keyed by the row's Expression A exactly as CANDIDATES.md spells it. 'meaning' is the shared sense both halves are meant to carry; lit_a and lit_b are word-for-word readings, omitted where the expression is already literal.",
+ "Sbiancare": {
+  "meaning": "to go pale from shock, fright or bad news",
+  "lit_a": "to whiten",
+  "lit_b": "to turn/stay white"
+ },
+ "Avere il morale a terra": {
+  "meaning": "to be thoroughly demoralised; spirits at rock bottom",
+  "lit_a": "to have one's morale on the ground",
+  "lit_b": "to have one's morale on the floor"
+ },
+ "Vedere tutto nero": {
+  "meaning": "to be relentlessly pessimistic; to expect the worst of everything",
+  "lit_a": "to see everything black",
+  "lit_b": "to see it all black"
+ },
+ "Avere una fifa blu": {
+  "meaning": "to be gripped by fear; to be terrified",
+  "lit_a": "to have a blue fright",
+  "lit_b": "to turn yellow"
+ },
+ "No poder ver a alguien ni en pintura": {
+  "meaning": "to detest someone; to be unable to stand the sight of them",
+  "lit_a": "to be unable to see someone even in a painting",
+  "lit_b": "not to be able to see someone even painted"
+ },
+ "Perder los estribos": {
+  "meaning": "to lose one's temper; to lose self-control",
+  "lit_a": "to lose the stirrups",
+  "lit_b": "to lose the stirrups"
+ },
+ "Essere nero": {
+  "meaning": "to be furious",
+  "lit_a": "to be black",
+  "lit_b": "to be black"
+ },
+ "Al buen entendedor, pocas palabras": {
+  "meaning": "a perceptive person needs only a hint; no need to spell it out",
+  "lit_a": "to the good understander, few words",
+  "lit_b": "to a good understander, few words"
+ },
+ "Dime con quién andas y te diré quién eres": {
+  "meaning": "you are judged by the company you keep",
+  "lit_a": "tell me who you walk with and I'll tell you who you are",
+  "lit_b": "tell me who you go with and I'll tell you who you are"
+ },
+ "Finché c'è vita, c'è speranza": {
+  "meaning": "while there is life there is hope; never give up entirely",
+  "lit_a": "as long as there is life, there is hope",
+  "lit_b": "while there is life, there is hope"
+ },
+ "Chi trova un amico, trova un tesoro": {
+  "meaning": "a true friend is a rare and valuable thing",
+  "lit_a": "who finds a friend finds a treasure",
+  "lit_b": "who finds a friend finds a treasure"
+ },
+ "L'appetito vien mangiando": {
+  "meaning": "appetite — or desire for anything — grows once you start",
+  "lit_a": "appetite comes while eating",
+  "lit_b": "appetite comes by eating"
+ },
+ "L'amore è cieco": {
+  "meaning": "love blinds people to a person's faults",
+  "lit_a": "love is blind",
+  "lit_b": "love is blind"
+ },
+ "Hai ragione": {
+  "meaning": "you're right — agreement, conceding a point",
+  "lit_a": "you have reason",
+  "lit_b": "you have reason"
+ },
+ "Acostarse con las gallinas": {
+  "meaning": "to go to bed very early",
+  "lit_a": "to go to bed with the hens",
+  "lit_b": "to go to bed with the hens"
+ },
+ "Fare due passi": {
+  "meaning": "to go for a short stroll, with no destination in mind",
+  "lit_a": "to take two steps",
+  "lit_b": "to take a turn / a walk"
+ },
+ "Essere due gocce d'acqua": {
+  "meaning": "to look strikingly alike",
+  "lit_a": "to be two drops of water",
+  "lit_b": "to be like two drops of water"
+ },
+ "Lo barato sale caro": {
+  "meaning": "buying cheap costs more in the end",
+  "lit_a": "the cheap turns out expensive",
+  "lit_b": "who spends more spends less"
+ },
+ "La pazienza è la virtù dei forti": {
+  "meaning": "patience is a strength, not a weakness",
+  "lit_a": "patience is the virtue of the strong",
+  "lit_b": "patience is the mother of science"
+ },
+ "Far venire il latte alle ginocchia": {
+  "meaning": "to be unbearably tedious or exasperating",
+  "lit_a": "to make milk come to the knees",
+  "lit_b": "to drive someone out of their hinges / to be a nuisance"
+ },
+ "Darle perro a uno": {
+  "meaning": "to stand someone up; to fail to turn up as arranged",
+  "lit_a": "to give someone dog",
+  "lit_b": "to give someone a hole"
+ },
+ "Darle a uno una buena lejía": {
+  "meaning": "to give someone a severe telling-off",
+  "lit_a": "to give someone a good bleaching",
+  "lit_b": "to give someone a hair-wash"
+ },
+ "No saber ni papa de": {
+  "meaning": "to know nothing whatsoever about something",
+  "lit_a": "not to know even a potato about",
+  "lit_b": "not to understand an H"
+ },
+ "Essere verde d'invidia": {
+  "meaning": "to be consumed with envy",
+  "lit_a": "to be green with envy",
+  "lit_b": "to be/turn green with envy"
+ },
+ "Más feo que el pecado": {
+  "meaning": "extremely ugly",
+  "lit_a": "uglier than sin",
+  "lit_b": "as ugly as hunger / as sin"
+ },
+ "Meno male che": {
+  "meaning": "thank goodness that — relief that something turned out well",
+  "lit_a": "less bad that",
+  "lit_b": "less bad that"
+ },
+ "Infatti": {
+  "meaning": "indeed; quite so — confirming what was just said",
+  "lit_a": "in fact"
+ },
+ "Largar a otro el mochuelo": {
+  "meaning": "to offload an unwanted job or blame onto someone else",
+  "lit_a": "to dump the little owl on someone else",
+  "lit_b": "to unload the barrel"
+ },
+ "Sacudir la mosca": {
+  "meaning": "to pay up, usually reluctantly",
+  "lit_a": "to shake off the fly",
+  "lit_b": "to unhook the dough"
+ },
+ "Pagar el pato": {
+  "meaning": "to take the blame or punishment for something you didn't do",
+  "lit_a": "to pay for the duck",
+  "lit_b": "to pay for everyone / to be the scapegoat"
+ },
+ "Ponerse las botas": {
+  "meaning": "to do extremely well out of something; to make a killing",
+  "lit_a": "to put one's boots on",
+  "lit_b": "to make money by the shovelful"
+ },
+ "Estar de veinticinco alfileres": {
+  "meaning": "to be dressed up to the nines",
+  "lit_a": "to be at twenty-five pins",
+  "lit_b": "to be in one's finery"
+ },
+ "Bailar en la cuerda floja": {
+  "meaning": "to be in a precarious position where one slip ruins everything",
+  "lit_a": "to dance on the slack rope",
+  "lit_b": "to walk on the razor's edge"
+ },
+ "Tascar el freno": {
+  "meaning": "to strain with impatience while having to hold back",
+  "lit_a": "to champ at the bit",
+  "lit_b": "to paw the ground"
+ },
+ "Ponerse de jarras": {
+  "meaning": "to stand hands on hips, in defiance or indignation",
+  "lit_a": "to put oneself like jugs",
+  "lit_b": "to put oneself with hands on hips"
+ },
+ "Hacerse un lío": {
+  "meaning": "to get muddled; to tie oneself in knots",
+  "lit_a": "to make oneself a bundle",
+  "lit_b": "to make a mess"
+ },
+ "La pelota está aún en el tejado": {
+  "meaning": "the outcome is still undecided",
+  "lit_a": "the ball is still on the roof",
+  "lit_b": "the match is still open"
+ },
+ "Tragarle a uno la tierra": {
+  "meaning": "to vanish without trace",
+  "lit_a": "for the earth to swallow someone",
+  "lit_b": "to disappear into nothing"
+ },
+ "Fumarse una clase": {
+  "meaning": "to skip a class; to play truant",
+  "lit_a": "to smoke a class",
+  "lit_b": "to marinate school"
+ },
+ "Destornillarse de risa": {
+  "meaning": "to laugh helplessly",
+  "lit_a": "to unscrew oneself with laughter",
+  "lit_b": "to split one's sides laughing"
+ },
+ "Avere le mani di pasta frolla": {
+  "meaning": "to be clumsy; to keep dropping things",
+  "lit_a": "to have shortcrust-pastry hands",
+  "lit_b": "to be a big-hands / butterfingers"
+ },
+ "Llevarse el gato al agua": {
+  "meaning": "to come out on top in a hard-fought contest",
+  "lit_a": "to carry the cat to the water",
+  "lit_b": "to pull it off / to get the better of it"
+ },
+ "Haberle visto las orejas al lobo": {
+  "meaning": "to have had a narrow escape and been frightened by it",
+  "lit_a": "to have seen the wolf's ears",
+  "lit_b": "to have got off lightly"
+ },
+ "Essere stanco morto": {
+  "meaning": "to be utterly exhausted",
+  "lit_a": "to be dead tired",
+  "lit_b": "to be dead from tiredness"
+ },
+ "Avere una fame da lupi": {
+  "meaning": "to be ravenously hungry",
+  "lit_a": "to have a wolf's hunger",
+  "lit_b": "to have a canine / wolf's hunger"
+ },
+ "Cueste lo que cueste": {
+  "meaning": "whatever it takes; at any price",
+  "lit_a": "cost what it may cost",
+  "lit_b": "cost what it may cost"
+ },
+ "Hagas lo que hagas": {
+  "meaning": "whatever you do",
+  "lit_a": "do what you may do",
+  "lit_b": "whatever thing you do"
+ },
+ "Pase lo que pase": {
+  "meaning": "whatever happens; come what may",
+  "lit_a": "happen what may happen",
+  "lit_b": "whatever thing happens"
+ },
+ "Aunque sea (meaning \"at least\")": {
+  "meaning": "at least; if nothing else — settling for the minimum",
+  "lit_a": "even if it be",
+  "lit_b": "at least"
+ },
+ "Ojos que no ven, corazón que no siente": {
+  "meaning": "what you don't know about can't hurt you",
+  "lit_a": "eyes that don't see, heart that doesn't feel",
+  "lit_b": "eye doesn't see, heart doesn't ache"
+ },
+ "El que mucho abarca poco aprieta": {
+  "meaning": "take on too much and you do none of it well",
+  "lit_a": "he who grasps much squeezes little",
+  "lit_b": "who wants too much grips nothing"
+ },
+ "Más vale prevenir que lamentar": {
+  "meaning": "better to take precautions than deal with the consequences",
+  "lit_a": "better to prevent than to regret",
+  "lit_b": "preventing is better than curing"
+ },
+ "Chi fa da sé, fa per tre": {
+  "meaning": "do it yourself and it gets done properly",
+  "lit_a": "who does it himself does for three"
+ },
+ "Chi non fa, non falla": {
+  "meaning": "the only way to make no mistakes is to do nothing",
+  "lit_a": "who does nothing makes no mistake",
+  "lit_b": "he who does nothing errs not"
+ },
+ "Hacer su santa voluntad": {
+  "meaning": "to do exactly as one pleases, regardless of anyone else",
+  "lit_a": "to do one's holy will",
+  "lit_b": "to do one's own convenience"
+ },
+ "Aquello fue llegar y besar el santo": {
+  "meaning": "it worked first time, with no effort at all",
+  "lit_a": "that was arrive and kiss the saint",
+  "lit_b": "it was child's play"
+ },
+ "Tener el santo de espaldas": {
+  "meaning": "to be having a run of bad luck",
+  "lit_a": "to have the saint with his back turned",
+  "lit_b": "to have misfortune at one's heels"
+ },
+ "Todos los santos tienen novena": {
+  "meaning": "everyone gets their turn eventually",
+  "lit_a": "all the saints have a novena",
+  "lit_b": "your moment will come too"
+ },
+ "Alzarse con el santo y la limosna": {
+  "meaning": "to make off with everything, leaving nothing behind",
+  "lit_a": "to make off with the saint and the alms",
+  "lit_b": "to clean the place out"
+ },
+ "Ci penso io": {
+  "meaning": "leave it to me; I'll handle it",
+  "lit_a": "I think about it",
+  "lit_b": "I'll take charge of it"
+ },
+ "Allora": {
+  "meaning": "so; right then — opening or resuming a turn in talk",
+  "lit_a": "at that hour"
+ },
+ "Insomma": {
+  "meaning": "in short; anyway — wrapping up or expressing mild dissatisfaction",
+  "lit_a": "in sum"
+ },
+ "Pazzesco": {
+  "meaning": "unbelievable; mad — astonishment, good or bad",
+  "lit_a": "crazy-ish"
+ },
+ "Non ci credo": {
+  "meaning": "I don't believe it — disbelief or amazement",
+  "lit_a": "I don't believe it in it"
+ },
+ "Dunque": {
+  "meaning": "so then; therefore — drawing a conclusion or resuming",
+  "lit_a": "therefore"
+ },
+ "Comunque": {
+  "meaning": "anyway; in any case — brushing an objection aside",
+  "lit_a": "however"
+ },
+ "Rompere le scatole": {
+  "meaning": "to be a persistent nuisance; to get on someone's nerves",
+  "lit_a": "to break the boxes",
+  "lit_b": "to give someone grief"
+ },
+ "Ma dai": {
+  "meaning": "come off it; no way — disbelief or protest",
+  "lit_a": "but give"
+ },
+ "Cornuto": {
+  "meaning": "a man whose partner is unfaithful — used mainly as an insult",
+  "lit_a": "horned",
+  "lit_b": "horned"
+ },
+ "Sono nei casini": {
+  "meaning": "to be in serious trouble",
+  "lit_a": "I'm in the messes",
+  "lit_b": "to be in a tangle / in a fart (MX, vulgar)"
+ },
+ "Sono preso bene": {
+  "meaning": "to be in a good mood; up for things",
+  "lit_a": "I'm taken well",
+  "lit_b": "to be in a good one"
+ },
+ "Essere alla mano": {
+  "meaning": "to be easy-going and unpretentious, whatever one's standing",
+  "lit_a": "to be at hand",
+  "lit_b": "to be approachable / down to earth"
+ },
+ "El amor todo lo puede": {
+  "meaning": "love overcomes any obstacle",
+  "lit_a": "love can do everything",
+  "lit_b": "love conquers all"
+ },
+ "Ride bene chi ride ultimo": {
+  "meaning": "the final outcome is what counts, not the early advantage",
+  "lit_a": "he laughs well who laughs last",
+  "lit_b": "he who laughs last laughs best"
+ },
+ "Pane al pane e vino al vino": {
+  "meaning": "to call things by their proper names; to speak plainly",
+  "lit_a": "bread to bread and wine to wine",
+  "lit_b": "bread bread and wine wine"
+ },
+ "Ti sta a pennello": {
+  "meaning": "it suits you perfectly; it fits as though made for you",
+  "lit_a": "it sits on you like a paintbrush",
+  "lit_b": "it looks painted on you / like a ring on the finger"
+ },
+ "Un pezzo grosso": {
+  "meaning": "an important or powerful person",
+  "lit_a": "a big piece",
+  "lit_b": "a fat fish"
+ },
+ "La curiosidad mató al gato": {
+  "meaning": "prying into things brings trouble on yourself",
+  "lit_a": "curiosity killed the cat",
+  "lit_b": "the cat goes to the lard so often that it leaves a paw there"
+ },
+ "Buio pesto": {
+  "meaning": "pitch darkness",
+  "lit_a": "crushed dark",
+  "lit_b": "dark as a wolf's mouth"
+ },
+ "Vabbè": {
+  "meaning": "fine, whatever — resigned acceptance",
+  "lit_a": "well alright",
+  "lit_b": "fine / nothing to be done"
+ },
+ "¡A otro perro con ese hueso!": {
+  "meaning": "don't try that on me; I'm not falling for it",
+  "lit_a": "to another dog with that bone",
+  "lit_b": "to another dog with this bone / tell it to someone else"
+ },
+ "Quemarse las pestañas": {
+  "meaning": "to study or read intensively, late into the night",
+  "lit_a": "to burn one's eyelashes",
+  "lit_b": "to study hard"
+ },
+ "Digan lo que digan": {
+  "meaning": "whatever people say; regardless of the talk",
+  "lit_a": "let them say what they may say",
+  "lit_b": "let them say what they may say"
+ },
+ "Venga lo que venga": {
+  "meaning": "whatever comes; come what may",
+  "lit_a": "come what may come",
+  "lit_b": "come what may come"
+ },
+ "L'erba del vicino è sempre più verde": {
+  "meaning": "other people's situations always look better than your own",
+  "lit_a": "the neighbour's grass is always greener",
+  "lit_b": "the neighbour's grass"
+ },
+ "A mali estremi, estremi rimedi": {
+  "meaning": "desperate situations justify drastic measures",
+  "lit_a": "to extreme ills, extreme remedies",
+  "lit_b": "to great ills, great remedies"
+ },
+ "Minestra riscaldata": {
+  "meaning": "something stale brought back — especially a resumed relationship that won't work",
+  "lit_a": "reheated soup",
+  "lit_b": "reheated (leftovers)"
+ },
+ "Sale in zucca": {
+  "meaning": "common sense; good judgement",
+  "lit_a": "salt in the gourd",
+  "lit_b": "two fingers of forehead"
+ },
+ "Morto un papa se ne fa un altro": {
+  "meaning": "nobody is irreplaceable; life carries on",
+  "lit_a": "one pope dead, another is made",
+  "lit_b": "king dead, king installed"
+ },
+ "Togliti dai piedi": {
+  "meaning": "get out of my way",
+  "lit_a": "take yourself off my feet",
+  "lit_b": "get out of the middle"
+ },
+ "Alla come viene, viene": {
+  "meaning": "done carelessly; however it turns out is fine",
+  "lit_a": "however it comes, it comes",
+  "lit_b": "at the there-it-goes (MX)"
+ },
+ "Attaccare il cappello": {
+  "meaning": "to retire or give something up for good",
+  "lit_a": "to hang up one's hat",
+  "lit_b": "to hang up one's gloves / one's habit"
+ },
+ "Farsene un baffo": {
+  "meaning": "not to care in the slightest",
+  "lit_a": "to make a moustache of it",
+  "lit_b": "it matters a cucumber to me"
+ },
+ "Tale madre tale figlia": {
+  "meaning": "a child turns out like the parent",
+  "lit_a": "such mother such daughter",
+  "lit_b": "from such a stick, such a splinter"
+ },
+ "Calare le brache": {
+  "meaning": "to back down and give in under pressure",
+  "lit_a": "to lower one's trousers",
+  "lit_b": "to lower one's trousers"
+ },
+ "Cervello di gallina": {
+  "meaning": "a scatterbrain; someone with no memory or sense",
+  "lit_a": "hen's brain",
+  "lit_b": "plover's brain / chicken's memory"
+ },
+ "Avere le braccine corte": {
+  "meaning": "to be miserly; never to reach for the bill",
+  "lit_a": "to have short little arms",
+  "lit_b": "to be an elbow (MX) / tight-fisted"
+ },
+ "Raro come una mosca bianca": {
+  "meaning": "exceedingly rare; hardly ever seen",
+  "lit_a": "rare as a white fly",
+  "lit_b": "rarer than a green dog"
+ },
+ "Che palle": {
+  "meaning": "how tedious; what a drag — mildly vulgar",
+  "lit_a": "what balls",
+  "lit_b": "what laziness (MX) / what a bore (ES)"
+ },
+ "No ver tres en un burro": {
+  "meaning": "to have very poor eyesight",
+  "lit_a": "not to see three on a donkey",
+  "lit_b": "to be as blind as a mole"
+ },
+ "Prendere fischi per fiaschi": {
+  "meaning": "to misunderstand completely; to get the wrong end of the stick",
+  "lit_a": "to take whistles for flasks",
+  "lit_b": "to confuse gymnastics with magnesia"
+ },
+ "Passare dalla padella alla brace": {
+  "meaning": "to escape one bad situation into a worse one",
+  "lit_a": "to go from the frying pan into the embers",
+  "lit_b": "to leave Guatemala and enter Guate-worse"
+ },
+ "Sudare sette camicie": {
+  "meaning": "to work extremely hard for something",
+  "lit_a": "to sweat seven shirts",
+  "lit_b": "to sweat the fat drop"
+ },
+ "Conoscere come le proprie tasche": {
+  "meaning": "to know something intimately",
+  "lit_a": "to know like one's own pockets",
+  "lit_b": "to know like the palm of one's hand"
+ },
+ "Alzarsi col piede sbagliato": {
+  "meaning": "to start the day badly and stay out of sorts",
+  "lit_a": "to get up on the wrong foot",
+  "lit_b": "to get up on the left foot"
+ },
+ "Avere fegato": {
+  "meaning": "to have nerve or courage",
+  "lit_a": "to have liver",
+  "lit_b": "to have gills"
+ },
+ "Essere al verde": {
+  "meaning": "to be broke",
+  "lit_a": "to be at the green",
+  "lit_b": "to be in the red / without a peso"
+ },
+ "In quattro e quattr'otto": {
+  "meaning": "in no time at all",
+  "lit_a": "in four and four-eight",
+  "lit_b": "in a two by three"
+ },
+ "Capitare a fagiolo": {
+  "meaning": "to turn up at exactly the right moment",
+  "lit_a": "to come at bean",
+  "lit_b": "to come like a ring on the finger"
+ },
+ "Acqua in bocca": {
+  "meaning": "keep this to yourself; not a word",
+  "lit_a": "water in the mouth",
+  "lit_b": "full stop in the mouth"
+ },
+ "Fare i conti senza l'oste": {
+  "meaning": "to plan without allowing for the person who decides",
+  "lit_a": "to do the sums without the innkeeper",
+  "lit_b": "to do the milkmaid's sums"
+ },
+ "Mettere i bastoni fra le ruote": {
+  "meaning": "to obstruct someone deliberately",
+  "lit_a": "to put sticks between the wheels",
+  "lit_b": "to put sticks in the wheels"
+ },
+ "Meglio tardi che mai": {
+  "meaning": "late is better than not at all",
+  "lit_a": "better late than never",
+  "lit_b": "better late than never"
+ },
+ "Prendere lucciole per lanterne": {
+  "meaning": "to be taken in; to mistake one thing for another entirely",
+  "lit_a": "to take fireflies for lanterns",
+  "lit_b": "to give cat for hare"
+ },
+ "Avere il cuore in gola": {
+  "meaning": "to be in a state of fright or acute anticipation",
+  "lit_a": "to have one's heart in one's throat",
+  "lit_b": "with one's heart in one's mouth"
+ },
+ "Leccarsi i baffi": {
+  "meaning": "to find something delicious",
+  "lit_a": "to lick one's moustache",
+  "lit_b": "to lick one's fingers"
+ },
+ "Fare a polpette": {
+  "meaning": "to thrash someone comprehensively",
+  "lit_a": "to make into meatballs",
+  "lit_b": "to make mince"
+ },
+ "Stare sulle spine": {
+  "meaning": "to be on tenterhooks waiting for news",
+  "lit_a": "to be on thorns",
+  "lit_b": "to be on embers"
+ },
+ "Sei un coniglio": {
+  "meaning": "you're a coward",
+  "lit_a": "you're a rabbit",
+  "lit_b": "to be a hen"
+ },
+ "Vai a farti benedire": {
+  "meaning": "get lost — a softened dismissal standing in for something coarser",
+  "lit_a": "go and get yourself blessed",
+  "lit_b": "go and fry asparagus"
+ },
+ "Mettere lo zampino": {
+  "meaning": "to interfere in something that isn't your business",
+  "lit_a": "to put one's little paw in",
+  "lit_b": "to put one's spoon in (MX)"
+ },
+ "Buon viso a cattivo gioco": {
+  "meaning": "to put a brave face on a bad situation",
+  "lit_a": "good face to a bad game",
+  "lit_b": "to bad weather, a good face"
+ },
+ "Stare sullo stomaco": {
+  "meaning": "to find someone hard to stomach; to dislike them",
+  "lit_a": "to sit on the stomach",
+  "lit_b": "to fall fat on someone (MX)"
+ },
+ "Avere una cotta": {
+  "meaning": "to have a crush on someone",
+  "lit_a": "to have a cooking / a baked thing",
+  "lit_b": "to be nailed (MX) / to be arrow-struck"
+ },
+ "Due pesi e due misure": {
+  "meaning": "to apply different standards to different people",
+  "lit_a": "two weights and two measures",
+  "lit_b": "a double yardstick / two measuring rods"
+ },
+ "Ci sta": {
+  "meaning": "that works; that's acceptable",
+  "lit_a": "it stands there",
+  "lit_b": "it goes / it fits"
+ },
+ "No partir peras con nadie": {
+  "meaning": "to keep one's distance; not to get close enough to share anything",
+  "lit_a": "not to split pears with anyone",
+  "lit_b": "to go it alone / not to share out"
+ },
+ "Essere sulla buona strada": {
+  "meaning": "to be heading the right way; making good progress",
+  "lit_a": "to be on the good road",
+  "lit_b": "to go by a good path"
+ },
+ "Andare tutto liscio": {
+  "meaning": "for everything to go smoothly, without a hitch",
+  "lit_a": "to go all smooth",
+  "lit_b": "to go on wheels / to come out as asked"
+ },
+ "Essere in alto mare": {
+  "meaning": "to be nowhere near finished; still a long way to go",
+  "lit_a": "to be on the high sea"
+ },
+ "Essere acqua passata": {
+  "meaning": "to be over and done with; no longer worth raising",
+  "lit_a": "to be passed water",
+  "lit_b": "to be passed water"
+ }
+}

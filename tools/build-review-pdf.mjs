@@ -283,7 +283,10 @@ function renderEntry(block) {
     if (w) { writeLabel = w[1]; continue; }
     // the checklist strip, with or without the "reviewer:" prefix
     if (/^>\s*(reviewer:)?\s*\[\s*\]/i.test(l)) {
-      checks = [...l.matchAll(/\[\s*\]\s*([^\[]+)/g)].map((x) => x[1].trim().replace(/\s+/g, " "));
+      const found = [...l.matchAll(/\[\s*\]\s*([^\[]+)/g)].map((x) =>
+        x[1].trim().replace(/\s+/g, " ")
+      );
+      checks = (checks ?? []).concat(found);   // the strip can span several lines
       continue;
     }
     if (/^>\s*$/.test(l)) {
@@ -323,7 +326,10 @@ function renderEntry(block) {
     // lit / meaning / example
     c = /^-\s*\*\*(.+?)\*\*\s*(.*)$/.exec(l);
     if (c) {
-      out += `<p class="f"><span class="k">${esc(c[1].replace(/:$/, ""))}</span>${esc(c[2])}</p>`;
+      // the value can carry inline emphasis — a literal gloss in quotes, a
+      // parenthetical aside — so run it through inline() rather than esc()
+      // alone, or the asterisks print.
+      out += `<p class="f"><span class="k">${esc(c[1].replace(/:$/, ""))}</span>${inline(c[2])}</p>`;
       continue;
     }
     // the example's english gloss, an em-dashed italic continuation

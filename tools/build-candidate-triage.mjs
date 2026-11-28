@@ -27,6 +27,20 @@ import { join, resolve } from "node:path";
 const ROOT = resolve(process.env.BANK_ROOT ?? ".");
 const txt = readFileSync(join(ROOT, "CANDIDATES.md"), "utf8");
 
+// Literal readings and meanings, written by hand in candidate-glosses.json.
+// A candidate row has no lit/meaning/example — those are authored at drafting
+// time — so a bare word pair told a reviewer nothing about what concept was
+// being asked about, and they could not supply the real expression for it.
+// Only 14% of the Note column held a usable gloss, so these are written out
+// rather than extracted. They are my claim, not verified: that is the point,
+// because a reviewer can only correct a meaning they can see.
+let GLOSS = {};
+try {
+  GLOSS = JSON.parse(readFileSync(join(ROOT, "candidate-glosses.json"), "utf8"));
+} catch {
+  console.error("  WARN candidate-glosses.json missing — rows will have no meaning line");
+}
+
 // Both staged sections, not just "Ready". The "Needs research — still Stage 0"
 // heading describes where those rows sit in the pipeline, not what blocks
 // them: 76 of its 77 already carry both halves, and its notes are
@@ -182,24 +196,39 @@ function fileFor(lang) {
     //
     // The sketched counterpart is shown for context, clearly marked as mine,
     // so they can flag an obvious mismatch without being asked to rule on it.
+    // Same shape as a bank entry so a reviewer reads one format, not two:
+    // the expression, what it literally says, what it is meant to mean, then
+    // the boxes. The counterpart is shown as context and marked as mine.
+    const g = GLOSS[r.a] ?? {};
+    const mineIsA = mine === r.a;
+    const litMine = mineIsA ? g.lit_a : g.lit_b;
+    const litTheirs = mineIsA ? g.lit_b : g.lit_a;
+    // `theirs` is null on the handful of rows whose language split could not
+    // be called, and clean() takes a string.
+    const sketch = alts.length > 1 ? alts.join("  /  ") : clean(theirs ?? "");
+
     const body = mine
       ? [
           ``,
-          `- *my sketch of the ${O} — context only, not for you to judge:*  ${
-            alts.length > 1 ? alts.join("  /  ") : clean(theirs) || "— nothing yet"
-          }`,
+          ...(litMine ? [`- **lit.** "${litMine}"`] : []),
+          ...(g.meaning ? [`- **meaning:** ${g.meaning}`] : []),
+          `- **my sketch of the ${O}:** ${sketch || "— nothing yet"}${
+            litTheirs ? ` — *"${litTheirs}"*` : ""
+          } · *context only, not yours to judge*`,
           ``,
-          `> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere`,
+          `> [ ] the ${L} is real and natural, and the meaning above is right`,
+          `> [ ] not something we say   [ ] not used here, may be fine elsewhere`,
           `>`,
-          `> what it means, in your own words: _______________________________________`,
+          `> if the meaning is wrong, or a different ${L} expression says it better: ____`,
         ]
       : [
           ``,
+          ...(g.meaning ? [`- **meaning:** ${g.meaning}`] : []),
           `- **note:** I could not tell which half is ${L} — answer for whichever one is.`,
           ``,
-          `> [ ] real and natural   [ ] not something we say`,
+          `> [ ] real and natural, meaning right   [ ] not something we say`,
           `>`,
-          `> what it means, in your own words: ______________________________________`,
+          `> if the meaning is wrong, or a better expression says it: ____`,
         ];
     const flag = pen
       ? `\n\n- ⚑ **REGION:** logged as Peninsular. If this is simply not said in Mexico, tick "not used here" rather than "wrong" — we carry both varieties and it will go to the Spain reviewer.`
@@ -216,24 +245,23 @@ finished entries.
 
 ### What I am asking
 
-Two things per row, and nothing else:
+Each row gives you an expression in ${L}, what it literally says, and the
+meaning I believe it carries. Two things back:
 
-1. **Is the ${L} expression real and natural?** Tick a box.
-2. **What does it mean, in your own words?** One short line.
+1. **Is the ${L} expression real and natural, and is my meaning right?**
+2. **If not — what is the real expression for that meaning?** That line is
+   worth more than everything else in this file.
 
-That is the whole job. I am not asking you to approve anything — these are
-not cards yet, they have no examples, no register tags and no sources. They
-are expressions I am about to turn into entries, and I would rather find out
-now than after the work.
+These are not cards yet. They have no examples, no register tags and no
+sources, so there is nothing here to approve. They are expressions I am about
+to turn into entries, and I would rather be corrected now than after the work.
 
-**Why I ask for the meaning rather than showing you one.** Each of these is
-paired with an expression in the other language. You should not have to judge
-that pairing — it is in a language you may not read, and it is my job. If you
-tell me what the ${L} actually means, I can check my pairing against it
-myself. Where a pairing is wrong, that line is what will catch it.
+**The meanings are mine and unverified.** I wrote them so you would have
+something to correct. If one is off, say so — a wrong meaning means I would
+have built the whole entry around the wrong idea.
 
-The ${O} under each row is my own sketch, shown only so the row makes sense.
-Ignore it unless something is plainly off, in which case say so.
+The ${O} under each row is my own sketch of the counterpart, shown only for
+context. It may be in a language you do not read; it is not yours to rule on.
 
 Generated ${new Date().toISOString().slice(0, 10)}.
 
