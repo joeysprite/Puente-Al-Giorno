@@ -1,6 +1,6 @@
 # Bank review queue
 
-**Generated** 2026-11-27 by `tools/build-review-queue.mjs`. Do not hand-edit.
+**Generated** 2026-11-28 by `tools/build-review-queue.mjs`. Do not hand-edit.
 
 BANK.md lists entries by id — a catalogue. This orders the same entries by **what
 needs your attention first**: risk of shipping something wrong, then whatever is
@@ -10,25 +10,24 @@ not listed — this is a work queue, not a catalogue.
 
 | Band | Count |
 |---|---|
-| 0. Ships next — check before it goes out | 30 |
+| 0. Ships next — check before it goes out | 29 |
 | 1. Approved but not actually finished | 25 |
 | 2. Editorial and register calls | 5 |
-| 3. Rests on an unverified claim | 30 |
+| 3. Rests on an unverified claim | 31 |
 | 4. May not earn a slot | 4 |
-| 5. Drafted, awaiting review | 57 |
+| 5. Drafted, awaiting review | 56 |
 | 6. Early drafts | 18 |
-| 7. Nothing needed — approved and clean | 72 |
+| 7. Nothing needed — approved and clean | 73 |
 | **total** | **241** |
 
 ---
 
-## 0. Ships next — check before it goes out  (30)
+## 0. Ships next — check before it goes out  (29)
 
 Scheduled to post. Anything wrong here is public on the date shown.
 
 | ID | Pair | Status | Sources | What to decide |
 |---|---|---|---|---|
-| 0109 | Venir con músicas ↔ Raccontare storie | approved | 2/2 verified | ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). |
 | 0112 | Dar la cara ↔ Pagare di persona | approved | 2/2 verified | FOR THE ITALIAN REVIEWER: (1) Does pagare di persona read as dated or literary to you? It is the one thing I could not judge — Treccani's examples have a slightly formal ring. |
 | 0113 | Hablar con la pared ↔ È come parlare al muro | approved | 2/2 verified | Banked 2026-07-24. |
 | 0114 | No te quedes de brazos cruzados ↔ Non stare con le mani in mano | approved | 2/2 verified | Banked 2026-07-24. |
@@ -109,12 +108,13 @@ Nothing linguistically wrong. The question is whether the bank wants to publish 
 
 ---
 
-## 3. Rests on an unverified claim  (30)
+## 3. Rests on an unverified claim  (31)
 
 Each of these was drafted around a specific contrast that the drafter flagged as their own and unconfirmed. If the reviewer says no, the entry doesn't get corrected — it collapses. Cheapest possible review: one question each.
 
 | ID | Pair | Status | Sources | What to decide |
 |---|---|---|---|---|
+| 0100 | ¡Feliz año nuevo! ↔ Buon anno! | needs_review | 0/2 verified | URL FIX 2026-11-27: the RAE citation pointed at https://dle.rae.es/ano, which is the entry for 'ano' (anus), not 'ano'. |
 | 0245 | Estar en el séptimo cielo ↔ Essere al settimo cielo | needs_review | 0/2 verified | FOR THE ITALIAN REVIEWER: is 'nel settimo cielo' ever heard, or is 'al' genuinely the only form? The whole bridge rests on that being fixed. |
 | 0246 | Quieras o no ↔ Volente o nolente | needs_review | 0/2 verified | The linguistic claim itself — that nolente is a fossilised Latin present participle surviving only in this phrase — is well attested and is the entry's whole value. |
 | 0254 | Ser un hacha ↔ Essere in gamba | needs_review | 0/2 verified | SCOPE MISMATCH IS DELIBERATE AND IS THE ENTRY'S POINT, but it is also the entry's weakness: ser un hacha is domain-bound, essere in gamba is person-general, so they are not clean equivalents. |
@@ -161,14 +161,13 @@ Real, correct, and possibly not worth a subscriber's day. Trap-free twins and vo
 
 ---
 
-## 5. Drafted, awaiting review  (57)
+## 5. Drafted, awaiting review  (56)
 
 Ordinary queue. Sources unverified and no native sign-off, but nothing specific is flagged as at risk.
 
 | ID | Pair | Status | Sources | What to decide |
 |---|---|---|---|---|
 | 0070 | ¡Viva México! ↔ Viva l'Italia! | needs_review | 0/2 verified | Authored as a schema demo; sources not human-verified; reviewer sign-off pending. |
-| 0100 | ¡Feliz año nuevo! ↔ Buon anno! | needs_review | 0/2 verified | Authored as a schema demo; sources not human-verified; reviewer sign-off pending. |
 | 0110 | ¡Feliz Día de la Madre! ↔ Auguri, mamma! | needs_review | 0/2 verified | Authored as a schema demo; sources not human-verified; reviewer sign-off pending. |
 | 0241 | A enemigo que huye, puente de plata ↔ A nemico che fugge, ponti d'oro | needs_review | 0/2 verified | Drafted by Claude 2026-07-25. |
 | 0242 | Tener madera de ↔ Avere i numeri | needs_review | 0/2 verified | FOR THE ITALIAN REVIEWER: (1) Is 'avere i numeri' equally at home outside sport and politics, where most of the attestations sit? (2) Does the bare plural need 'tutti' to sound right — avere tutti i n |
@@ -254,7 +253,7 @@ Not yet worked up.
 
 ---
 
-## 7. Nothing needed — approved and clean  (72)
+## 7. Nothing needed — approved and clean  (73)
 
 Not listed. These carry no flags and need nothing from you — see BANK.md for the full catalogue. The count is here so the numbers still add up.
 

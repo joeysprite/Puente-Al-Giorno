@@ -41,9 +41,9 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "Corpus",
-        "url": "https://it.bab.la/dizionario/italiano-inglese/per-quel-che-vale",
-        "headword": "per quel che vale",
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/valere/",
+        "headword": "valere (locuz. «per quel che vale»)",
         "verifiedOn": null,
         "verifiedBy": null
       }
@@ -76,7 +76,7 @@
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01 from an English seed ('for what it's worth'), so both sides were found rather than given. AUTHORITY GAP — BOTH SIDES CITED AS `Corpus` AND BOTH DESERVE BETTER. The Spanish is dictionary-grade in substance: Cambridge's English-Spanish dictionary gives 'por si sirve de algo' as the translation of 'for what it's worth' outright, and bab.la's European Parliament corpus corroborates it in formal register. But Cambridge is not on the validator's AUTHORITIES allowlist (RAE, Treccani, De Mauro, Cervantes, Corpus), so it is filed as Corpus — the same gap flagged on 0243 for Mexican dictionaries. The Italian is corpus-only: heavily attested across bab.la's Parliament records and hundreds of Reverso subtitle pairs, but I found no Treccani or De Mauro headword. CHECK BOTH; if Treccani carries 'per quel che vale' under `valere`, use that instead. THE CALQUE CLAIM IS THE ENTRY'S BEST CONTENT AND RESTS ON A FORUM: 'por lo que valga' / 'para lo que valga' appear in translations but a WordReference native called the latter 'rarísimo'. ES REVIEWER, this is the deciding question — is the literal value-based calque genuinely odd in MX, or merely less common than 'por si sirve de algo'? If it is fine, the false_friend tag is wrong and this drops to a mild register note. NOTE ON REGISTER: both sides are attested in European Parliament speech, hence ok_in_exam on both — but they are also perfectly ordinary in conversation, which is unusual and worth confirming."
+    "notes": "Drafted by Claude 2026-08-01 from an English seed ('for what it's worth'), so both sides were found rather than given. AUTHORITY GAP — BOTH SIDES CITED AS `Corpus` AND BOTH DESERVE BETTER. The Spanish is dictionary-grade in substance: Cambridge's English-Spanish dictionary gives 'por si sirve de algo' as the translation of 'for what it's worth' outright, and bab.la's European Parliament corpus corroborates it in formal register. But Cambridge is not on the validator's AUTHORITIES allowlist (RAE, Treccani, De Mauro, Cervantes, Corpus), so it is filed as Corpus — the same gap flagged on 0243 for Mexican dictionaries. The Italian is corpus-only: heavily attested across bab.la's Parliament records and hundreds of Reverso subtitle pairs, but I found no Treccani or De Mauro headword. CHECK BOTH; if Treccani carries 'per quel che vale' under `valere`, use that instead. THE CALQUE CLAIM IS THE ENTRY'S BEST CONTENT AND RESTS ON A FORUM: 'por lo que valga' / 'para lo que valga' appear in translations but a WordReference native called the latter 'rarísimo'. ES REVIEWER, this is the deciding question — is the literal value-based calque genuinely odd in MX, or merely less common than 'por si sirve de algo'? If it is fine, the false_friend tag is wrong and this drops to a mild register note. NOTE ON REGISTER: both sides are attested in European Parliament speech, hence ok_in_exam on both — but they are also perfectly ordinary in conversation, which is unusual and worth confirming. SOURCE SWAP 2026-11-27: the bab.la citation is replaced by Treccani's valere entry: 'dare una cosa per quel che vale ... in senso fig., per dire che non si vuole o non si puo garantire la verita di una notizia, la bonta di un suggerimento, ecc.: cosi me l'hanno riferita, e io ve la do per quel che vale.' Supports the hedging sense."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

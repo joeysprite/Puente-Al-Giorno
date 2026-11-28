@@ -19,9 +19,9 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "Corpus",
-        "url": "https://argot_es.es-academic.com/4400/no_entender_ni_papa",
-        "headword": "no entender ni papa",
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/papa",
+        "headword": "ni papa",
         "verifiedOn": null,
         "verifiedBy": null
       }
@@ -76,7 +76,7 @@
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "THE EUPHEMISM FINDING IS THE ENTRY'S BEST CONTENT AND ALSO ITS RISK. De Mauro's `tubo` entry carries both the 'niente' sense (8, colloq.) and a separate vulgar/derogatory sense for male anatomy (7), and Italian usage sites describe tubo in this phrase as a 'formula parafonica' — a sound-alike substitution for a coarser word. I have therefore set it.formality to avoid_in_exam against the Spanish neutral. IT REVIEWER, THIS DECIDES THE REGISTER FIELDS: is 'non capirci un tubo' actually felt as coarse by speakers today, or has it bleached to the point of being unremarkable? If bleached, formality should match the Spanish and the euphemism belongs in the bridge as trivia rather than as a warning. ES REVIEWER: 'ni papa' is Peninsular-attested in the sources I found (Diccionario del Argot, corpus citations). Is it as live in MX, or does MX prefer 'ni maíz', 'ni jota', or a vulgar form? regions is set pan-regional on assumption — trim it. CROSS-REFERENCE, not for cards: CANDIDATES.md L182 flags 'rompere le scatole' as another euphemism-for-a-vulgarity pair; if that one is ever drafted, the two together could carry a themed note on how both languages soften the same kind of word. Drafted by Claude 2026-08-14 from a @learnandloveitalian basic-vs-idiom carousel — TIER A on the Italian side (the reviewer's own account, he teaches these). That weight does NOT extend to the Spanish partner or the bridge, which are Claude's. SOURCES NOT HUMAN-VERIFIED."
+    "notes": "THE EUPHEMISM FINDING IS THE ENTRY'S BEST CONTENT AND ALSO ITS RISK. De Mauro's `tubo` entry carries both the 'niente' sense (8, colloq.) and a separate vulgar/derogatory sense for male anatomy (7), and Italian usage sites describe tubo in this phrase as a 'formula parafonica' — a sound-alike substitution for a coarser word. I have therefore set it.formality to avoid_in_exam against the Spanish neutral. IT REVIEWER, THIS DECIDES THE REGISTER FIELDS: is 'non capirci un tubo' actually felt as coarse by speakers today, or has it bleached to the point of being unremarkable? If bleached, formality should match the Spanish and the euphemism belongs in the bridge as trivia rather than as a warning. ES REVIEWER: 'ni papa' is Peninsular-attested in the sources I found (Diccionario del Argot, corpus citations). Is it as live in MX, or does MX prefer 'ni maíz', 'ni jota', or a vulgar form? regions is set pan-regional on assumption — trim it. CROSS-REFERENCE, not for cards: CANDIDATES.md L182 flags 'rompere le scatole' as another euphemism-for-a-vulgarity pair; if that one is ever drafted, the two together could carry a themed note on how both languages soften the same kind of word. Drafted by Claude 2026-08-14 from a @learnandloveitalian basic-vs-idiom carousel — TIER A on the Italian side (the reviewer's own account, he teaches these). That weight does NOT extend to the Spanish partner or the bridge, which are Claude's. SOURCES NOT HUMAN-VERIFIED. SOURCE SWAP 2026-11-27: the Corpus citation (argot_es.es-academic.com) is replaced by RAE's papa entry, which carries 'ni papa' as loc. pron. meaning 'nada', with the example 'No sabe, no entiende ni papa.' Note the headword is 'ni papa' alone — RAE does not lemmatise 'no entender ni papa', the negation comes from the sentence."
   },
   "createdOn": "2026-08-14",
   "retiredReason": null

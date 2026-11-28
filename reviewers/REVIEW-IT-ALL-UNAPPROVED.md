@@ -2,7 +2,7 @@
 
 **111 entries.** Exam relevance: CILS oral safety is a selling point — check the formality tags.
 
-Generated 2026-11-27.
+Generated 2026-11-28.
 
 This is the whole backlog, not a sample. It is long on purpose — nothing is
 being held back for a later round.
@@ -557,7 +557,6 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *I've sent the application off. Here goes nothing.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - ⚑ **QUESTION:** these are religious invocations used by secular speakers, which is normal in both languages, but confirm neither reads as devout rather than idiomatic — a subscriber saying this to an actually religious colleague should not land oddly.
-- *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -568,8 +567,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Stavamo sistemando la cosa tra noi finché lui non ci ha messo il becco.
   — *We were sorting it out between ourselves until he stuck his oar in.*
 - **register:** colloquial · **exam:** avoid_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** is 'metterci il becco' as common as 'mettere bocca'? Reverso shows both.
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** is 'metterci il becco' as common as 'mettere bocca'? Reverso shows both. SOURCE SWAP 2026-11-27: the Reverso citation is replaced by Treccani's becco(1), which carries 'mettere il b. in un affare, in un discorso, voler dire la propria, interloquire, soprattutto senza esserne richiesti o senza intendersene'.  is 'metterci il becco' current as a standalone form, or should the entry use Treccani's 'mettere il becco in un discorso'? SOURCE SWAP 2026-11-27: the jergasdehablahispana citation is replaced by RAE's cuchara entry, which lemmatises the forma compleja 'meter su cuchara alguien'.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -691,7 +689,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Non mandare ancora il report. La gatta frettolosa fece i gattini ciechi.
   — *Don't send the report yet — more haste, less speed.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** is that right, and is either markedly more common in speech? Sources here show both. FOURTH cat entry across bank and queue — saturation check before scheduling.
+- ⚑ **QUESTION:** is that right, and is either markedly more common in speech? Sources here show both. FOURTH cat entry across bank and queue — saturation check before scheduling. SOURCE SWAP 2026-11-27: the carm.es education PDF is replaced by RAE's vestir entry, which lemmatises the expression exactly: 'visteme despacio, que tengo prisa ... Usado para encarecer la necesidad de no proceder atropelladamente.' RAE also records the variant 'visteme despacio, que estoy de prisa'.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -872,7 +870,6 @@ Nothing outstanding on these. Four ticks each, or a line if something is off.
 - **example:** Regalargli un'altra cravatta è come portare acqua al mare: ne ha già un cassetto pieno.
   — *Giving him another tie is pointless — he already has a drawerful.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -973,7 +970,6 @@ Nothing outstanding on these. Four ticks each, or a line if something is off.
 - **example:** Per quel che vale, ho fatto la stessa pratica l'anno scorso e ci sono volute tre settimane.
   — *For what it's worth, I did the same paperwork last year and it took three weeks.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 

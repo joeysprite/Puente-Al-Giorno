@@ -4,7 +4,7 @@
 claims to adjudicate, no unanswered questions. Every one is waiting only on a
 native ear. LatAm-default audience: anything Peninsular-only must say so.
 
-Generated 2026-11-27.
+Generated 2026-11-28.
 
 ### How to return this
 

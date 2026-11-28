@@ -39,9 +39,9 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "Corpus",
-        "url": "https://sapere.virgilio.it/modi-di-dire/portare-acqua-al-mare-2077",
-        "headword": "portare acqua al mare",
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/acqua/",
+        "headword": "acqua (locuz. «portar acqua al mare»)",
         "verifiedOn": null,
         "verifiedBy": null
       }
@@ -73,7 +73,7 @@
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 11). SOURCES ARE THE WEAK POINT OF THIS ENTRY AND BOTH NEED REPLACING BEFORE APPROVAL. Neither side has a dictionary-grade citation: the IT source is a modi-di-dire site (Virgilio Sapere), which is tier-C by our own standard, and the ES source is a bare Cervantes refranero root URL, not a ficha — I could not confirm a specific ficha exists for 'echar agua al mar'. The phrase is attested in Italian across several independent listings, so existence is not in doubt; the citation quality is. ACTION: find a Treccani or De Mauro headword for the IT side and an RAE/CVC ficha for the ES side, or downgrade this entry out of the Top picks. FOR THE ES REVIEWER: is 'echar agua al mar' live in MX, and is it more usually 'echar agua al mar' or 'llevar agua al mar'? regions is set conservatively to mx+es pending your answer."
+    "notes": "Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 11). SOURCES ARE THE WEAK POINT OF THIS ENTRY AND BOTH NEED REPLACING BEFORE APPROVAL. Neither side has a dictionary-grade citation: the IT source is a modi-di-dire site (Virgilio Sapere), which is tier-C by our own standard, and the ES source is a bare Cervantes refranero root URL, not a ficha — I could not confirm a specific ficha exists for 'echar agua al mar'. The phrase is attested in Italian across several independent listings, so existence is not in doubt; the citation quality is. ACTION: find a Treccani or De Mauro headword for the IT side and an RAE/CVC ficha for the ES side, or downgrade this entry out of the Top picks. FOR THE ES REVIEWER: is 'echar agua al mar' live in MX, and is it more usually 'echar agua al mar' or 'llevar agua al mar'? regions is set conservatively to mx+es pending your answer. SOURCE SWAP 2026-11-27: the sapere.virgilio.it citation is replaced by Treccani's acqua entry: 'portar a. al mare, portare qualche cosa in un luogo dove ce n'e gia in abbondanza'. NOTE THE FORM: Treccani lemmatises 'portar acqua al mare'; the entry uses 'portare acqua al mare'. Treccani also records the related but DIFFERENT proverb 'l'acqua va al mare' (fortune goes to those who already have enough) - do not conflate them."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

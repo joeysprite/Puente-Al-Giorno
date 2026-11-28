@@ -1,6 +1,6 @@
 # Stage 2 — source verification worksheet
 
-**223 citations across 240 entries.** Generated 2026-11-27.
+**223 citations across 240 entries.** Generated 2026-11-28.
 
 Only `jf` can sign this gate. Grouped by dictionary so you open each site once.
 
@@ -17,7 +17,7 @@ reviewers judge that — just whether the citation holds.
 - **headword isn't there** → write "absent". The citation gets replaced, and
   that is a finding, not a failure.
 
-### ⚑ 15 of these cannot be ticked
+### ⚑ 7 of these cannot be ticked
 
 Rows marked **CORPUS** cite a corpus or translation aggregator rather than a
 dictionary. There is no authority page to confirm, so these need the citation
@@ -26,7 +26,7 @@ still to do.
 
 ---
 
-## RAE (DLE) — 93 citations
+## RAE (DLE) — 97 citations
 
 | ✓ | id | lang | headword | claim the page must support | url |
 |---|---|---|---|---|---|
@@ -97,6 +97,7 @@ still to do.
 | [ ] | 0291 | es | **fiesta** | Happy holidays — covering the whole late-December season rather than one day. | https://dle.rae.es/fiesta |
 | [ ] | 0292 | es | **Nochebuena** | Christmas Eve — and in much of the Spanish-speaking world, the main celebration itself. | https://dle.rae.es/nochebuena |
 | [ ] | 0293 | es | **Dios** | Said before a risky attempt: whatever happens, happens — spoken as a handing-over of the outcome. | https://dle.rae.es/dios |
+| [ ] | 0295 | es | **meter su cuchara alguien** | To weigh in on something that is not your business, with an opinion nobody asked for. | https://dle.rae.es/cuchara |
 | [ ] | 0297 | es | **variar** | For a change — and, said drily, exactly the opposite: as usual, of course. | https://dle.rae.es/variar |
 | [ ] | 0298 | es | **natal** | The city where someone was born. | https://dle.rae.es/natal |
 | [ ] | 0300 | es | **oro** | Impressive appearances often hide something less valuable. | https://dle.rae.es/oro |
@@ -105,11 +106,14 @@ still to do.
 | [ ] | 0306 | es | **mano** | Hand in hand; holding hands, literally or figuratively. | https://dle.rae.es/mano |
 | [ ] | 0307 | es | **paso** | Step by step; one stage at a time. | https://dle.rae.es/paso |
 | [ ] | 0308 | es | **tarde** | Sooner or later; it will happen eventually. | https://dle.rae.es/tarde |
+| [ ] | 0309 | es | **vísteme despacio, que tengo prisa** | The more urgent something is, the more carefully it has to be done. | https://dle.rae.es/vestir |
+| [ ] | 0310 | es | **ni papa** | To understand nothing at all of what is being said. | https://dle.rae.es/papa |
 | [ ] | 0311 | es | **agarrado** | To be mean with money; to avoid paying whenever possible. | https://dle.rae.es/agarrado |
 | [ ] | 0312 | es | **rey** | The Three Wise Men — Melchior, Caspar, and Balthasar — who in Spanish and Latin American tradition visit on the night of January 5th bearing gifts. January 6th is their day, and for many families it outweighs Christmas as the real gift-giving occasion. | https://dle.rae.es/rey |
 | [ ] | 0313 | es | **posada** | To take part in the Mexican Advent ritual las posadas (16–24 December): each night a procession reenacts Mary and Joseph's search for shelter, going door to door and singing a call-and-response litany asking to be let in, until one house finally opens and the night's celebration begins. | https://dle.rae.es/posada |
 | [ ] | 0314 | es | **cabalgata** | The evening parade of January 5th in which the Three Kings appear in person — on floats, camels, or horseback — throwing sweets to the crowd along the route. It's the emotional peak of the whole season for children, who wake up to their gifts the next morning. First documented in Alcoy in 1866 (celebrated continuously since 1885), it spread across Spain through the early 20th century, reached Mexico in 1975 (Irapuato), and later Czechia and Poland. | https://dle.rae.es/cabalgata |
 | [ ] | 0315 | es | **noche** | Overnight; suddenly and without warning. | https://dle.rae.es/noche |
+| [ ] | 0316 | es | **un día sí y otro no** | On alternate days; every other day. | https://dle.rae.es/d%C3%ADa |
 | [ ] | 0317 | es | **faltar** | Said sarcastically when one more unwanted thing arrives on top of everything else. | https://dle.rae.es/faltar |
 | [ ] | 0318 | es | **uf** | An exhaled sound of weariness, annoyance or distaste — and, depending on tone, of relief. | https://dle.rae.es/uf |
 | [ ] | 0319 | es | **tiro** | To move or run extremely fast; to work flawlessly and at speed. | https://dle.rae.es/tiro |
@@ -124,7 +128,7 @@ still to do.
 | [ ] | 0328 | es | **inocentada** | What you shout after fooling someone on 28 December, Día de los Santos Inocentes, the Spanish-speaking world's prank day. The full line runs 'inocente palomita, que te dejaste engañar'. | https://dle.rae.es/inocentada |
 | [ ] | 0329 | es | **uva** | One grape for each stroke of midnight on 31 December, a wish or a month of luck with each. In Spain it's timed to the bells of the Puerta del Sol on television; Mexico keeps the custom too. | https://dle.rae.es/uva |
 
-## Treccani — 89 citations
+## Treccani — 93 citations
 
 | ✓ | id | lang | headword | claim the page must support | url |
 |---|---|---|---|---|---|
@@ -147,6 +151,7 @@ still to do.
 | [ ] | 0248 | it | **pelle** | To be unable to contain one's excitement or impatience. | https://www.treccani.it/vocabolario/pelle/ |
 | [ ] | 0249 | it | **osso** | To be tough — a person or obstacle that does not give way easily. | https://www.treccani.it/vocabolario/osso/ |
 | [ ] | 0250 | it | **peperone** | To blush deeply, usually from embarrassment. | https://www.treccani.it/vocabolario/peperone/ |
+| [ ] | 0251 | it | **acqua (locuz. «portar acqua al mare»)** | To do something entirely pointless, adding to what is already abundant. | https://www.treccani.it/vocabolario/acqua/ |
 | [ ] | 0252 | it | **diavolo** | A violent, howling wind. | https://www.treccani.it/vocabolario/diavolo/ |
 | [ ] | 0253 | it | **essere** | Be that as it may; in any case. | https://www.treccani.it/vocabolario/essere2/ |
 | [ ] | 0254 | it | **gamba** | To be capable, sharp and dependable — as a person, not only at one task. | https://www.treccani.it/vocabolario/gamba/ |
@@ -186,6 +191,9 @@ still to do.
 | [ ] | 0290 | it | **Natale** | Merry Christmas. | https://www.treccani.it/vocabolario/natale/ |
 | [ ] | 0291 | it | **festa** | Happy holidays — covering the whole late-December season rather than one day. | https://www.treccani.it/vocabolario/festa/ |
 | [ ] | 0292 | it | **vigilia** | Christmas Eve. | https://www.treccani.it/vocabolario/vigilia/ |
+| [ ] | 0293 | it | **mandare (locuz. «che Dio ce la mandi buona»)** | Said before a risky attempt: let's hope this goes well. | https://www.treccani.it/vocabolario/mandare/ |
+| [ ] | 0294 | it | **valere (locuz. «per quel che vale»)** | Offered as a modest preface: this may not count for much, but here it is. | https://www.treccani.it/vocabolario/valere/ |
+| [ ] | 0295 | it | **becco (locuz. «mettere il becco in un affare»)** | To butt into a conversation or matter with an opinion nobody asked for. | https://www.treccani.it/vocabolario/becco1/ |
 | [ ] | 0297 | it | **cambiare** | For a change — and, said drily, exactly the opposite: as usual, of course. | https://www.treccani.it/vocabolario/cambiare_(Sinonimi-e-Contrari)/ |
 | [ ] | 0298 | it | **natale** | The city where someone was born. | https://www.treccani.it/vocabolario/natale1/ |
 | [ ] | 0299 | it | **abito** | Outward appearance does not tell you what someone actually is. | https://www.treccani.it/vocabolario/abito/ |
@@ -240,26 +248,6 @@ still to do.
 | [ ] | 0256 | it | **comunque** | In any case; be that as it may. | https://dizionario.internazionale.it/parola/comunque |
 | [ ] | 0310 | it | **tubo** | To understand nothing at all of what is being said. | https://dizionario.internazionale.it/parola/tubo |
 
-## Corpus — 15 citations
-
-| ✓ | id | lang | headword | claim the page must support | url |
-|---|---|---|---|---|---|
-| [ ] | 0243 | es | **hacer[se] {como} que la virgen [le] habla** | To pretend not to notice or understand, usually to dodge a responsibility. | **CORPUS — replace, do not tick** |
-| [ ] | 0251 | es | **echar agua al mar** | To do something entirely pointless, adding to what is already abundant. | **CORPUS — replace, do not tick** |
-| [ ] | 0251 | it | **portare acqua al mare** | To do something entirely pointless, adding to what is already abundant. | **CORPUS — replace, do not tick** |
-| [ ] | 0255 | es | **la última Coca-Cola del desierto** | To think far too highly of oneself; to act as though one were irreplaceable. | **CORPUS — replace, do not tick** |
-| [ ] | 0293 | it | **che Dio ce la mandi buona** | Said before a risky attempt: let's hope this goes well. | **CORPUS — replace, do not tick** |
-| [ ] | 0294 | es | **for what it's worth → por si sirve de algo** | Offered as a modest preface: this may not help, but here it is. | **CORPUS — replace, do not tick** |
-| [ ] | 0294 | it | **per quel che vale** | Offered as a modest preface: this may not count for much, but here it is. | **CORPUS — replace, do not tick** |
-| [ ] | 0295 | es | **meter {la/su} cuchara** | To weigh in on something that is not your business, with an opinion nobody asked for. | **CORPUS — replace, do not tick** |
-| [ ] | 0295 | it | **metterci il becco** | To butt into a conversation or matter with an opinion nobody asked for. | **CORPUS — replace, do not tick** |
-| [ ] | 0296 | it | **pentola guardata non bolle mai** | Waiting for something makes it feel as though it will never arrive. | **CORPUS — replace, do not tick** |
-| [ ] | 0305 | es | **descubrir el agua tibia** | To present something long obvious as though it were a discovery. | **CORPUS — replace, do not tick** |
-| [ ] | 0309 | es | **vísteme despacio que tengo prisa** | The more urgent something is, the more carefully it has to be done. | **CORPUS — replace, do not tick** |
-| [ ] | 0310 | es | **no entender ni papa** | To understand nothing at all of what is being said. | **CORPUS — replace, do not tick** |
-| [ ] | 0316 | es | **un día sí y otro no** | On alternate days; every other day. | **CORPUS — replace, do not tick** |
-| [ ] | 0319 | it | **andare come un treno** | To move or run extremely fast; to work flawlessly and at speed. | **CORPUS — replace, do not tick** |
-
 ## Cervantes — 9 citations
 
 | ✓ | id | lang | headword | claim the page must support | url |
@@ -273,6 +261,18 @@ still to do.
 | [ ] | 0299 | es | **el hábito no hace al monje** | Outward appearance does not tell you what someone actually is. | https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=58589 |
 | [ ] | 0301 | es | **del dicho al hecho hay mucho trecho** | Saying you will do something is a long way from doing it. | https://cvc.cervantes.es/lengua/refranero/ |
 | [ ] | 0303 | es | **quien siembra vientos recoge tempestades** | Actions that stir up trouble come back multiplied. | https://cvc.cervantes.es/lengua/refranero/ |
+
+## Corpus — 7 citations
+
+| ✓ | id | lang | headword | claim the page must support | url |
+|---|---|---|---|---|---|
+| [ ] | 0243 | es | **hacer[se] {como} que la virgen [le] habla** | To pretend not to notice or understand, usually to dodge a responsibility. | **CORPUS — replace, do not tick** |
+| [ ] | 0251 | es | **echar agua al mar** | To do something entirely pointless, adding to what is already abundant. | **CORPUS — replace, do not tick** |
+| [ ] | 0255 | es | **la última Coca-Cola del desierto** | To think far too highly of oneself; to act as though one were irreplaceable. | **CORPUS — replace, do not tick** |
+| [ ] | 0294 | es | **for what it's worth → por si sirve de algo** | Offered as a modest preface: this may not help, but here it is. | **CORPUS — replace, do not tick** |
+| [ ] | 0296 | it | **pentola guardata non bolle mai** | Waiting for something makes it feel as though it will never arrive. | **CORPUS — replace, do not tick** |
+| [ ] | 0305 | es | **descubrir el agua tibia** | To present something long obvious as though it were a discovery. | **CORPUS — replace, do not tick** |
+| [ ] | 0319 | it | **andare come un treno** | To move or run extremely fast; to work flawlessly and at speed. | **CORPUS — replace, do not tick** |
 
 ---
 

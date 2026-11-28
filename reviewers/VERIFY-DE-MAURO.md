@@ -1,6 +1,6 @@
 # Stage 2 — source verification worksheet
 
-**17 citations across 240 entries.** Generated 2026-11-27.
+**17 citations across 240 entries.** Generated 2026-11-28.
 
 Only `jf` can sign this gate. Grouped by dictionary so you open each site once.
 

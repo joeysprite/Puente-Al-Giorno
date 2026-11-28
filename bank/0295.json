@@ -18,9 +18,9 @@
     "regionNote": "Attested across Latin America; Spain more usually says 'meter baza'. Which form a given speaker reaches for varies by region and by context — reviewer to sharpen if they want it sharpened.",
     "sources": [
       {
-        "authority": "Corpus",
-        "url": "https://www.jergasdehablahispana.org/index.php?pais=mx&palabra=meter+la+cuchara&tipobusqueda=3",
-        "headword": "meter {la/su} cuchara",
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/cuchara",
+        "headword": "meter su cuchara alguien",
         "verifiedOn": null,
         "verifiedBy": null
       }
@@ -40,9 +40,9 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "Corpus",
-        "url": "https://context.reverso.net/traduzione/inglese-italiano/My+two+cents...+...",
-        "headword": "metterci il becco",
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/becco1/",
+        "headword": "becco (locuz. «mettere il becco in un affare»)",
         "verifiedOn": null,
         "verifiedBy": null
       }
@@ -75,7 +75,7 @@
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01 from an English seed ('my two cents'), which did NOT produce the pair it looked like it would — see the finding below. COMPETING PAIRING ALREADY IN THE QUEUE: CANDIDATES.md L316 pairs 'meter la cuchara' with 'mettere lo zampino' (paw). I have used 'metterci il becco' instead because zampino leans toward having a hand in something, often covertly, while becco is specifically about speaking up uninvited, which is what the Spanish does. JOE TO DECIDE which survives; they should not both be banked against the same Spanish side while the multiple-pairings policy is off. THE 'MY TWO CENTS' FINDING, worth recording whatever happens to this entry: neither Spanish nor Italian has a native self-deprecating way to offer an opinion. Both simply calque the English — 'mis dos centavos', 'i miei due centesimi' — and Italian sources describe theirs explicitly as a forum borrowing from English. The native phrases in both languages (meter la cuchara, metterci il becco, meter baza, dire la mia) are aimed at someone ELSE and are critical. That asymmetry may be a better entry than this one, but it would be an entry about an absence, which the bank has no shape for yet (see the Unmatched tier question). SOURCES ARE CORPUS-GRADE ON BOTH SIDES AND BOTH NEED BETTER — RAE has 'meter alguien su cucharada' per a secondary source, so check RAE `cuchara`/`cucharada` directly; for Italian check Treccani `becco`. ES REVIEWER: regions set mx/co/ar and deliberately vague about which form dominates where, per the standing regional principle — sharpen it if you want, and your name goes on it. IT REVIEWER: is 'metterci il becco' as common as 'mettere bocca'? Reverso shows both."
+    "notes": "Drafted by Claude 2026-08-01 from an English seed ('my two cents'), which did NOT produce the pair it looked like it would — see the finding below. COMPETING PAIRING ALREADY IN THE QUEUE: CANDIDATES.md L316 pairs 'meter la cuchara' with 'mettere lo zampino' (paw). I have used 'metterci il becco' instead because zampino leans toward having a hand in something, often covertly, while becco is specifically about speaking up uninvited, which is what the Spanish does. JOE TO DECIDE which survives; they should not both be banked against the same Spanish side while the multiple-pairings policy is off. THE 'MY TWO CENTS' FINDING, worth recording whatever happens to this entry: neither Spanish nor Italian has a native self-deprecating way to offer an opinion. Both simply calque the English — 'mis dos centavos', 'i miei due centesimi' — and Italian sources describe theirs explicitly as a forum borrowing from English. The native phrases in both languages (meter la cuchara, metterci il becco, meter baza, dire la mia) are aimed at someone ELSE and are critical. That asymmetry may be a better entry than this one, but it would be an entry about an absence, which the bank has no shape for yet (see the Unmatched tier question). SOURCES ARE CORPUS-GRADE ON BOTH SIDES AND BOTH NEED BETTER — RAE has 'meter alguien su cucharada' per a secondary source, so check RAE `cuchara`/`cucharada` directly; for Italian check Treccani `becco`. ES REVIEWER: regions set mx/co/ar and deliberately vague about which form dominates where, per the standing regional principle — sharpen it if you want, and your name goes on it. IT REVIEWER: is 'metterci il becco' as common as 'mettere bocca'? Reverso shows both. SOURCE SWAP 2026-11-27: the Reverso citation is replaced by Treccani's becco(1), which carries 'mettere il b. in un affare, in un discorso, voler dire la propria, interloquire, soprattutto senza esserne richiesti o senza intendersene'. NOTE THE FORM: the attested locution is 'mettere il becco in...', not the bare 'metterci il becco' the entry currently uses. IT REVIEWER: is 'metterci il becco' current as a standalone form, or should the entry use Treccani's 'mettere il becco in un discorso'? SOURCE SWAP 2026-11-27: the jergasdehablahispana citation is replaced by RAE's cuchara entry, which lemmatises the forma compleja 'meter su cuchara alguien'. NOTE THE FORM: RAE has the POSSESSIVE, 'meter SU cuchara'; the entry's text uses 'meter la cuchara'. ES REVIEWER: in MX is 'meter la cuchara' the everyday form, with 'meter su cuchara' the dictionary's lemma shape? If so the entry text stands and only the headword changes."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

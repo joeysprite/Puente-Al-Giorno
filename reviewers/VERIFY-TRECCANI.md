@@ -1,6 +1,6 @@
 # Stage 2 — source verification worksheet
 
-**89 citations across 240 entries.** Generated 2026-11-27.
+**93 citations across 240 entries.** Generated 2026-11-28.
 
 Only `jf` can sign this gate. Grouped by dictionary so you open each site once.
 
@@ -19,7 +19,7 @@ reviewers judge that — just whether the citation holds.
 
 ---
 
-## Treccani — 89 citations
+## Treccani — 93 citations
 
 | ✓ | id | lang | headword | claim the page must support | url |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0248 | it | **pelle** | To be unable to contain one's excitement or impatience. | https://www.treccani.it/vocabolario/pelle/ |
 | [ ] | 0249 | it | **osso** | To be tough — a person or obstacle that does not give way easily. | https://www.treccani.it/vocabolario/osso/ |
 | [ ] | 0250 | it | **peperone** | To blush deeply, usually from embarrassment. | https://www.treccani.it/vocabolario/peperone/ |
+| [ ] | 0251 | it | **acqua (locuz. «portar acqua al mare»)** | To do something entirely pointless, adding to what is already abundant. | https://www.treccani.it/vocabolario/acqua/ |
 | [ ] | 0252 | it | **diavolo** | A violent, howling wind. | https://www.treccani.it/vocabolario/diavolo/ |
 | [ ] | 0253 | it | **essere** | Be that as it may; in any case. | https://www.treccani.it/vocabolario/essere2/ |
 | [ ] | 0254 | it | **gamba** | To be capable, sharp and dependable — as a person, not only at one task. | https://www.treccani.it/vocabolario/gamba/ |
@@ -81,6 +82,9 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0290 | it | **Natale** | Merry Christmas. | https://www.treccani.it/vocabolario/natale/ |
 | [ ] | 0291 | it | **festa** | Happy holidays — covering the whole late-December season rather than one day. | https://www.treccani.it/vocabolario/festa/ |
 | [ ] | 0292 | it | **vigilia** | Christmas Eve. | https://www.treccani.it/vocabolario/vigilia/ |
+| [ ] | 0293 | it | **mandare (locuz. «che Dio ce la mandi buona»)** | Said before a risky attempt: let's hope this goes well. | https://www.treccani.it/vocabolario/mandare/ |
+| [ ] | 0294 | it | **valere (locuz. «per quel che vale»)** | Offered as a modest preface: this may not count for much, but here it is. | https://www.treccani.it/vocabolario/valere/ |
+| [ ] | 0295 | it | **becco (locuz. «mettere il becco in un affare»)** | To butt into a conversation or matter with an opinion nobody asked for. | https://www.treccani.it/vocabolario/becco1/ |
 | [ ] | 0297 | it | **cambiare** | For a change — and, said drily, exactly the opposite: as usual, of course. | https://www.treccani.it/vocabolario/cambiare_(Sinonimi-e-Contrari)/ |
 | [ ] | 0298 | it | **natale** | The city where someone was born. | https://www.treccani.it/vocabolario/natale1/ |
 | [ ] | 0299 | it | **abito** | Outward appearance does not tell you what someone actually is. | https://www.treccani.it/vocabolario/abito/ |
@@ -281,7 +285,7 @@ reviewers judge that — just whether the citation holds.
 | 0248 | No caber en sí / Non stare più nella pelle | needs_review | 1 |
 | 0249 | Ser un hueso duro de roer / Essere un osso duro | needs_review | 1 |
 | 0250 | Ponerse rojo como un tomate / Diventare rosso come un peperone | needs_review | 1 |
-| 0251 | Echar agua al mar / Portare acqua al mare | needs_review | 0 |
+| 0251 | Echar agua al mar / Portare acqua al mare | needs_review | 1 |
 | 0252 | Un viento de mil demonios / Un vento del diavolo | needs_review | 1 |
 | 0253 | Sea como sea / Sia come sia | needs_review | 1 |
 | 0254 | Ser un hacha / Essere in gamba | needs_review | 1 |
@@ -322,9 +326,9 @@ reviewers judge that — just whether the citation holds.
 | 0290 | ¡Feliz Navidad! / Buon Natale! | needs_review | 1 |
 | 0291 | ¡Felices fiestas! / Buone feste! | needs_review | 1 |
 | 0292 | Nochebuena / La vigilia di Natale | needs_review | 1 |
-| 0293 | Que sea lo que Dios quiera / Che Dio ce la mandi buona | needs_review | 0 |
-| 0294 | Por si sirve de algo / Per quel che vale | needs_review | 0 |
-| 0295 | Meter la cuchara / Metterci il becco | needs_review | 0 |
+| 0293 | Que sea lo que Dios quiera / Che Dio ce la mandi buona | needs_review | 1 |
+| 0294 | Por si sirve de algo / Per quel che vale | needs_review | 1 |
+| 0295 | Meter la cuchara / Metterci il becco | needs_review | 1 |
 | 0296 | Quien espera, desespera / La pentola guardata non bolle mai | needs_review | 0 |
 | 0297 | Para variar / Tanto per cambiare | needs_review | 1 |
 | 0298 | Ciudad natal / Città natale | needs_review | 1 |

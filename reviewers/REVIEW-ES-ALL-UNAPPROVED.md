@@ -2,7 +2,7 @@
 
 **111 entries.** LatAm-default audience: anything Peninsular-only must say so.
 
-Generated 2026-11-27.
+Generated 2026-11-28.
 
 This is the whole backlog, not a sample. It is long on purpose — nothing is
 being held back for a later round.
@@ -256,7 +256,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *Explaining the rules to him again is pointless — he does as he likes regardless.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es · **status:** needs_review
 - ⚑ **REGION:** Wider LatAm currency plausible but unverified — reviewer to extend or trim.
-- ⚑ **QUESTION:** is 'echar agua al mar' live in MX, and is it more usually 'echar agua al mar' or 'llevar agua al mar'? regions is set conservatively to mx+es pending your answer.
+- ⚑ **QUESTION:** is 'echar agua al mar' live in MX, and is it more usually 'echar agua al mar' or 'llevar agua al mar'? regions is set conservatively to mx+es pending your answer. SOURCE SWAP 2026-11-27: the sapere.virgilio.it citation is replaced by Treccani's acqua entry: 'portar a. al mare, portare qualche cosa in un luogo dove ce n'e gia in abbondanza'.
 - *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
@@ -539,8 +539,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *We were sorting it out between ourselves until he stuck his oar in.*
 - **register:** colloquial · **exam:** avoid_in_exam · **regions:** mx, co, ar · **status:** needs_review
 - ⚑ **REGION:** Attested across Latin America; Spain more usually says 'meter baza'. Which form a given speaker reaches for varies by region and by context — reviewer to sharpen if they want it sharpened.
-- ⚑ **QUESTION:** (context: SOURCES ARE CORPUS-GRADE ON BOTH SIDES AND BOTH NEED BETTER — RAE has 'meter alguien su cucharada' per a secondary source, so check RAE `cuchara`/`cucharada` directly; for Italian check Treccani `becco`.) regions set mx/co/ar and deliberately vague about which form dominates where, per the standing regional principle — sharpen it if you want, and your name goes on it.
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** (context: SOURCES ARE CORPUS-GRADE ON BOTH SIDES AND BOTH NEED BETTER — RAE has 'meter alguien su cucharada' per a secondary source, so check RAE `cuchara`/`cucharada` directly; for Italian check Treccani `becco`.) regions set mx/co/ar and deliberately vague about which form dominates where, per the standing regional principle — sharpen it if you want, and your name goes on it.  in MX is 'meter la cuchara' the everyday form, with 'meter su cuchara' the dictionary's lemma shape? If so the entry text stands and only the headword changes.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -609,7 +608,6 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *He talked me through the contract twice and I didn't follow a word.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
 - ⚑ **QUESTION:** 'ni papa' is Peninsular-attested in the sources I found (Diccionario del Argot, corpus citations). Is it as live in MX, or does MX prefer 'ni maíz', 'ni jota', or a vulgar form? regions is set pan-regional on assumption — trim it.
-- *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -667,7 +665,6 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
 - ⚑ **REGION:** Chosen deliberately as the pan-regional form. Other variants exist and are NOT equally clear — see the trap below and the review note.
 - ⚑ **QUESTION:** 'S SIGNATURE. Mexican Spanish has 'cada tercer día' for what other varieties call 'cada dos días' — the Mexican form counts INCLUSIVELY (take it, skip a day, take it again = day 1, 2, 3) while the other counts the interval. Two WordReference threads document native speakers disagreeing about this at length, and a medical interpreter in one of them says they default to 'un día sí, un día no' precisely because the numbered forms get patients' dosing wrong. That is a real-stakes trap and better than anything the surface similarity offers. I have deliberately kept the bridge and the it_to_es note NON-SPECIFIC about which region uses which form, per the standing regional principle — the sources do name Mexico, but pinning a counting convention to a country is exactly the kind of claim that needs a native signature.  (context: I have deliberately kept the bridge and the it_to_es note NON-SPECIFIC about which region uses which form, per the standing regional principle — the sources do name Mexico, but pinning a counting convention to a country is exactly the kind of claim that needs a native signature.) if you are willing to name it, the entry gets much sharper and your id carries it. Also confirm 'cada tercer día' really is the MX default, and whether the ambiguity is felt or merely theoretical. ES SOURCE IS A FORUM and must be replaced before approval — check whether RAE carries the locution under `día`. Drafted by Claude 2026-08-14 from a @learnandloveitalian carousel
-- *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -1046,7 +1043,6 @@ Nothing outstanding on these. Four ticks each, or a line if something is off.
 - **example:** No mandes el informe todavía. Vísteme despacio que tengo prisa.
   — *Don't send the report yet — more haste, less speed.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
