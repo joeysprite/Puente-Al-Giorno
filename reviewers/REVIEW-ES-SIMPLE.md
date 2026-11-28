@@ -665,8 +665,8 @@ send the full record separately.
 
 - **lit.** "at the force"
 - **meaning:** Necessarily; inevitably — or under duress.
-- **example:** Tuve que ir a la fuerza.
-  — *I had to go whether I liked it or not.*
+- **example:** Tengo que ir a la fuerza.
+  — *I have to go whether I like it or not.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - ⚑ **REGION:** Mexico also says 'a fuerzas' (colloquial).
 

@@ -41,9 +41,9 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "Corpus",
-        "url": "https://en.bab.la/dictionary/italian-english/pentola-guardata-non-bolle-mai",
-        "headword": "pentola guardata non bolle mai",
+        "authority": "Native reviewer",
+        "headword": "La pentola guardata non bolle mai",
+        "attestedBy": "native-it-03",
         "verifiedOn": null,
         "verifiedBy": null
       }
@@ -76,7 +76,7 @@
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01 from an English seed ('a watched pot never boils'). ES→EN EQUIVALENCE IS WELL CORROBORATED: Tureng, Glosbe, diccionarios.com and a published Spanish survival-phrase dictionary all give 'quien/el que espera, desespera' as the translation of the English proverb. The ES citation here is nonetheless a bare Cervantes refranero ROOT url, not a ficha — the same defect as 0251, 0277 and 0283, now affecting four entries and worth fixing as one job. IT SIDE IS CORPUS-ONLY: bab.la carries it, and multiple Italian proverb sites gloss it consistently, but I found no Treccani or De Mauro headword. CHECK BOTH. THE SICILIAN ORIGIN IS STATED AS FACT IN THE BRIDGE AND IS SOURCED ONLY TO PROVERB SITES — several independently trace the standard Italian to 'A pignata taliata un vugghi mai', but that is not a dictionary-grade claim. IT REVIEWER: is the Sicilian derivation accepted, or folk etymology? If uncertain, the clause should be cut rather than softened. ALSO FOR THE IT REVIEWER: is this proverb actually current in standard Italian, or does it read as a regionalism or as a translation of the English? That is the question that decides the entry. SECOND SEED IN THE SAME REQUEST — 'boil the ocean' — was NOT drafted: see the note added to CANDIDATES.md."
+    "notes": "IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'La pentola guardata non bolle mai' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01 from an English seed ('a watched pot never boils'). ES→EN EQUIVALENCE IS WELL CORROBORATED: Tureng, Glosbe, diccionarios.com and a published Spanish survival-phrase dictionary all give 'quien/el que espera, desespera' as the translation of the English proverb. The ES citation here is nonetheless a bare Cervantes refranero ROOT url, not a ficha — the same defect as 0251, 0277 and 0283, now affecting four entries and worth fixing as one job. IT SIDE IS CORPUS-ONLY: bab.la carries it, and multiple Italian proverb sites gloss it consistently, but I found no Treccani or De Mauro headword. CHECK BOTH. THE SICILIAN ORIGIN IS STATED AS FACT IN THE BRIDGE AND IS SOURCED ONLY TO PROVERB SITES — several independently trace the standard Italian to 'A pignata taliata un vugghi mai', but that is not a dictionary-grade claim. IT REVIEWER: is the Sicilian derivation accepted, or folk etymology? If uncertain, the clause should be cut rather than softened. ALSO FOR THE IT REVIEWER: is this proverb actually current in standard Italian, or does it read as a regionalism or as a translation of the English? That is the question that decides the entry. SECOND SEED IN THE SAME REQUEST — 'boil the ocean' — was NOT drafted: see the note added to CANDIDATES.md."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

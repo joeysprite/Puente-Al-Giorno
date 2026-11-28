@@ -17,13 +17,6 @@ reviewers judge that — just whether the citation holds.
 - **headword isn't there** → write "absent". The citation gets replaced, and
   that is a finding, not a failure.
 
-### ⚑ 7 of these cannot be ticked
-
-Rows marked **CORPUS** cite a corpus or translation aggregator rather than a
-dictionary. There is no authority page to confirm, so these need the citation
-**replaced**, not verified. They are listed so they are not mistaken for work
-still to do.
-
 ---
 
 ## RAE (DLE) — 97 citations
@@ -262,17 +255,17 @@ still to do.
 | [ ] | 0301 | es | **del dicho al hecho hay mucho trecho** | Saying you will do something is a long way from doing it. | https://cvc.cervantes.es/lengua/refranero/ |
 | [ ] | 0303 | es | **quien siembra vientos recoge tempestades** | Actions that stir up trouble come back multiplied. | https://cvc.cervantes.es/lengua/refranero/ |
 
-## Corpus — 7 citations
+## Native reviewer — 7 citations
 
 | ✓ | id | lang | headword | claim the page must support | url |
 |---|---|---|---|---|---|
-| [ ] | 0243 | es | **hacer[se] {como} que la virgen [le] habla** | To pretend not to notice or understand, usually to dodge a responsibility. | **CORPUS — replace, do not tick** |
-| [ ] | 0251 | es | **echar agua al mar** | To do something entirely pointless, adding to what is already abundant. | **CORPUS — replace, do not tick** |
-| [ ] | 0255 | es | **la última Coca-Cola del desierto** | To think far too highly of oneself; to act as though one were irreplaceable. | **CORPUS — replace, do not tick** |
-| [ ] | 0294 | es | **for what it's worth → por si sirve de algo** | Offered as a modest preface: this may not help, but here it is. | **CORPUS — replace, do not tick** |
-| [ ] | 0296 | it | **pentola guardata non bolle mai** | Waiting for something makes it feel as though it will never arrive. | **CORPUS — replace, do not tick** |
-| [ ] | 0305 | es | **descubrir el agua tibia** | To present something long obvious as though it were a discovery. | **CORPUS — replace, do not tick** |
-| [ ] | 0319 | it | **andare come un treno** | To move or run extremely fast; to work flawlessly and at speed. | **CORPUS — replace, do not tick** |
+| [ ] | 0243 | es | **Hacerse como que la virgen le habla** | To pretend not to notice or understand, usually to dodge a responsibility. | — |
+| [ ] | 0251 | es | **Echar agua al mar** | To do something entirely pointless, adding to what is already abundant. | — |
+| [ ] | 0255 | es | **Creerse la última Coca-Cola del desierto** | To think far too highly of oneself; to act as though one were irreplaceable. | — |
+| [ ] | 0294 | es | **Por si sirve de algo** | Offered as a modest preface: this may not help, but here it is. | — |
+| [ ] | 0296 | it | **La pentola guardata non bolle mai** | Waiting for something makes it feel as though it will never arrive. | — |
+| [ ] | 0305 | es | **Descubrir el agua tibia** | To present something long obvious as though it were a discovery. | — |
+| [ ] | 0319 | it | **Andare come un treno** | To move or run extremely fast; to work flawlessly and at speed. | — |
 
 ---
 

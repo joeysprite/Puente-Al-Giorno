@@ -578,8 +578,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Smetti di controllare il forno ogni due minuti: la pentola guardata non bolle mai.
   — *Stop checking the oven every two minutes — a watched pot never boils.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** is the Sicilian derivation accepted, or folk etymology? If uncertain, the clause should be cut rather than softened.  is this proverb actually current in standard Italian, or does it read as a regionalism or as a translation of the English? That is the question that decides the entry. SECOND SEED IN THE SAME REQUEST — 'boil the ocean' — was NOT drafted: see the note added to CANDIDATES.md.
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'La pentola guardata non bolle mai' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01 from an English seed ('a watched pot never boils'). […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -756,8 +755,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Gli hanno cambiato la batteria e adesso la macchina va come un treno.
   — *They put a new battery in and now the car flies.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split.) please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at al […]
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Andare come un treno' is real and current in your variety, and where it is used — the entry cannot ship on anything else. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 

@@ -61,7 +61,8 @@ pins are hard and seasons are soft.
 
     "sources": [                    // >= 1 required for approval
       {
-        "authority": "RAE (DLE)",   // RAE | Treccani | De Mauro | Cervantes | Corpus
+        "authority": "RAE (DLE)",   // RAE (DLE) | Treccani | De Mauro | Cervantes
+                                    // | Corpus | Native reviewer  — see below
         "url": "https://dle.rae.es/salir",
         "headword": "salir",
         "verifiedOn": "2026-07-12", // when a HUMAN opened the page
@@ -154,12 +155,58 @@ Run `node tools/validate.mjs` on every commit. Two severities:
 - filename matches `id`; `id` unique across the bank
 - both `es` and `it` complete: `text`, `literal`, `meaning`, `example`,
   `exampleTranslation`, `register`, `formality`, non-empty `regions`
-- both sides have `sources.length >= 1`, each with a plausible `url`, an
-  `authority` from the enum, a `verifiedOn` that is not in the future, and a
-  `verifiedBy` present in `reviewers.json` **with role `verifier`**
+- both sides have `sources.length >= 1`, each with an `authority` from the enum,
+  a `verifiedOn` that is not in the future, and a `verifiedBy` present in
+  `reviewers.json` **with role `verifier`**. Every authority except
+  `Native reviewer` also needs a plausible `url`; that one takes no url and
+  requires `attestedBy` instead
 - `review.esReviewer` / `review.itReviewer` present in `reviewers.json` with role
   `reviewer` **and native in that language** (an Italian reviewer cannot sign off
   the Spanish side)
+
+### `Native reviewer` — when no dictionary will ever carry it
+
+**The problem.** The four dictionaries do not lemmatise living colloquialisms.
+RAE has no entry for *creerse la última Coca-Cola del desierto* and never will;
+Treccani does not carry *andare come un treno*. Under a dictionary-only rule a
+real, current, widely-used expression can never clear Stage 2 — not because
+anything is wrong with it, but because of where it sits in the language. Seven
+entries were stuck there.
+
+**The rule.** A named native reviewer attesting that an expression is real and
+current in their variety counts as the authority. This is ordinary
+lexicographic practice: for slang and regional colloquialism the native speaker
+*is* the primary source.
+
+```jsonc
+{
+  "authority": "Native reviewer",
+  "headword": "Creerse la última Coca-Cola del desierto",
+  "attestedBy": "native-mx-01",   // must be a reviewer for THIS language
+  "verifiedOn": "2026-12-02",
+  "verifiedBy": "jf"
+}
+```
+
+**What it costs, recorded so nobody has to rediscover it.** Stage 2 and Stage 3
+are separate gates on purpose: one asks whether a source says the expression
+exists, the other whether it sounds natural, and different people answer them
+so one person's error does not pass unchecked. An attestation collapses that —
+the reviewer becomes both the source and the judge of it.
+
+Three things keep it bounded:
+
+- the authority is stored **distinctly** rather than dressed up as a dictionary,
+  so *"how many shipping entries rest on no published source?"* stays a query
+- `attestedBy` must name a reviewer allowlisted **for that language**, so the
+  claim has an owner and an Italian reviewer cannot attest Spanish
+- `verifiedBy` still applies — the reviewer attests, `jf` records that the
+  attestation was received, so two people still touch the entry
+
+**Use it only where a dictionary genuinely cannot serve.** It is a floor for
+expressions lexicography has not reached, not a shortcut around a lookup. If
+RAE or Treccani carries the expression, cite it.
+
 - `bridge.note` non-empty and >= 40 chars (a one-liner is not a bridge)
 - `bridge.tags` non-empty, all from the enum
 - `bridge.interference` has **both** `es_to_it` and `it_to_es` keys present

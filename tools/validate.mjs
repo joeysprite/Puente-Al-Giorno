@@ -24,7 +24,28 @@ const FORMALITY = ["ok_in_exam", "neutral", "avoid_in_exam"];
 const CEFR = ["A2", "B1", "B2", "C1"];
 const STATUS = ["draft", "needs_review", "approved", "retired"];
 const SEASONS = ["winter", "spring", "summer", "autumn"];
-const AUTHORITIES = ["RAE (DLE)", "Treccani", "De Mauro", "Cervantes", "Corpus"];
+const AUTHORITIES = ["RAE (DLE)", "Treccani", "De Mauro", "Cervantes", "Corpus", "Native reviewer"];
+
+/**
+ * "Native reviewer" is an attestation, not a citation: a named reviewer from
+ * reviewers.json saying the expression is real and current in their variety.
+ * It exists because the four dictionaries do not lemmatise living
+ * colloquialisms — RAE has no entry for "la última Coca-Cola del desierto"
+ * and never will — so without it a real expression can never clear Stage 2.
+ *
+ * It costs something, and the cost is recorded here so nobody has to rediscover
+ * it. Stage 2 and Stage 3 are separate gates on purpose: one asks whether a
+ * source says the expression exists, the other whether it sounds natural, and
+ * they are answered by different people so that one person's error does not
+ * pass unchecked. An attestation collapses them — the reviewer becomes both
+ * the source and the judge of it.
+ *
+ * Two things keep that bounded. The authority is stored distinctly rather than
+ * dressed up as a dictionary, so "how many shipping entries rest on no
+ * published source?" stays answerable. And `attestedBy` must name the reviewer,
+ * so the claim has an owner.
+ */
+const ATTESTATION = "Native reviewer";
 
 const ES_REGIONS = ["es", "mx", "ar", "cl", "co", "pe", "uy", "ve", "cr", "latam"];
 const IT_REGIONS = ["it", "ch", "north", "south"];
@@ -212,7 +233,24 @@ function validateSide(entry, lang, where, reviewers, strict) {
     if (!AUTHORITIES.includes(src.authority)) {
       err(S, `\`authority\` must be one of ${AUTHORITIES.join(" | ")}`);
     }
-    if (!isNonEmptyString(src.url) || !isValidUrl(src.url)) {
+    if (src.authority === ATTESTATION) {
+      // An attestation has no page to link, so no url is required — but it
+      // must name who is attesting, and that name must be a real reviewer
+      // with the right to sign this language.
+      if (src.url != null && src.url !== "") err(S, "`Native reviewer` takes no `url` — it is an attestation, not a citation");
+      if (!isNonEmptyString(src.attestedBy)) {
+        err(S, "`Native reviewer` requires `attestedBy` naming the reviewer");
+      } else if (!reviewers.canReviewLang(src.attestedBy, lang)) {
+        err(
+          S,
+          `\`attestedBy\` "${src.attestedBy}" is not an allowlisted ${lang} reviewer — ` +
+            "an attestation is only worth the standing of the person making it"
+        );
+      }
+      // verifiedBy still applies: the reviewer attests, jf records that the
+      // attestation was received. Two people still touch the entry, which is
+      // the part of the two-gate design worth keeping.
+    } else if (!isNonEmptyString(src.url) || !isValidUrl(src.url)) {
       err(S, "`url` must be a real http(s) URL");
     } else {
       // A headword with a diacritic whose URL slug is the SAME word with the

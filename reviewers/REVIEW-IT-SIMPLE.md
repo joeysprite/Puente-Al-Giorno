@@ -2007,7 +2007,7 @@ send the full record separately.
 - **lit.** "in compensation"
 - **meaning:** To make up for it; on the other hand.
 - **example:** Paga poco; in compenso è vicino a casa.
-  — *It pays little; on the other hand it's near home.*
+  — *It pays little; in exchange, it's close to home.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right

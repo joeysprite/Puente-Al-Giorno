@@ -18,9 +18,9 @@
     "regionNote": "Latin American; not current in Spain, where 'tener muchos humos' or 'creerse el ombligo del mundo' do the same work. Reviewer to confirm the country list.",
     "sources": [
       {
-        "authority": "Corpus",
-        "url": "https://context.reverso.net/traduccion/espanol-italiano/la+%C3%BAltima+Coca-Cola+del+desierto",
-        "headword": "la última Coca-Cola del desierto",
+        "authority": "Native reviewer",
+        "headword": "Creerse la última Coca-Cola del desierto",
+        "attestedBy": "native-mx-01",
         "verifiedOn": null,
         "verifiedBy": null
       }
@@ -75,7 +75,7 @@
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 3 (CANDIDATES.md Top picks 20). SOURCES NOT HUMAN-VERIFIED, and the ES source is weak — Reverso is a corpus aggregator, not a dictionary, and no RAE/CVC citation exists for a phrase this informal and this recent. If the entry is kept, the ES side needs either a Mexican dictionary citation (see the standing authority-gap note on 0243) or acceptance that Corpus is the best available tier. AXIS MISMATCH IS THE ENTRY'S POINT but also its risk: IT = disdain for others, ES = inflated self-regard. If the reviewers judge the gap too wide, CANDIDATES.md logs 'tener humos' as the structurally closer ES alternate (verb + noun, same shape as avere la puzza). ES REVIEWER: (1) regions set mx/co/ar — trim or extend. (2) Is this current or does it read as dated slang? IT REVIEWER: does 'puzza sotto il naso' ever describe simple vanity, or is it always directed at others?"
+    "notes": "ES REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Creerse la última Coca-Cola del desierto' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01, batch 3 (CANDIDATES.md Top picks 20). SOURCES NOT HUMAN-VERIFIED, and the ES source is weak — Reverso is a corpus aggregator, not a dictionary, and no RAE/CVC citation exists for a phrase this informal and this recent. If the entry is kept, the ES side needs either a Mexican dictionary citation (see the standing authority-gap note on 0243) or acceptance that Corpus is the best available tier. AXIS MISMATCH IS THE ENTRY'S POINT but also its risk: IT = disdain for others, ES = inflated self-regard. If the reviewers judge the gap too wide, CANDIDATES.md logs 'tener humos' as the structurally closer ES alternate (verb + noun, same shape as avere la puzza). ES REVIEWER: (1) regions set mx/co/ar — trim or extend. (2) Is this current or does it read as dated slang? IT REVIEWER: does 'puzza sotto il naso' ever describe simple vanity, or is it always directed at others?"
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

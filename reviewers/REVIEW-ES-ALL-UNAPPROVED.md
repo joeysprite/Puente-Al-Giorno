@@ -166,8 +166,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *When the bill arrived, he suddenly found something else to look at.*
 - **register:** colloquial · **exam:** avoid_in_exam · **regions:** mx · **status:** needs_review
 - ⚑ **REGION:** Mexican, and not exportable — it turns on the Virgin of Guadalupe, so it does not travel to Spain or the Southern Cone. Recorded in the Academia Mexicana de la Lengua's Diccionario de Mexicanismos (2010), a differential dictionary that includes an item precisely because it is NOT used in Spain.
-- ⚑ **QUESTION:** (1) Which form is canonical — 'hacerse como que la virgen le habla' or 'hacerse que la virgen le habla' without como? Sources show both; I have used the longer one. (2) Is it more often heard as the negative imperative, 'no te hagas como que la virgen te habla'? If so the entry text should probably be that. (3) Register set colloquial + avoid_in_exam — confirm.
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Hacerse como que la virgen le habla' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-07-25. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -256,8 +255,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *Explaining the rules to him again is pointless — he does as he likes regardless.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es · **status:** needs_review
 - ⚑ **REGION:** Wider LatAm currency plausible but unverified — reviewer to extend or trim.
-- ⚑ **QUESTION:** is 'echar agua al mar' live in MX, and is it more usually 'echar agua al mar' or 'llevar agua al mar'? regions is set conservatively to mx+es pending your answer.
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Echar agua al mar' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 11). […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -303,8 +301,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *Since the promotion he thinks he's God's gift.*
 - **register:** colloquial · **exam:** avoid_in_exam · **regions:** mx, co, ar · **status:** needs_review
 - ⚑ **REGION:** Latin American; not current in Spain, where 'tener muchos humos' or 'creerse el ombligo del mundo' do the same work. Reviewer to confirm the country list.
-- ⚑ **QUESTION:** (1) regions set mx/co/ar — trim or extend. (2) Is this current or does it read as dated slang?
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Creerse la última Coca-Cola del desierto' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01, batch 3 (CANDIDATES.md Top picks 20).  (1) regions set mx/co/ar — trim or extend. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -526,8 +523,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Por si sirve de algo, yo hice el mismo trámite el año pasado y tardó tres semanas.
   — *For what it's worth, I did the same paperwork last year and it took three weeks.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** this is the deciding question — is the literal value-based calque genuinely odd in MX, or merely less common than 'por si sirve de algo'? If it is fine, the false_friend tag is wrong and this drops to a mild register note.
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Por si sirve de algo' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01 from an English seed ('for what it's worth'), so both sides were found rather than given. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -584,8 +580,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *He spent half an hour explaining that people buy more in December. Stop the press.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, ar, co · **status:** needs_review
 - ⚑ **REGION:** The water version is the Latin-American one. Elsewhere the image changes entirely — gunpowder, or the discovery of America — and which one a speaker reaches for varies by place and by generation. Reviewer to confirm the list.
-- ⚑ **QUESTION:** (context: REGIONAL FRAMING kept deliberately non-specific per the standing principle — the note says the image changes elsewhere without mapping a phrase to a country, even though the source does name Spain.) sharpen it if you want, and your id carries it. FIFTH acqua/agua entry in the bank (0072, 0092, 0101, 0102 and this) — saturation check before scheduling.
-- *(source being replaced on my side — your review still stands)*
+- ⚑ **QUESTION:** THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Descubrir el agua tibia' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
