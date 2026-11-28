@@ -78,7 +78,7 @@ Do not edit above the boxes, these files are generated.
 - **example:** Chiudiamo fino al 7. Buone feste!
   — *We're closed until the 7th. Happy holidays!*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** confirm that 'buona festa' really does read as a single-occasion wish rather than as a seasonal greeting; the whole es_to_it note rests on it. PINWINDOW crosses the year boundary (12-20 to 01-06) — the scheduler should be checked against that, since a from-date later than the to-date may not be handled. Flagging as a possible tooling issue, not an entry problem. If it breaks, the window may need splitting into 12-20/12-31 and 01-01/01-06.
+- ⚑ **QUESTION:** confirm that 'buona festa' really does read as a single-occasion wish rather than as a seasonal greeting; the whole es_to_it note rests on it. PINWINDOW crosses the year boundary (12-20 to 01-06) — the scheduler should be checked against that, since a from-date later than the to-date may not be handled. Flagging as a possible tooling issue, not an entry problem. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -325,7 +325,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Hai dato le dimissioni? Sul serio?
   — *You resigned? Seriously?*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: The bank caps easy-only entries at 33%, but this one carries preposition_differs (a high-value tag), so it counts toward the floor rather than the ceiling — flagging in case that feels like gaming the metric.) is bare 'sul serio?' as a standalone question as natural as 'davvero?' or does davvero dominate? If davvero is the default reaction word, the ES anchor may be better paired with davvero and this entry rewritten around the adverbial use instead.
+- ⚑ **QUESTION:** (context: The bank caps easy-only entries at 33%, but this one carries preposition_differs (a high-value tag), so it counts toward the floor rather than the ceiling — flagging in case that feels like gaming the metric.) is bare 'sul serio?' as a standalone question as natural as 'davvero?' or does davvero dominate? […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -336,7 +336,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** In aula si sarebbe sentito volare una mosca.
   — *You could have heard a pin drop in that lecture hall.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: If Italian also commonly takes the negative — 'non si sentiva volare una mosca' — then the central contrast collapses and this becomes a near-twin with only the volare/vuelo word-class difference left.) this is the question that decides the entry. Also confirm the citation form: I have used the bare infinitive phrase as `it.text` since the idiom only ever appears inside a frame; if the entry should instead cite the full conditional, say so. FOURTH mosca/fly entry in the bank or queue (cf. 0084, 0085) — check saturation before scheduling.
+- ⚑ **QUESTION:** (context: If Italian also commonly takes the negative — 'non si sentiva volare una mosca' — then the central contrast collapses and this becomes a near-twin with only the volare/vuelo word-class difference left.) this is the question that decides the entry. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -358,7 +358,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Scusa, sono di corsa: ne parliamo domani?
   — *Sorry, I'm in a rush — can we talk tomorrow?*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE ESSERE/VADO DISTINCTION IN THE FIRST INTERFERENCE NOTE IS MINE AND UNVERIFIED — I claim 'sono di corsa' is the state and 'vado di corsa' is narrower.) please confirm or correct; if both are freely interchangeable, that note should be cut and the auxiliary_trap tag removed with it.
+- ⚑ **QUESTION:** please confirm or correct; if both are freely interchangeable, that note should be cut and the auxiliary_trap tag removed with it.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -369,7 +369,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Esco un attimo a prendere una boccata d'aria.
   — *I'm popping out for a breath of fresh air.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE DRIFT CLAIM IS UNVERIFIED — I state that Italian's phrase is about the errand more than the breath.) confirm; the second half of the bridge and the it_to_es note both rest on it.
+- ⚑ **QUESTION:** confirm; the second half of the bridge and the it_to_es note both rest on it.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -391,7 +391,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Gli hanno offerto il posto e vede già il bicchiere mezzo vuoto per via del trasferimento.
   — *They offered him the job and he's already seeing the glass half empty because of the move.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE vuoto/vacuo NOTE IS MINE AND UNVERIFIED — I claim Italian 'vacuo' exists but is abstract-only.) confirm or cut. See the cluster saturation warning on 0265: three drafted entries now share drinking-glass vocabulary.
+- ⚑ **QUESTION:** confirm or cut. See the cluster saturation warning on 0265: three drafted entries now share drinking-glass vocabulary.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -413,7 +413,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Hanno riempito il festival di sponsor e ucciso la gallina dalle uova d'oro.
   — *They packed the festival with sponsors and killed the golden goose.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: Candidate row came from spanishexpress.co.uk, a Peninsular-focused tier-C source; the phrase is unremarkable and pan-Hispanic, but ES REVIEWER should confirm MX currency and whether 'matar' or 'sacrificar' is more usual.) is 'dalle uova d'oro' the standard form, or is 'dalle uova d'oro' competing with 'dalle uova d'oro' variants such as 'che faceva le uova d'oro'? The preposition claim carries the entry's high-value tag, so it needs to be right.
+- ⚑ **QUESTION:** (context: Candidate row came from spanishexpress.co.uk, a Peninsular-focused tier-C source; the phrase is unremarkable and pan-Hispanic, but ES REVIEWER should confirm MX currency and whether 'matar' or 'sacrificar' is more usual.) is 'dalle uova d'oro' the standard form, or is 'dalle uova d'oro' competing with 'dalle uova d'oro' variants such as 'che faceva le uova d'oro'? […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -435,7 +435,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Quella scena comica è il suo cavallo di battaglia da vent'anni.
   — *That comic bit has been his signature routine for twenty years.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: VERIFY BOTH DICTIONARY ENTRIES DIRECTLY before approval; if Italian turns out to have the dispute sense too, this is a plain twin and the false_friend tag is wrong.) can 'cavallo di battaglia' ever name the contested point in an argument?
+- ⚑ **QUESTION:** can 'cavallo di battaglia' ever name the contested point in an argument?
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -468,7 +468,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Ha il cuore in mano: se gli chiedi aiuto, arriva prima che tu finisca la frase.
   — *He'd give you the shirt off his back — ask him for help and he's there before you finish the sentence.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary.) does your side carry the other's sense at all? If Italian 'col cuore in mano' can introduce a frank statement, or Spanish 'con el corazón en la mano' can describe a generous person, the divergence is softer than drafted and the false_friend tag is wrong.
+- ⚑ **QUESTION:** (context: I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary.) does your side carry the other's sense at all? […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -479,7 +479,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Adesso sembra impossibile, ma il tempo guarisce tutte le ferite.
   — *It feels impossible now, but time heals all wounds.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE REDUNDANT-LO CLAIM IS THE ENTRY'S HIGH-VALUE CONTENT and I am fairly confident of it as grammar, but ES REVIEWER should confirm that 'el tiempo cura todo' without the lo genuinely sounds incomplete rather than merely less common.) is 'il tempo guarisce tutte le ferite' the standard Italian form, or is it itself a calque of the English 'time heals all wounds'? If it is a recent English import the bridge's framing changes substantially — cf. 0281, where that exact problem is the entry's subject.
+- ⚑ **QUESTION:** is 'il tempo guarisce tutte le ferite' the standard Italian form, or is it itself a calque of the English 'time heals all wounds'? If it is a recent English import the bridge's framing changes substantially — cf. 0281, where that exact problem is the entry's subject.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -501,7 +501,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** —Io ho preso il pesce. —Idem.
   — *—I had the fish. —Same.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: ES REVIEWER, this is the deciding question: would you actually say 'ídem' out loud in conversation in MX, or does it belong to writing and to jokes?) same for Italian, and confirm the source card's framing that 'idem' is the natural spoken upgrade over 'anche io'. DIFFICULTY SET TO 1 and the entry's only trap is an accent mark — this is close to the floor of what earns a bank slot, and if the register question resolves as 'they match', consider whether it is worth shipping at all.
+- ⚑ **QUESTION:** (context: ES REVIEWER, this is the deciding question: would you actually say 'ídem' out loud in conversation in MX, or does it belong to writing and to jokes?) same for Italian, and confirm the source card's framing that 'idem' is the natural spoken upgrade over 'anche io'. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -512,7 +512,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Ha fatto cadere il bicchiere un'altra volta. Non c'è due senza tre, vedrai.
   — *He's dropped the glass again. These things come in threes, you'll see.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: VERIFY BEFORE APPROVAL or soften the claim to describe the synchronic structure without the history.) does the parallel read as illuminating or as a grammar lecture interrupting a proverb?
+- ⚑ **QUESTION:** does the parallel read as illuminating or as a grammar lecture interrupting a proverb?
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -567,7 +567,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Stavamo sistemando la cosa tra noi finché lui non ci ha messo il becco.
   — *We were sorting it out between ourselves until he stuck his oar in.*
 - **register:** colloquial · **exam:** avoid_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** is 'metterci il becco' as common as 'mettere bocca'? Reverso shows both. SOURCE SWAP 2026-11-27: the Reverso citation is replaced by Treccani's becco(1), which carries 'mettere il b. in un affare, in un discorso, voler dire la propria, interloquire, soprattutto senza esserne richiesti o senza intendersene'.  is 'metterci il becco' current as a standalone form, or should the entry use Treccani's 'mettere il becco in un discorso'? SOURCE SWAP 2026-11-27: the jergasdehablahispana citation is replaced by RAE's cuchara entry, which lemmatises the forma compleja 'meter su cuchara alguien'.
+- ⚑ **QUESTION:** is 'metterci il becco' as common as 'mettere bocca'? Reverso shows both.  is 'metterci il becco' current as a standalone form, or should the entry use Treccani's 'mettere il becco in un discorso'?
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -578,7 +578,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Smetti di controllare il forno ogni due minuti: la pentola guardata non bolle mai.
   — *Stop checking the oven every two minutes — a watched pot never boils.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE SICILIAN ORIGIN IS STATED AS FACT IN THE BRIDGE AND IS SOURCED ONLY TO PROVERB SITES — several independently trace the standard Italian to 'A pignata taliata un vugghi mai', but that is not a dictionary-grade claim.) is the Sicilian derivation accepted, or folk etymology? If uncertain, the clause should be cut rather than softened.  is this proverb actually current in standard Italian, or does it read as a regionalism or as a translation of the English? That is the question that decides the entry. SECOND SEED IN THE SAME REQUEST — 'boil the ocean' — was NOT drafted: see the note added to CANDIDATES.md.
+- ⚑ **QUESTION:** is the Sicilian derivation accepted, or folk etymology? If uncertain, the clause should be cut rather than softened.  is this proverb actually current in standard Italian, or does it read as a regionalism or as a translation of the English? That is the question that decides the entry. SECOND SEED IN THE SAME REQUEST — 'boil the ocean' — was NOT drafted: see the note added to CANDIDATES.md.
 - *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
@@ -590,7 +590,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** È arrivato in infradito ed era l'investitore principale: l'abito non fa il monaco.
   — *He turned up in flip-flops and he was the lead investor — you can't judge by appearances.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** 'S OWN ACCOUNT, so tier A on the Italian side: he is teaching these himself, which is the strongest non-dictionary evidence of currency. That does NOT extend to the Spanish sides or the bridges below, which are Claude's.  (context: The hábito/abito polysemy is the entry's content;) confirm abito really cannot mean a custom in modern Italian (it may survive in literary or archaic use, in which case the note needs softening).
+- ⚑ **QUESTION:** 'S OWN ACCOUNT, so tier A on the Italian side: he is teaching these himself, which is the strongest non-dictionary evidence of currency. That does NOT extend to the Spanish sides or the bridges below, which are Claude's. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -634,7 +634,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Ha passato due anni a mettere le squadre una contro l'altra e adesso non gli risponde nessuno: chi semina vento raccoglie tempesta.
   — *He spent two years setting the teams against each other and now nobody answers him — you reap what you sow.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** 'S OWN ACCOUNT, so tier A on the Italian side: he is teaching these himself, which is the strongest non-dictionary evidence of currency. That does NOT extend to the Spanish sides or the bridges below, which are Claude's.  (context: THE SINGULAR/PLURAL CONTRAST IS THE ENTRY and it is the kind of claim a corpus would settle quickly —) is the number genuinely fixed on your side, or do variants circulate? If both languages tolerate both numbers, there is no trap here and this is a plain twin. Shared biblical origin (Hosea 8:7) is stated in the bridge as fact and is well known, but is not sourced in the entry. ES citation is another bare Refranero root
+- ⚑ **QUESTION:** 'S OWN ACCOUNT, so tier A on the Italian side: he is teaching these himself, which is the strongest non-dictionary evidence of currency. That does NOT extend to the Spanish sides or the bridges below, which are Claude's.  is the number genuinely fixed on your side, or do variants circulate? If both languages tolerate both numbers, there is no trap here and this is a plain twin. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -656,7 +656,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Sono usciti dal cinema mano nella mano, senza dire niente.
   — *They came out of the cinema hand in hand, saying nothing.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: ES side: 'mano a mano' as a one-on-one contest is well established and the bullfighting origin is widely repeated — VERIFY the origin claim before it ships, since it is stated in the bridge as fact.) is 'mano a mano' (without the initial a, and without che) ever used in Italian for a confrontation, under English influence? If so the trap softens and the note needs qualifying. Drafted by Claude 2026-08-01 from a 19-item binomial set by @ines.tutoring  . Carries no reviewer weight.
+- ⚑ **QUESTION:** (context: ES side: 'mano a mano' as a one-on-one contest is well established and the bullfighting origin is widely repeated — VERIFY the origin claim before it ships, since it is stated in the bridge as fact.) is 'mano a mano' (without the initial a, and without che) ever used in Italian for a confrontation, under English influence? If so the trap softens and the note needs qualifying. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -667,7 +667,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Andiamo passo dopo passo: prima la diagnosi, poi il preventivo.
   — *Let's go step by step — diagnosis first, then the quote.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** THIS DECIDES THE ENTRY: is there a rule governing which Italian binomials take a and which take dopo, or is it purely lexical? If there is a rule the bridge should state it; if it is lexical the entry should say so plainly rather than implying a pattern learners can generalise. Related banked entry uses the same repeated-noun frame — check for scheduling collision. A SECOND ENTRY IS AVAILABLE HERE (giorno dopo giorno / día a día) but would teach the identical point; recommend one or the other, not both. Drafted by Claude 2026-08-01 from a 19-item binomial set by @ines.tutoring  . Carries no reviewer weight.
+- ⚑ **QUESTION:** THIS DECIDES THE ENTRY: is there a rule governing which Italian binomials take a and which take dopo, or is it purely lexical? If there is a rule the bridge should state it; if it is lexical the entry should say so plainly rather than implying a pattern learners can generalise. Related banked entry uses the same repeated-noun frame — check for scheduling collision. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -689,7 +689,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Non mandare ancora il report. La gatta frettolosa fece i gattini ciechi.
   — *Don't send the report yet — more haste, less speed.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** is that right, and is either markedly more common in speech? Sources here show both. FOURTH cat entry across bank and queue — saturation check before scheduling. SOURCE SWAP 2026-11-27: the carm.es education PDF is replaced by RAE's vestir entry, which lemmatises the expression exactly: 'visteme despacio, que tengo prisa ... Usado para encarecer la necesidad de no proceder atropelladamente.' RAE also records the variant 'visteme despacio, que estoy de prisa'.
+- ⚑ **QUESTION:** is that right, and is either markedly more common in speech? Sources here show both. FOURTH cat entry across bank and queue — saturation check before scheduling.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -745,7 +745,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Si è rotta la macchina e adesso comincia a piovere. Ci mancava solo questa.
   — *The car's broken down and now it's starting to rain. That's all I needed.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE ci/BARE CONTRAST IS THE ENTRY and it is my own reading — I claim Italian's ci makes the sarcasm and Spanish's bare form carries it without one.) that is the question: IT — is 'mancava solo questa' without the ci genuinely flat, or just less common? ES — does adding the pronoun ('lo que me faltaba') change the register or only the intensity? If the contrast does not hold, this drops to a near-twin with only the solo/nothing difference left.
+- ⚑ **QUESTION:** that is the question: IT — is 'mancava solo questa' without the ci genuinely flat, or just less common? ES — does adding the pronoun ('lo que me faltaba') change the register or only the intensity? If the contrast does not hold, this drops to a near-twin with only the solo/nothing difference left.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -756,7 +756,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Gli hanno cambiato la batteria e adesso la macchina va come un treno.
   — *They put a new battery in and now the car flies.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split.) please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at all — the entry may need a different ES anchor for a Mexican audience.
+- ⚑ **QUESTION:** (context: If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split.) please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at al […]
 - *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
@@ -779,7 +779,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Quella casa ha un certo non so che che le altre non hanno.
   — *That house has a certain something the others don't.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: SOURCES NOT HUMAN-VERIFIED; the Italian citation points at Treccani's 'sapere' entry, which carries the 'non so che' sub-sense —) if there is a better headword, say which.  (a) is 'un certo non so che' still natural or does it read as mannered? (b) ⚑ I CLAIM IT CAN DESCRIBE OBJECTS AND PLACES AS WELL AS PEOPLE, and my example uses a house — if it is only used of people, the example must change and the ES side may not match, since 'tener ángel' is person-only as far as I know.
+- ⚑ **QUESTION:** if there is a better headword, say which.  (a) is 'un certo non so che' still natural or does it read as mannered? (b) ⚑ I CLAIM IT CAN DESCRIBE OBJECTS AND PLACES AS WELL AS PEOPLE, and my example uses a house — if it is only used of people, the example must change and the ES side may not match, since 'tener ángel' is person-only as far as I know.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -812,7 +812,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Se ne stava zitta da mesi, poi gliene ha dette quattro.
   — *She'd kept quiet for months, then she really let him have it.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- ⚑ **QUESTION:** (context: It is a reading, not a fact, and if natives do not feel it the entry needs a different bridge or no entry.) confirm the clitic placement in my example ('gliene ha dette quattro') and the agreement on 'dette'.  THE BRIDGE RESTS ON ONE CLAIM THAT IS MINE — that the Italian ellipsis (dirne quattro, noun omitted) lands harder than the Spanish naming of 'verdades'. It is a reading, not a fact, and if natives do not feel it the entry needs a different bridge or no entry.
+- ⚑ **QUESTION:** (context: It is a reading, not a fact, and if natives do not feel it the entry needs a different bridge or no entry.) confirm the clitic placement in my example ('gliene ha dette quattro') and the agreement on 'dette'.  THE BRIDGE RESTS ON ONE CLAIM THAT IS MINE — that the Italian ellipsis (dirne quattro, noun omitted) lands harder than the Spanish naming of 'verdades'. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 

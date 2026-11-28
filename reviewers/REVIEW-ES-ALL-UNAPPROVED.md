@@ -46,7 +46,7 @@ Do not edit above the boxes, these files are generated.
   — *The Guadalupe-Reyes marathon has started and I haven't stopped eating tamales.*
 - **register:** colloquial · **exam:** avoid_in_exam · **regions:** mx · **status:** needs_review
 - ⚑ **REGION:** A Mexican expression; elsewhere the dates mean little as a pair.
-- ⚑ **QUESTION:** (context: SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person); dates and customs come from press/heritage sources, not RAE/Treccani.) confirm register (colloquial) and that the expression is national, not regional.
+- ⚑ **QUESTION:** confirm register (colloquial) and that the expression is national, not regional.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -91,7 +91,7 @@ Do not edit above the boxes, these files are generated.
 - **example:** La cena de Nochebuena es en casa de mi tía.
   — *Christmas Eve dinner is at my aunt's.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE CULTURAL WEIGHT CLAIM IS UNVERIFIED AND DELIBERATELY NON-SPECIFIC per the regional-variation principle: I say Nochebuena is the main event 'in much of the Spanish-speaking world' rather than naming countries.) if you want that sharpened to specific regions, your name goes on it.
+- ⚑ **QUESTION:** if you want that sharpened to specific regions, your name goes on it.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -178,7 +178,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Últimamente he estado muy ocupado.
   — *I've been really busy lately.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: SOURCES NOT HUMAN-VERIFIED — read out of search results, so verifiedOn/verifiedBy stay null on both sides.) is the 'por último' (finally) sense of últimamente ever actually heard in casual MX speech, or is it as dead in practice as it appears to be in Italian? I could only find one formal/ceremonial-register example.
+- ⚑ **QUESTION:** is the 'por último' (finally) sense of últimamente ever actually heard in casual MX speech, or is it as dead in practice as it appears to be in Italian? I could only find one formal/ceremonial-register example.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -256,7 +256,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *Explaining the rules to him again is pointless — he does as he likes regardless.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es · **status:** needs_review
 - ⚑ **REGION:** Wider LatAm currency plausible but unverified — reviewer to extend or trim.
-- ⚑ **QUESTION:** is 'echar agua al mar' live in MX, and is it more usually 'echar agua al mar' or 'llevar agua al mar'? regions is set conservatively to mx+es pending your answer. SOURCE SWAP 2026-11-27: the sapere.virgilio.it citation is replaced by Treccani's acqua entry: 'portar a. al mare, portare qualche cosa in un luogo dove ce n'e gia in abbondanza'.
+- ⚑ **QUESTION:** is 'echar agua al mar' live in MX, and is it more usually 'echar agua al mar' or 'llevar agua al mar'? regions is set conservatively to mx+es pending your answer.
 - *(source being replaced on my side — your review still stands)*
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
@@ -359,7 +359,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Siempre acabo yo sacándole las castañas del fuego a mi hermano.
   — *I always end up pulling my brother's chestnuts out of the fire.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: I lean earn-it, on the verb alone — but the self-rescue claim is MINE AND UNVERIFIED and it is doing half the work.) can 'sacar las castañas del fuego' describe getting YOURSELF out of trouble, or is it always for someone else?
+- ⚑ **QUESTION:** can 'sacar las castañas del fuego' describe getting YOURSELF out of trouble, or is it always for someone else?
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -403,7 +403,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Le rechazaron el préstamo y ahora esto: llueve sobre mojado.
   — *His loan was refused and now this — when it rains, it pours.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE SPANISH HALF OF THE CLAIM IS UNVERIFIED AND IS WHAT THE ENTRY RESTS ON: I assert 'llueve sobre mojado' is negative-only.) if Spanish is also bivalent, this entry collapses back to a freebie and should be re-sorted. This is a 0037-class valence entry if it holds.
+- ⚑ **QUESTION:** if Spanish is also bivalent, this entry collapses back to a freebie and should be re-sorted. This is a 0037-class valence entry if it holds.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -437,7 +437,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Preguntó por el divorcio delante de todos: metió el dedo en la llaga.
   — *He asked about the divorce in front of everyone — he went straight for the sore spot.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE MX VARIANT 'poner el dedo en la llaga' is attested and may be the more common form there —) if so the es.text should probably change.
+- ⚑ **QUESTION:** if so the es.text should probably change.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -448,7 +448,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Te lo digo con el corazón en la mano: ese trabajo te está haciendo daño.
   — *I'm telling you honestly — that job is doing you harm.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary.) does your side carry the other's sense at all? If Italian 'col cuore in mano' can introduce a frank statement, or Spanish 'con el corazón en la mano' can describe a generous person, the divergence is softer than drafted and the false_friend tag is wrong.
+- ⚑ **QUESTION:** (context: I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary.) does your side carry the other's sense at all? […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -459,7 +459,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Ahora parece imposible, pero el tiempo lo cura todo.
   — *It feels impossible now, but time heals everything.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE REDUNDANT-LO CLAIM IS THE ENTRY'S HIGH-VALUE CONTENT and I am fairly confident of it as grammar, but) should confirm that 'el tiempo cura todo' without the lo genuinely sounds incomplete rather than merely less common.
+- ⚑ **QUESTION:** should confirm that 'el tiempo cura todo' without the lo genuinely sounds incomplete rather than merely less common.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -481,7 +481,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Se le cayó el vaso otra vez. No hay dos sin tres, ya verás.
   — *He's dropped the glass again. These things come in threes, you'll see.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: VERIFY BEFORE APPROVAL or soften the claim to describe the synchronic structure without the history.) does the parallel read as illuminating or as a grammar lecture interrupting a proverb?
+- ⚑ **QUESTION:** does the parallel read as illuminating or as a grammar lecture interrupting a proverb?
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -539,7 +539,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *We were sorting it out between ourselves until he stuck his oar in.*
 - **register:** colloquial · **exam:** avoid_in_exam · **regions:** mx, co, ar · **status:** needs_review
 - ⚑ **REGION:** Attested across Latin America; Spain more usually says 'meter baza'. Which form a given speaker reaches for varies by region and by context — reviewer to sharpen if they want it sharpened.
-- ⚑ **QUESTION:** (context: SOURCES ARE CORPUS-GRADE ON BOTH SIDES AND BOTH NEED BETTER — RAE has 'meter alguien su cucharada' per a secondary source, so check RAE `cuchara`/`cucharada` directly; for Italian check Treccani `becco`.) regions set mx/co/ar and deliberately vague about which form dominates where, per the standing regional principle — sharpen it if you want, and your name goes on it.  in MX is 'meter la cuchara' the everyday form, with 'meter su cuchara' the dictionary's lemma shape? If so the entry text stands and only the headword changes.
+- ⚑ **QUESTION:** regions set mx/co/ar and deliberately vague about which form dominates where, per the standing regional principle — sharpen it if you want, and your name goes on it.  in MX is 'meter la cuchara' the everyday form, with 'meter su cuchara' the dictionary's lemma shape? If so the entry text stands and only the headword changes.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -550,7 +550,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Llegó tarde, para variar.
   — *He turned up late, naturally.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (1) does RAE or any Mexican dictionary record the ironic sense? (2) Is the dry reading as dominant in MX as I have assumed — the example sentence uses it — or is the sincere reading more common in ordinary speech? THE SHARED AMBIGUITY IS THE ENTRY'S REAL TEACHING POINT and it is unusual: most entries here warn about producing the wrong thing, this one warns about MIS-HEARING, which the carousel format may need to handle differently since there is no wrong output to show.
+- ⚑ **QUESTION:** (1) does RAE or any Mexican dictionary record the ironic sense? (2) Is the dry reading as dominant in MX as I have assumed — the example sentence uses it — or is the sincere reading more common in ordinary speech? […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -561,7 +561,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** El puesto pagaba bien pero no es oro todo lo que reluce: se fue a los tres meses.
   — *The job paid well, but all that glitters isn't gold — he left after three months.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE WORD-ORDER CLAIM IS THE ENTRY'S ONLY REAL TRAP and it is mine —) is 'no es todo oro lo que reluce' actually wrong, or a tolerated variant? If tolerated, this drops to a near-twin freebie with only the luccica/reluce verb difference left, and should be re-sorted accordingly. Both dictionaries may file the proverb nowhere, in which case both citations need replacing with Refranero/corpus sources.
+- ⚑ **QUESTION:** is 'no es todo oro lo que reluce' actually wrong, or a tolerated variant? If tolerated, this drops to a near-twin freebie with only the luccica/reluce verb difference left, and should be re-sorted accordingly. Both dictionaries may file the proverb nowhere, in which case both citations need replacing with Refranero/corpus sources.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -572,7 +572,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Pasó dos años enfrentando a los equipos y ahora nadie le contesta: quien siembra vientos recoge tempestades.
   — *He spent two years setting the teams against each other and now nobody answers him — you reap what you sow.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE SINGULAR/PLURAL CONTRAST IS THE ENTRY and it is the kind of claim a corpus would settle quickly —) is the number genuinely fixed on your side, or do variants circulate? If both languages tolerate both numbers, there is no trap here and this is a plain twin. Shared biblical origin (Hosea 8:7) is stated in the bridge as fact and is well known, but is not sourced in the entry. ES citation is another bare Refranero root
+- ⚑ **QUESTION:** is the number genuinely fixed on your side, or do variants circulate? If both languages tolerate both numbers, there is no trap here and this is a plain twin. Shared biblical origin (Hosea 8:7) is stated in the bridge as fact and is well known, but is not sourced in the entry. ES citation is another bare Refranero root
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -596,7 +596,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Tarde o temprano se va a saber quién filtró el documento.
   — *Sooner or later it'll come out who leaked the document.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE CLAIM THAT 'antes o después' IS UNDERSTOOD BUT NOT THE SET PHRASE IS MINE —) is it a tolerated variant in MX or does it read as translated? The whole it_to_es note depends on it.
+- ⚑ **QUESTION:** is it a tolerated variant in MX or does it read as translated? The whole it_to_es note depends on it.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -630,7 +630,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Los niños dejaron sus zapatos listos para los Reyes Magos.
   — *The children left their shoes ready for the Three Kings.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE PROVERB IN THE BRIDGE ('Epifania tutte le feste porta via') is sourced directly from inside the Treccani 'epifania' dictionary entry, not a secondary source — genuinely proverb-grade and could earn its own entry someday.) confirm the capitalization convention and whether MX phrasing diverges from the ES example given.
+- ⚑ **QUESTION:** confirm the capitalization convention and whether MX phrasing diverges from the ES example given.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -664,7 +664,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *Water the plants every other day, not daily.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
 - ⚑ **REGION:** Chosen deliberately as the pan-regional form. Other variants exist and are NOT equally clear — see the trap below and the review note.
-- ⚑ **QUESTION:** 'S SIGNATURE. Mexican Spanish has 'cada tercer día' for what other varieties call 'cada dos días' — the Mexican form counts INCLUSIVELY (take it, skip a day, take it again = day 1, 2, 3) while the other counts the interval. Two WordReference threads document native speakers disagreeing about this at length, and a medical interpreter in one of them says they default to 'un día sí, un día no' precisely because the numbered forms get patients' dosing wrong. That is a real-stakes trap and better than anything the surface similarity offers. I have deliberately kept the bridge and the it_to_es note NON-SPECIFIC about which region uses which form, per the standing regional principle — the sources do name Mexico, but pinning a counting convention to a country is exactly the kind of claim that needs a native signature.  (context: I have deliberately kept the bridge and the it_to_es note NON-SPECIFIC about which region uses which form, per the standing regional principle — the sources do name Mexico, but pinning a counting convention to a country is exactly the kind of claim that needs a native signature.) if you are willing to name it, the entry gets much sharper and your id carries it. Also confirm 'cada tercer día' really is the MX default, and whether the ambiguity is felt or merely theoretical. ES SOURCE IS A FORUM and must be replaced before approval — check whether RAE carries the locution under `día`. Drafted by Claude 2026-08-14 from a @learnandloveitalian carousel
+- ⚑ **QUESTION:** RAE lemmatises 'un dia si y otro no' and records 'cada tercer dia' and 'dia por medio' as the Latin American equivalents, Mexico included. Which of the three would you actually say in MX, and should the card lead with one of those instead? THE INCLUSIVE-COUNTING FINDING IS THE ENTRY AND IT  'S SIGNATURE. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -675,7 +675,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Se descompuso el coche y ahora empieza a llover. Lo que faltaba.
   — *The car's broken down and now it's starting to rain. That's all I needed.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: THE ci/BARE CONTRAST IS THE ENTRY and it is my own reading — I claim Italian's ci makes the sarcasm and Spanish's bare form carries it without one.) that is the question: IT — is 'mancava solo questa' without the ci genuinely flat, or just less common? ES — does adding the pronoun ('lo que me faltaba') change the register or only the intensity? If the contrast does not hold, this drops to a near-twin with only the solo/nothing difference left.
+- ⚑ **QUESTION:** that is the question: IT — is 'mancava solo questa' without the ci genuinely flat, or just less common? ES — does adding the pronoun ('lo que me faltaba') change the register or only the intensity? If the contrast does not hold, this drops to a near-twin with only the solo/nothing difference left.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -687,7 +687,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *Ugh — the same meeting again.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
 - ⚑ **REGION:** Widely used. Other annoyance interjections are strongly regional and are deliberately not named here — see the review note.
-- ⚑ **QUESTION:** (context: THE ES SIDE'S RELIEF SENSE IS THE ENTRY'S CLAIM AND IS UNVERIFIED — RAE's `uf` should list cansancio, fastidio, repugnancia; whether relief is genuinely part of the range in MX is what the bridge and both interference notes rest on.) please confirm or correct. REGIONAL RESTRAINT, deliberate: MX has its own annoyance interjections (ash, and others) which would sharpen the entry considerably, but naming one and pinning it to a country is exactly the claim the standing regional principle says needs a native signature. If you are willing to name it, the ES anchor may be better as the regional form than as 'uf'. SOURCE-LADDER NOTE (internal, not for cards): the carousel this came from presents FOUR intensities of the same feeling as a scale. The bank has no format for a register ladder — every entry is one pair at one level. That is an editorial idea worth its own discussion, not something to smuggle into this entry. Drafted by Claude 2026-08-14 from a @learnandloveitalian annoyance-scale carousel
+- ⚑ **QUESTION:** please confirm or correct. REGIONAL RESTRAINT, deliberate: MX has its own annoyance interjections (ash, and others) which would sharpen the entry considerably, but naming one and pinning it to a country is exactly the claim the standing regional principle says needs a native signature. If you are willing to name it, the ES anchor may be better as the regional form than as 'uf'. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -698,7 +698,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Le cambiaron la batería y ahora el coche va como un tiro.
   — *They put a new battery in and now the car flies.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split.) please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at all — the entry may need a different ES anchor for a Mexican audience.
+- ⚑ **QUESTION:** (context: If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split.) please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at al […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -731,7 +731,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 - **example:** Después de la discusión cortó los lazos con toda la familia.
   — *After the argument she cut all ties with the family.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** (context: If a native does not feel that difference, the entry has no bridge and should be retired to Unmatched rather than shipped as a twin.) is the plural 'los lazos' the usual form, or is 'cortar lazos' without the article more common in MX?  the whole bridge rests on a claim I cannot source — that 'tagliare i ponti' carries more finality than 'cortar los lazos'. If a native does not feel that difference, the entry has no bridge and should be retired to Unmatched rather than shipped as a twin.
+- ⚑ **QUESTION:** (context: If a native does not feel that difference, the entry has no bridge and should be retired to Unmatched rather than shipped as a twin.) is the plural 'los lazos' the usual form, or is 'cortar lazos' without the article more common in MX?  the whole bridge rests on a claim I cannot source — that 'tagliare i ponti' carries more finality than 'cortar los lazos'. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 

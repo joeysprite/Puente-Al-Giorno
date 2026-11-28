@@ -18,7 +18,7 @@ A one-word answer per row is a complete answer. If a Italian expression is wrong
 and you know the right one, that line is worth more than everything else in
 this file.
 
-Generated 2026-11-27.
+Generated 2026-11-28.
 
 ---
 

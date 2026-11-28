@@ -48,6 +48,12 @@ const CLOSE = new RegExp(
       "CHECK\\s+BOTH",
       "WHY\\s+THIS\\s+PAIRING",
       "SCOPE\\s+REVERSAL",
+      // Audit prose written when a citation is replaced or corrected. It is
+      // for the editor and must never reach a reviewer — left unclosed it
+      // trailed a Treccani lookup, and a SPANISH citation swap, into the
+      // Italian packet for 0295.
+      "SOURCE\\s+SWAP",
+      "URL\\s+FIX",
     ].join("|") +
     ")\\b" +
     // Plus any single ALL-CAPS word used as a heading — "PLACEMENT:",
@@ -60,7 +66,10 @@ const CLOSE = new RegExp(
     // excluded because it INTRODUCES the ask rather than ending it — notes
     // write "ES REVIEWER, THIS IS THE DECIDING QUESTION: in MX, does…", and
     // closing there threw away the question it was announcing.
-    "|\\b(?!REVIEWERS?\\b|QUESTIONS?\\b)[A-Z][A-Z0-9]{3,}(?:-[A-Z0-9]+)?:"
+    "|\\b(?!REVIEWERS?\\b|QUESTIONS?\\b)[A-Z][A-Z0-9]{3,}(?:-[A-Z0-9]+)?:" +
+    // "SOMETHING 2026-11-27:" — a dated audit heading. Its colon follows the
+    // date rather than a capitalised word, so the rule above does not see it.
+    "|\\b[A-Z][A-Z\\s]{2,}\\d{4}-\\d{2}-\\d{2}:"
 );
 
 // Internal vocabulary. A context sentence containing any of it is editor- or
@@ -70,7 +79,7 @@ const CLOSE = new RegExp(
 // "PLACEMENT:") is a note to the editor — reviewers are addressed in prose,
 // never under a heading — so it is dropped whatever words it uses.
 const INTERNAL =
-  /\b(validator|events\.json|pin[Ww]indow|alternatives\.json|CANDIDATES\.md|Joe|batch \d|overrides|cross-ref|registry|schema|headword|ficha|Top picks)\b|\b[A-Z]{4,}:/;
+  /\b(validator|events\.json|pin[Ww]indow|alternatives\.json|CANDIDATES\.md|Joe|batch \d|overrides|cross-ref|registry|schema|headword|ficha|Top picks)\b|\b[A-Z]{4,}:|\b[A-Z]{3,}(?:\s+[A-Z]{2,}){2,}\b/;
 
 const allCaps = (s) => !/[a-z]/.test(s);
 
@@ -127,8 +136,21 @@ export function questionFor(entry, lang) {
   }
   if (!spans.length) return null;
 
+  // Cap the length. review.notes is one free-text field serving as both audit
+  // trail and reviewer channel, and a span that runs past every close marker
+  // stops being a question and becomes a wall. A reviewer facing 2,000
+  // characters skips it, which is worse than a question trimmed short. Cut at
+  // the last sentence boundary under the cap.
+  const CAP = 420;
+  const trim = (t) => {
+    if (t.length <= CAP) return t;
+    const cut = t.slice(0, CAP);
+    const stop = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("? "), cut.lastIndexOf("! "));
+    return (stop > 120 ? cut.slice(0, stop + 1) : cut.trimEnd()) + " […]";
+  };
+
   // De-duplicate: a BOTH span can also match the language marker inside it.
   const seen = [];
   for (const s of spans) if (!seen.some((t) => t.includes(s) || s.includes(t))) seen.push(s);
-  return seen.join("  ");
+  return trim(seen.join("  "));
 }
