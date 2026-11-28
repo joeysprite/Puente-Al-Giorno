@@ -31,6 +31,10 @@ const IDS = (arg("--ids") ?? "").split(",").map((s) => s.trim()).filter(Boolean)
 // 182 with constant context switching. Only jf can sign this gate, so the
 // shape of the work decides whether it happens.
 const AUTHORITY = arg("--authority");
+// --flat: one citation per line, link first, no table. The table reads well on
+// screen but it is wide, and the actual job is "open this, check that" 223
+// times — a flat list is what that work looks like.
+const FLAT = process.argv.includes("--flat");
 const LABEL = arg("--label");
 
 const bank = readdirSync(join(ROOT, "bank"))
@@ -136,6 +140,43 @@ ${picked
 \`jf\`, and the naturalness of both halves by the two native reviewers. Finishing
 this sheet alone approves nothing.
 `;
+
+if (FLAT) {
+  const groups2 = {};
+  for (const r of rows) (groups2[r.authority] ??= []).push(r);
+  const order2 = Object.keys(groups2).sort((a, b) => groups2[b].length - groups2[a].length);
+  let n = 0;
+  const lines = [
+    `# Stage 2 — citations to check${LABEL ? ` · ${LABEL}` : ""}`,
+    ``,
+    `**${rows.length} citations.** Generated ${new Date().toISOString().slice(0, 10)}.`,
+    ``,
+    `Open each link, look up the bold headword, and decide whether the page`,
+    `supports the claim after the dash. Tick what holds; write \`absent\` or what`,
+    `the page actually says for what does not. Only \`jf\` can sign this gate.`,
+    ``,
+  ];
+  for (const auth of order2) {
+    lines.push(`---`, ``, `## ${auth} — ${groups2[auth].length}`, ``);
+    for (const r of groups2[auth]) {
+      n += 1;
+      lines.push(
+        r.corpus
+          ? `${n}. [ ] **${r.headword}** — ${r.claim} · ⚑ **no page to check — citation must be replaced**`
+          : `${n}. [ ] <${r.url}> — **${r.headword}** — ${r.claim}  *(${r.id} ${r.lang})*`
+      );
+    }
+    lines.push(``);
+  }
+  mkdirSync(join(ROOT, "reviewers"), { recursive: true });
+  const fslug = AUTHORITY
+    ? "-" + AUTHORITY.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "").toUpperCase()
+    : "";
+  const fp = join(ROOT, "reviewers", `VERIFY${fslug}-LIST.md`);
+  writeFileSync(fp, lines.join("\n"));
+  console.log(`${fp} ← ${rows.length} citations`);
+  process.exit(0);
+}
 
 mkdirSync(join(ROOT, "reviewers"), { recursive: true });
 const slug = AUTHORITY
