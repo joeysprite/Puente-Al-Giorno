@@ -273,19 +273,46 @@ function bridgePanel(){
   return o;
 }
 
+/* The traps panel was the only text panel with a hardcoded size \u2014 every other
+ * one (bridge note, cover hook) sizes itself through fit(). That asymmetry is
+ * what made a long entry overflow rather than simply set smaller: 0112's two
+ * directions run 648 characters against a ~243 median and ran off the bottom
+ * edge at a fixed 37px. Sizing to the content keeps reviewed trap text intact
+ * instead of trimming it to suit the layout. 37 stays the ceiling, so every
+ * normal-length entry renders exactly as before. */
+/* TRAPS_BOTTOM is the lowest the last line of body text may sit. The handle
+ * strip begins at y=995; 972 leaves it just over 20px of air. The test is run
+ * against the real last BASELINE plus that line's descender, not against a
+ * running sum of line heights — an earlier version added one full line-height
+ * too many and so shrank panels (0026) that in fact fitted at 37. */
+const TRAPS_TOP = 330, TRAPS_BOTTOM = 972;
+const TRAPS_LABEL = 52, TRAPS_GAP = 62;
+
+function trapsFit(a, b){
+  for (let z = 37; z >= 24; z -= 1) {
+    const lh = Math.round(z * 1.30);
+    const la = wrap(a, "PlexSans", z, FULLW*0.94);
+    const lb = wrap(b, "PlexSans", z, FULLW*0.94);
+    const last = TRAPS_TOP + TRAPS_LABEL + la.length*lh + TRAPS_GAP
+               + TRAPS_LABEL + (lb.length-1)*lh;
+    if (last + Math.ceil(z*0.22) <= TRAPS_BOTTOM) return {z, lh, la, lb};
+  }
+  const z = 24, lh = Math.round(z*1.30);
+  return {z, lh, la: wrap(a,"PlexSans",z,FULLW*0.94), lb: wrap(b,"PlexSans",z,FULLW*0.94)};
+}
+
 function trapsPanel(){
   let o=`<text x="${MID}" y="${230+topOffset}" text-anchor="middle" font-family="IBM Plex Mono" font-size="26" letter-spacing="4" fill="${C.amber}">${esc(spaced("LAS TRAMPAS \u00b7 LE TRAPPOLE"))}</text>`;
   o+=`<line x1="${MID-160}" y1="${272+topOffset}" x2="${MID+160}" y2="${272+topOffset}" stroke="${C.rule}" stroke-width="2"/>`;
-  const es2it = wrap(E.bridge.interference.es_to_it,"PlexSans",37,FULLW*0.94);
-  const it2es = wrap(E.bridge.interference.it_to_es,"PlexSans",37,FULLW*0.94);
-  let y = 330+topOffset;
+  const {z, lh, la: es2it, lb: it2es} = trapsFit(E.bridge.interference.es_to_it, E.bridge.interference.it_to_es);
+  let y = TRAPS_TOP+topOffset;
   o+=arrowLabel("ESPA\u00d1OL","ITALIANO",y,C.es,23);
-  y+=52;
-  o+=es2it.map((l,i)=>`<text x="${MID}" y="${y+i*48}" text-anchor="middle" font-family="IBM Plex Sans" font-size="37" fill="${C.ink2}">${esc(l)}</text>`).join("");
-  y+=es2it.length*48+62;
+  y+=TRAPS_LABEL;
+  o+=es2it.map((l,i)=>`<text x="${MID}" y="${y+i*lh}" text-anchor="middle" font-family="IBM Plex Sans" font-size="${z}" fill="${C.ink2}">${esc(l)}</text>`).join("");
+  y+=es2it.length*lh+TRAPS_GAP;
   o+=arrowLabel("ITALIANO","ESPA\u00d1OL",y,C.it,23);
-  y+=52;
-  o+=it2es.map((l,i)=>`<text x="${MID}" y="${y+i*48}" text-anchor="middle" font-family="IBM Plex Sans" font-size="37" fill="${C.ink2}">${esc(l)}</text>`).join("");
+  y+=TRAPS_LABEL;
+  o+=it2es.map((l,i)=>`<text x="${MID}" y="${y+i*lh}" text-anchor="middle" font-family="IBM Plex Sans" font-size="${z}" fill="${C.ink2}">${esc(l)}</text>`).join("");
   return o;
 }
 

@@ -49,7 +49,7 @@
     ]
   },
   "bridge": {
-    "note": "Hurry sits IN Italian and comes OF Spanish (de prisa) — with the extra wrinkle that Spanish fused its version into a single word, deprisa, without changing anything. The flip only really bites going it to es.",
+    "note": "Hurry sits IN Italian and comes OF Spanish (de prisa) — with the extra wrinkle that Spanish fused its version into a single word, deprisa, without changing anything.",
     "tags": [
       "preposition_differs",
       "interference_risk"
@@ -73,7 +73,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-07-26",
-    "notes": "From Joe's Italian teacher's prepositions crash course, 2026-07-16. ES pairing chosen by Claude, unverified — reviewer to confirm. Arrow removed from bridge prose 2026-07-19 (renderer glyph-width issue; see brand.json rule). Cue drafted by Claude 2026-07-20 from the entry's meaning and bridge — English situational framing, not a language claim, so it needs editorial taste rather than native review. Override freely. | 2026-07-26: bridge reviewed and approved by Joe. Traps accepted as written. Entry remains draft — sources still unverified, which is a separate gate. | 2026-07-26: APPROVED — sources confirmed by jf against source-checklist.md. Bridge was already reviewed and approved; this closes the second gate."
+    "notes": "From Joe's Italian teacher's prepositions crash course, 2026-07-16. ES pairing chosen by Claude, unverified — reviewer to confirm. Arrow removed from bridge prose 2026-07-19 (renderer glyph-width issue; see brand.json rule). Cue drafted by Claude 2026-07-20 from the entry's meaning and bridge — English situational framing, not a language claim, so it needs editorial taste rather than native review. Override freely. | 2026-07-26: bridge reviewed and approved by Joe. Traps accepted as written. Entry remains draft — sources still unverified, which is a separate gate. | 2026-07-26: APPROVED — sources confirmed by jf against source-checklist.md. Bridge was already reviewed and approved; this closes the second gate. | 2026-11-27 (Joe): closing sentence removed from bridge.note (\"The flip only really bites going it to es.\"). It pointed the reader at the traps panel, which the standalone-panel rule forbids, and its wording was broken (\"going it to es\"). The two facts the note carries — the preposition split and the fused Spanish form — are unchanged. Approved status unaffected: a cross-reference is removed, no claim is altered."
   },
   "createdOn": "2026-07-16",
   "retiredReason": null,
