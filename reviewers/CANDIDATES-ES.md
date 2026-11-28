@@ -7,713 +7,950 @@ finished entries.
 
 ### What I am asking
 
-For each row: **is the Spanish expression real, current, and does it mean what the
-pairing needs it to mean?** That is all. Not the example sentence, not the
-register, not the regions — those do not exist yet.
+Two things per row, and nothing else:
 
-The Italian is shown so the pairing makes sense. Ignore it unless something looks
-plainly wrong, in which case say so.
+1. **Is the Spanish expression real and natural?** Tick a box.
+2. **What does it mean, in your own words?** One short line.
 
-A one-word answer per row is a complete answer. If a Spanish expression is wrong
-and you know the right one, that line is worth more than everything else in
-this file.
+That is the whole job. I am not asking you to approve anything — these are
+not cards yet, they have no examples, no register tags and no sources. They
+are expressions I am about to turn into entries, and I would rather find out
+now than after the work.
+
+**Why I ask for the meaning rather than showing you one.** Each of these is
+paired with an expression in the other language. You should not have to judge
+that pairing — it is in a language you may not read, and it is my job. If you
+tell me what the Spanish actually means, I can check my pairing against it
+myself. Where a pairing is wrong, that line is what will catch it.
+
+The Italian under each row is my own sketch, shown only so the row makes sense.
+Ignore it unless something is plainly off, in which case say so.
 
 Generated 2026-11-28.
 
 ---
 
 ### 1. ponerse blanco / quedarse blanco
-- **paired with:** Sbiancare
+- *my sketch of the Italian — context only, not for you to judge:*  Sbiancare
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 2. tener la moral por los suelos
-- **paired with:** Avere il morale a terra
+- *my sketch of the Italian — context only, not for you to judge:*  Avere il morale a terra
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 3. verlo todo negro
-- **paired with:** Vedere tutto nero
+- *my sketch of the Italian — context only, not for you to judge:*  Vedere tutto nero
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
-### 4. ponerse amarillo (tentative, weak source)
-- **paired with:** Avere una fifa blu
+### 4. ponerse amarillo
+- *my sketch of the Italian — context only, not for you to judge:*  Avere una fifa blu
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 5. No poder ver a alguien ni en pintura
-- **paired with:** non poter vedere qualcuno nemmeno dipinto
+- *my sketch of the Italian — context only, not for you to judge:*  non poter vedere qualcuno nemmeno dipinto
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 6. Perder los estribos
-- **paired with:** perdere le staffe
+- *my sketch of the Italian — context only, not for you to judge:*  perdere le staffe
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 7. estar negro
-- **paired with:** Essere nero
+- *my sketch of the Italian — context only, not for you to judge:*  Essere nero
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 8. Al buen entendedor, pocas palabras
-- **paired with:** a buon intenditor poche parole
+- *my sketch of the Italian — context only, not for you to judge:*  a buon intenditor poche parole
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 9. Dime con quién andas y te diré quién eres
-- **paired with:** dimmi con chi vai e ti dirò chi sei
+- *my sketch of the Italian — context only, not for you to judge:*  dimmi con chi vai e ti dirò chi sei
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 10. mientras hay vida, hay esperanza
-- **paired with:** Finché c'è vita, c'è speranza
+- *my sketch of the Italian — context only, not for you to judge:*  Finché c'è vita, c'è speranza
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 11. quien encuentra un amigo, encuentra un tesoro
-- **paired with:** Chi trova un amico, trova un tesoro
+- *my sketch of the Italian — context only, not for you to judge:*  Chi trova un amico, trova un tesoro
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 12. el apetito viene comiendo
-- **paired with:** L'appetito vien mangiando
+- *my sketch of the Italian — context only, not for you to judge:*  L'appetito vien mangiando
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 13. el amor es ciego
-- **paired with:** L'amore è cieco
+- *my sketch of the Italian — context only, not for you to judge:*  L'amore è cieco
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 14. tienes razón
-- **paired with:** Hai ragione
+- *my sketch of the Italian — context only, not for you to judge:*  Hai ragione
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 15. Acostarse con las gallinas
-- **paired with:** andare a letto con le galline
+- *my sketch of the Italian — context only, not for you to judge:*  andare a letto con le galline
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 16. dar una vuelta / dar un paseo
-- **paired with:** Fare due passi
+- *my sketch of the Italian — context only, not for you to judge:*  Fare due passi
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 17. ser como dos gotas de agua
-- **paired with:** Essere due gocce d'acqua
+- *my sketch of the Italian — context only, not for you to judge:*  Essere due gocce d'acqua
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 18. Lo barato sale caro
-- **paired with:** chi più spende meno spende
+- *my sketch of the Italian — context only, not for you to judge:*  chi più spende meno spende
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 19. la paciencia es la madre de la ciencia
-- **paired with:** La pazienza è la virtù dei forti
+- *my sketch of the Italian — context only, not for you to judge:*  La pazienza è la virtù dei forti
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 20. MX sacar de quicio / dar lata
-- **paired with:** Far venire il latte alle ginocchia
+- *my sketch of the Italian — context only, not for you to judge:*  Far venire il latte alle ginocchia
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 21. Darle perro a uno
-- **paired with:** dare buca a qualcuno
+- *my sketch of the Italian — context only, not for you to judge:*  dare buca a qualcuno
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 22. Darle a uno una buena lejía
-- **paired with:** fare una lavata di capo
+- *my sketch of the Italian — context only, not for you to judge:*  fare una lavata di capo
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 23. No saber ni papa de
-- **paired with:** non capire un'acca
+- *my sketch of the Italian — context only, not for you to judge:*  non capire un'acca
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 24. estar/ponerse verde de envidia
-- **paired with:** Essere verde d'invidia
+- *my sketch of the Italian — context only, not for you to judge:*  Essere verde d'invidia
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 25. Más feo que el pecado
-- **which Italian goes with this — or neither?**
-  - [ ] brutto come la fame
-  - [ ] il peccato
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  brutto come la fame  /  il peccato
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 26. menos mal que
-- **paired with:** Meno male che
+- *my sketch of the Italian — context only, not for you to judge:*  Meno male che
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 27. de hecho / efectivamente
-- **paired with:** Infatti
+- *my sketch of the Italian — context only, not for you to judge:*  Infatti
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 28. Largar a otro el mochuelo
-- **paired with:** scaricare il barile
+- *my sketch of the Italian — context only, not for you to judge:*  scaricare il barile
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 29. Sacudir la mosca
-- **paired with:** sganciare (la grana)
+- *my sketch of the Italian — context only, not for you to judge:*  sganciare (la grana)
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 30. Pagar el pato
-- **which Italian goes with this — or neither?**
-  - [ ] pagare per tutti
-  - [ ] fare da capro espiatorio
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  pagare per tutti  /  fare da capro espiatorio
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 31. Ponerse las botas
-- **paired with:** fare soldi a palate
+- *my sketch of the Italian — context only, not for you to judge:*  fare soldi a palate
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 32. Estar de veinticinco alfileres
-- **paired with:** essere in ghingheri
+- *my sketch of the Italian — context only, not for you to judge:*  essere in ghingheri
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 33. Bailar en la cuerda floja
-- **paired with:** camminare sul filo del rasoio
+- *my sketch of the Italian — context only, not for you to judge:*  camminare sul filo del rasoio
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 34. Tascar el freno
-- **paired with:** scalpitare
+- *my sketch of the Italian — context only, not for you to judge:*  scalpitare
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 35. Ponerse de jarras
-- **paired with:** mettersi con le mani sui fianchi
+- *my sketch of the Italian — context only, not for you to judge:*  mettersi con le mani sui fianchi
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 36. Hacerse un lío
-- **paired with:** fare un pasticcio
+- *my sketch of the Italian — context only, not for you to judge:*  fare un pasticcio
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 37. La pelota está aún en el tejado
-- **paired with:** la partita è ancora aperta
+- *my sketch of the Italian — context only, not for you to judge:*  la partita è ancora aperta
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 38. Tragarle a uno la tierra
-- **which Italian goes with this — or neither?**
-  - [ ] sparire nel nulla
-  - [ ] ingoiato dalla terra
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  sparire nel nulla  /  ingoiato dalla terra
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 39. Fumarse una clase
-- **which Italian goes with this — or neither?**
-  - [ ] marinare la scuola
-  - [ ] bigiare
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  marinare la scuola  /  bigiare
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 40. Destornillarse de risa
-- **paired with:** sbellicarsi dalle risa
+- *my sketch of the Italian — context only, not for you to judge:*  sbellicarsi dalle risa
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 41. ser un manazas (ES) / MX ?
-- **paired with:** Avere le mani di pasta frolla
+- *my sketch of the Italian — context only, not for you to judge:*  Avere le mani di pasta frolla
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 - ⚑ **REGION:** logged as Peninsular. If this is simply not said in Mexico, tick "not used here" rather than "wrong" — we carry both varieties and it will go to the Spain reviewer.
 
 ### 42. Llevarse el gato al agua
-- **which Italian goes with this — or neither?**
-  - [ ] spuntarla
-  - [ ] avere la meglio
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  spuntarla  /  avere la meglio
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 43. Haberle visto las orejas al lobo
-- **paired with:** scamparla bella
+- *my sketch of the Italian — context only, not for you to judge:*  scamparla bella
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 44. estar muerto de cansancio
-- **paired with:** Essere stanco morto
+- *my sketch of the Italian — context only, not for you to judge:*  Essere stanco morto
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 45. tener un hambre canina / de lobo
-- **paired with:** Avere una fame da lupi
+- *my sketch of the Italian — context only, not for you to judge:*  Avere una fame da lupi
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 46. Cueste lo que cueste
-- **paired with:** Costi quel che costi
+- *my sketch of the Italian — context only, not for you to judge:*  Costi quel che costi
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 47. Hagas lo que hagas
-- **paired with:** Qualunque cosa tu faccia
+- *my sketch of the Italian — context only, not for you to judge:*  Qualunque cosa tu faccia
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 48. Pase lo que pase
-- **paired with:** Qualunque cosa succeda
+- *my sketch of the Italian — context only, not for you to judge:*  Qualunque cosa succeda
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 49. Aunque sea (meaning "at least")
-- **paired with:** Almeno
+- *my sketch of the Italian — context only, not for you to judge:*  Almeno
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 50. Ojos que no ven, corazón que no siente
-- **paired with:** occhio non vede, cuore non duole
+- *my sketch of the Italian — context only, not for you to judge:*  occhio non vede, cuore non duole
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 51. El que mucho abarca poco aprieta
-- **paired with:** chi troppo vuole nulla stringe
+- *my sketch of the Italian — context only, not for you to judge:*  chi troppo vuole nulla stringe
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 52. Más vale prevenir que lamentar
-- **paired with:** prevenire è meglio che curare
+- *my sketch of the Italian — context only, not for you to judge:*  prevenire è meglio che curare
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 53. (no rhyming ES twin)
-- **paired with:** Chi fa da sé, fa per tre
+- *my sketch of the Italian — context only, not for you to judge:*  Chi fa da sé, fa per tre
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 54. el que no hace, no yerra
-- **paired with:** Chi non fa, non falla
+- *my sketch of the Italian — context only, not for you to judge:*  Chi non fa, non falla
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 55. Hacer su santa voluntad
-- **paired with:** fare il proprio comodo
+- *my sketch of the Italian — context only, not for you to judge:*  fare il proprio comodo
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 56. Aquello fue llegar y besar el santo
-- **paired with:** è stato un gioco da ragazzi
+- *my sketch of the Italian — context only, not for you to judge:*  è stato un gioco da ragazzi
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 57. Tener el santo de espaldas
-- **paired with:** avere la sfortuna alle calcagna
+- *my sketch of the Italian — context only, not for you to judge:*  avere la sfortuna alle calcagna
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 58. Todos los santos tienen novena
-- **paired with:** verrà anche il tuo momento
+- *my sketch of the Italian — context only, not for you to judge:*  verrà anche il tuo momento
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 59. Alzarse con el santo y la limosna
-- **which Italian goes with this — or neither?**
-  - [ ] fare man bassa
-  - [ ] prendere cassa e baracca
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  fare man bassa  /  prendere cassa e baracca
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 60. yo me encargo
-- **paired with:** Ci penso io
+- *my sketch of the Italian — context only, not for you to judge:*  Ci penso io
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 61. entonces / pues
-- **paired with:** Allora
+- *my sketch of the Italian — context only, not for you to judge:*  Allora
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 62. en fin / total
-- **paired with:** Insomma
+- *my sketch of the Italian — context only, not for you to judge:*  Insomma
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 63. qué locura (MX) / increíble
-- **paired with:** Pazzesco
+- *my sketch of the Italian — context only, not for you to judge:*  Pazzesco
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 64. no lo puedo creer / no inventes (MX)
-- **paired with:** Non ci credo
+- *my sketch of the Italian — context only, not for you to judge:*  Non ci credo
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 65. pues bien / así que
-- **paired with:** Dunque
+- *my sketch of the Italian — context only, not for you to judge:*  Dunque
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 66. de todos modos / igual (AR)
-- **paired with:** Comunque
+- *my sketch of the Italian — context only, not for you to judge:*  Comunque
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 67. dar lata (MX) / romper las pelotas (vulgar)
-- **paired with:** Rompere le scatole
+- *my sketch of the Italian — context only, not for you to judge:*  Rompere le scatole
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 68. ¡no manches! (MX) / ¡anda ya!
-- **paired with:** Ma dai
+- *my sketch of the Italian — context only, not for you to judge:*  Ma dai
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 69. cornudo
-- **paired with:** Cornuto
+- *my sketch of the Italian — context only, not for you to judge:*  Cornuto
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 70. estar en un lío / MX estar en un pedo
-- **paired with:** Sono nei casini
+- *my sketch of the Italian — context only, not for you to judge:*  Sono nei casini
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 71. estar de buenas
-- **paired with:** Sono preso bene
+- *my sketch of the Italian — context only, not for you to judge:*  Sono preso bene
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 72. ser campechano/a
-- **paired with:** Essere alla mano
+- *my sketch of the Italian — context only, not for you to judge:*  Essere alla mano
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 73. El amor todo lo puede
-- **paired with:** l'amore vince tutto
+- *my sketch of the Italian — context only, not for you to judge:*  l'amore vince tutto
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 74. el que ríe último, ríe mejor
-- **paired with:** Ride bene chi ride ultimo
+- *my sketch of the Italian — context only, not for you to judge:*  Ride bene chi ride ultimo
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 75. Pane al pane e vino al vino  /  al pan, pan y al vino, vino
 - **note:** I could not tell which half is Spanish — answer for whichever one is.
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say
+>
+> what it means, in your own words: ______________________________________
 
 ### 76. te queda pintado / como anillo al dedo
-- **paired with:** Ti sta a pennello
+- *my sketch of the Italian — context only, not for you to judge:*  Ti sta a pennello
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 77. un pez gordo
-- **paired with:** Un pezzo grosso
+- *my sketch of the Italian — context only, not for you to judge:*  Un pezzo grosso
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 78. La curiosidad mató al gato
-- **paired with:** tanto va la gatta al lardo che ci lascia lo zampino
+- *my sketch of the Italian — context only, not for you to judge:*  tanto va la gatta al lardo che ci lascia lo zampino
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 - ⚑ **REGION:** logged as Peninsular. If this is simply not said in Mexico, tick "not used here" rather than "wrong" — we carry both varieties and it will go to the Spain reviewer.
 
 ### 79. Buio pesto  /  oscuro como boca de lobo
 - **note:** I could not tell which half is Spanish — answer for whichever one is.
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say
+>
+> what it means, in your own words: ______________________________________
 
 ### 80. bueno / pues nada
-- **paired with:** Vabbè
+- *my sketch of the Italian — context only, not for you to judge:*  Vabbè
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 81. ¡A otro perro con ese hueso!
-- **which Italian goes with this — or neither?**
-  - [ ] a un altro cane con quest'osso?
-  - [ ] racconta ad altri
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  a un altro cane con quest'osso?  /  racconta ad altri
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 82. Quemarse las pestañas
-- **which Italian goes with this — or neither?**
-  - [ ] studiare sodo
-  - [ ] bruciarsi le ciglia?
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  studiare sodo  /  bruciarsi le ciglia?
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 83. Digan lo que digan
-- **which Italian goes with this — or neither?**
-  - [ ] Dicano quel che dicano
-  - [ ] dicano ciò che dicano
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  Dicano quel che dicano  /  dicano ciò che dicano
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 84. Venga lo que venga
-- **paired with:** venga quel che venga (tentative)
+- *my sketch of the Italian — context only, not for you to judge:*  venga quel che venga
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 85. la hierba del vecino... / el pasto
-- **paired with:** L'erba del vicino è sempre più verde
+- *my sketch of the Italian — context only, not for you to judge:*  L'erba del vicino è sempre più verde
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 86. A mali estremi, estremi rimedi  /  a grandes males, grandes remedios
 - **note:** I could not tell which half is Spanish — answer for whichever one is.
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say
+>
+> what it means, in your own words: ______________________________________
 
 ### 87. recalentado (MX!)
-- **paired with:** Minestra riscaldata
+- *my sketch of the Italian — context only, not for you to judge:*  Minestra riscaldata
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 88. Sale in zucca  /  dos dedos de frente
 - **note:** I could not tell which half is Spanish — answer for whichever one is.
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say
+>
+> what it means, in your own words: ______________________________________
 
 ### 89. Morto un papa se ne fa un altro  /  a rey muerto, rey puesto
 - **note:** I could not tell which half is Spanish — answer for whichever one is.
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say
+>
+> what it means, in your own words: ______________________________________
 
 ### 90. quítate de en medio
-- **paired with:** Togliti dai piedi
+- *my sketch of the Italian — context only, not for you to judge:*  Togliti dai piedi
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 91. al ahí se va (MX)
-- **paired with:** Alla come viene, viene
+- *my sketch of the Italian — context only, not for you to judge:*  Alla come viene, viene
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 92. colgar los guantes/hábitos
-- **paired with:** Attaccare il cappello
+- *my sketch of the Italian — context only, not for you to judge:*  Attaccare il cappello
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 93. Farsene un baffo
-- **which Italian goes with this — or neither?**
-  - [ ] me importa un pepino
-  - [ ] bledo
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  me importa un pepino  /  bledo
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 94. de tal palo, tal astilla
-- **paired with:** Tale madre tale figlia
+- *my sketch of the Italian — context only, not for you to judge:*  Tale madre tale figlia
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 95. bajarse los pantalones
-- **paired with:** Calare le brache
+- *my sketch of the Italian — context only, not for you to judge:*  Calare le brache
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 96. cerebro de chorlito / memoria de pollo?
-- **paired with:** Cervello di gallina
+- *my sketch of the Italian — context only, not for you to judge:*  Cervello di gallina
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 97. ser codo (MX!) / más agarrado que...
-- **paired with:** Avere le braccine corte
+- *my sketch of the Italian — context only, not for you to judge:*  Avere le braccine corte
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 98. más raro que un perro verde
-- **paired with:** Raro come una mosca bianca
+- *my sketch of the Italian — context only, not for you to judge:*  Raro come una mosca bianca
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 99. qué hueva (MX) / qué palo (ES)
-- **paired with:** Che palle
+- *my sketch of the Italian — context only, not for you to judge:*  Che palle
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 - ⚑ **REGION:** logged as Peninsular. If this is simply not said in Mexico, tick "not used here" rather than "wrong" — we carry both varieties and it will go to the Spain reviewer.
 
 ### 100. No ver tres en un burro
-- **paired with:** essere cieco come una talpa
+- *my sketch of the Italian — context only, not for you to judge:*  essere cieco come una talpa
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 - ⚑ **REGION:** logged as Peninsular. If this is simply not said in Mexico, tick "not used here" rather than "wrong" — we carry both varieties and it will go to the Spain reviewer.
 
 ### 101. confundir la gimnasia con la magnesia
-- **paired with:** Prendere fischi per fiaschi
+- *my sketch of the Italian — context only, not for you to judge:*  Prendere fischi per fiaschi
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 102. salir de Guatemala y entrar en Guatepeor
-- **paired with:** Passare dalla padella alla brace
+- *my sketch of the Italian — context only, not for you to judge:*  Passare dalla padella alla brace
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 103. sudar la gota gorda
-- **paired with:** Sudare sette camicie
+- *my sketch of the Italian — context only, not for you to judge:*  Sudare sette camicie
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 104. conocer como la palma de la mano
-- **paired with:** Conoscere come le proprie tasche
+- *my sketch of the Italian — context only, not for you to judge:*  Conoscere come le proprie tasche
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 105. levantarse con el pie izquierdo
-- **paired with:** Alzarsi col piede sbagliato
+- *my sketch of the Italian — context only, not for you to judge:*  Alzarsi col piede sbagliato
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 106. tener agallas
-- **paired with:** Avere fegato
+- *my sketch of the Italian — context only, not for you to judge:*  Avere fegato
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 107. estar en números rojos / sin un peso
-- **paired with:** Essere al verde
+- *my sketch of the Italian — context only, not for you to judge:*  Essere al verde
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 108. en un dos por tres
-- **paired with:** In quattro e quattr'otto
+- *my sketch of the Italian — context only, not for you to judge:*  In quattro e quattr'otto
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 109. venir como anillo al dedo
-- **paired with:** Capitare a fagiolo
+- *my sketch of the Italian — context only, not for you to judge:*  Capitare a fagiolo
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 110. punto en boca
-- **paired with:** Acqua in bocca
+- *my sketch of the Italian — context only, not for you to judge:*  Acqua in bocca
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 111. hacer las cuentas de la lechera
-- **paired with:** Fare i conti senza l'oste
+- *my sketch of the Italian — context only, not for you to judge:*  Fare i conti senza l'oste
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 112. poner palos en las ruedas
-- **paired with:** Mettere i bastoni fra le ruote
+- *my sketch of the Italian — context only, not for you to judge:*  Mettere i bastoni fra le ruote
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 113. más vale tarde que nunca
-- **paired with:** Meglio tardi che mai
+- *my sketch of the Italian — context only, not for you to judge:*  Meglio tardi che mai
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 114. dar gato por liebre
-- **paired with:** Prendere lucciole per lanterne
+- *my sketch of the Italian — context only, not for you to judge:*  Prendere lucciole per lanterne
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 115. con el corazón en la boca
-- **paired with:** Avere il cuore in gola
+- *my sketch of the Italian — context only, not for you to judge:*  Avere il cuore in gola
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 116. chuparse los dedos
-- **paired with:** Leccarsi i baffi
+- *my sketch of the Italian — context only, not for you to judge:*  Leccarsi i baffi
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 117. hacer picadillo
-- **paired with:** Fare a polpette
+- *my sketch of the Italian — context only, not for you to judge:*  Fare a polpette
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 118. estar en ascuas
-- **paired with:** Stare sulle spine
+- *my sketch of the Italian — context only, not for you to judge:*  Stare sulle spine
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 119. ser gallina
-- **paired with:** Sei un coniglio
+- *my sketch of the Italian — context only, not for you to judge:*  Sei un coniglio
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 120. vete a freír espárragos
-- **paired with:** Vai a farti benedire
+- *my sketch of the Italian — context only, not for you to judge:*  Vai a farti benedire
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 121. meter la cuchara (MX)
-- **paired with:** Mettere lo zampino
+- *my sketch of the Italian — context only, not for you to judge:*  Mettere lo zampino
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 122. al mal tiempo, buena cara
-- **paired with:** Buon viso a cattivo gioco
+- *my sketch of the Italian — context only, not for you to judge:*  Buon viso a cattivo gioco
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 123. caerle gordo a alguien (MX)
-- **paired with:** Stare sullo stomaco
+- *my sketch of the Italian — context only, not for you to judge:*  Stare sullo stomaco
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 124. estar clavado (MX) / estar flechado
-- **paired with:** Avere una cotta
+- *my sketch of the Italian — context only, not for you to judge:*  Avere una cotta
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 125. Due pesi e due misure  /  doble rasero / dos varas de medir
 - **note:** I could not tell which half is Spanish — answer for whichever one is.
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say
+>
+> what it means, in your own words: ______________________________________
 
 ### 126. va / queda bien
-- **paired with:** Ci sta
+- *my sketch of the Italian — context only, not for you to judge:*  Ci sta
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 127. No partir peras con nadie
-- **which Italian goes with this — or neither?**
-  - [ ] fare da solo
-  - [ ] non spartire
-  - [ ] neither; it is: ______________________
+- *my sketch of the Italian — context only, not for you to judge:*  fare da solo  /  non spartire
 
-> reviewer: [ ] the Spanish above is right  [ ] the Spanish is wrong
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 128. ir por buen camino
-- **paired with:** Essere sulla buona strada
+- *my sketch of the Italian — context only, not for you to judge:*  Essere sulla buona strada
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 129. ir sobre ruedas / salir a pedir de boca
-- **paired with:** Andare tutto liscio
+- *my sketch of the Italian — context only, not for you to judge:*  Andare tutto liscio
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 130. (ES side unresolved)
-- **paired with:** Essere in alto mare
+- *my sketch of the Italian — context only, not for you to judge:*  Essere in alto mare
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________
 
 ### 131. ser agua pasada
-- **paired with:** Essere acqua passata
+- *my sketch of the Italian — context only, not for you to judge:*  Essere acqua passata
 
-> reviewer: [ ] yes, use it  [ ] wrong or unnatural
+> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere
+>
+> what it means, in your own words: _______________________________________

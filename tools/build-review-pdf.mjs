@@ -240,6 +240,14 @@ h2 {
   height: 6mm;
   position: relative;
 }
+.sketch { font-size: 9.2pt; color: var(--soft); margin: 0 0 1mm; }
+.sketch em { font-style: italic; }
+/* The ruled answer line needs to look like somewhere to write. */
+.write-tall {
+  height: 12mm;
+  border-bottom: 0.5pt solid var(--ink);
+}
+.write[data-label]::before { content: attr(data-label); }
 .write::before {
   content: "if something is off, write it here";
   position: absolute;
@@ -265,13 +273,20 @@ function renderEntry(block) {
   }${esc(expr)}</p>`;
 
   let checks = null;
+  let writeLabel = null;   // label for the ruled answer line, when the row asks for one
   for (const raw of lines.slice(1)) {
     const l = raw.trim();
     if (!l) continue;
 
-    // the checklist strip
-    if (/^>\s*reviewer:/i.test(l)) {
+    // a free-text answer line: "> what it means, in your own words: ____"
+    let w = /^>\s*(.+?):\s*_+\s*$/.exec(l);
+    if (w) { writeLabel = w[1]; continue; }
+    // the checklist strip, with or without the "reviewer:" prefix
+    if (/^>\s*(reviewer:)?\s*\[\s*\]/i.test(l)) {
       checks = [...l.matchAll(/\[\s*\]\s*([^\[]+)/g)].map((x) => x[1].trim().replace(/\s+/g, " "));
+      continue;
+    }
+    if (/^>\s*$/.test(l)) {
       continue;
     }
     // callouts
@@ -299,6 +314,12 @@ function renderEntry(block) {
         .replace(/·/g, "&nbsp;·&nbsp;")}</p>`;
       continue;
     }
+    // "- *label:* value" — an italic lead-in rather than a bold field label.
+    c = /^-\s*\*(.+?)\*\s*(.*)$/.exec(l);
+    if (c && !/^\*/.test(c[1])) {
+      out += `<p class="sketch"><em>${esc(c[1])}</em> ${esc(c[2])}</p>`;
+      continue;
+    }
     // lit / meaning / example
     c = /^-\s*\*\*(.+?)\*\*\s*(.*)$/.exec(l);
     if (c) {
@@ -317,7 +338,14 @@ function renderEntry(block) {
   if (checks?.length) {
     out += `<div class="checks">${checks
       .map((t) => `<span class="check"><span class="box"></span>${esc(t)}</span>`)
-      .join("")}</div><div class="write"></div>`;
+      .join("")}</div>`;
+  }
+  if (checks?.length || writeLabel) {
+    // A row that asks for prose needs room for prose, and the label has to
+    // say what to write — a bare rule gets left blank.
+    out += `<div class="write${writeLabel ? " write-tall" : ""}"${
+      writeLabel ? ` data-label="${esc(writeLabel)}"` : ""
+    }></div>`;
   }
   return out + `</div>`;
 }

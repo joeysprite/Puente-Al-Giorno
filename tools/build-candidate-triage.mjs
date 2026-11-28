@@ -142,7 +142,17 @@ function split(r) {
 const PENINSULAR = /peninsular|spain-only|castilian|\bES-ES\b|\(ES\)/i;
 
 const clean = (s) =>
-  s.replace(/⚑/g, "").replace(/\*\*(.+?)\*\*/g, "$1").replace(/\*(.+?)\*/g, "$1").replace(/`/g, "").trim();
+  s
+    .replace(/⚑/g, "")
+    .replace(/\*\*(.+?)\*\*/g, "$1")
+    .replace(/\*(.+?)\*/g, "$1")
+    .replace(/`/g, "")
+    // Parenthetical shorthand I wrote for myself — "(tentative, weak source)",
+    // "(unverified)", "(check)". It is a note about my confidence, not part of
+    // the expression, and printing it next to the words makes the reviewer
+    // think it is.
+    .replace(/\s*\((?:[^)]*\b(?:tentative|weak|unverified|unconfirmed|sketch|guess|check|my own|not sure)\b[^)]*)\)/gi, "")
+    .trim();
 
 let unresolved = 0;
 function fileFor(lang) {
@@ -164,27 +174,32 @@ function fileFor(lang) {
     // the question is which one. Ask that instead.
     const alts = (theirs ?? "").split(/\s*\/\s*/).map(clean).filter((x) => x && x !== "—");
     const pen = lang === "es" && PENINSULAR.test(`${r.a} ${r.b} ${r.src} ${r.note}`);
+    // Both files ask the same two things, because a Spanish native cannot
+    // judge the Italian half and vice versa. Asking them to confirm the
+    // PAIRING asks for something they do not have. Asking what the expression
+    // means in their own words gives the pairing check back to me, where it
+    // belongs, and is the one thing only they can supply.
+    //
+    // The sketched counterpart is shown for context, clearly marked as mine,
+    // so they can flag an obvious mismatch without being asked to rule on it.
     const body = mine
-      ? alts.length > 1
-        ? [
-            ``,
-            `- **which ${O} goes with this — or neither?**`,
-            ...alts.map((a) => `  - [ ] ${a}`),
-            `  - [ ] neither; it is: ______________________`,
-            ``,
-            `> reviewer: [ ] the ${L} above is right  [ ] the ${L} is wrong`,
-          ]
-        : [
-            ``,
-            `- **paired with:** ${clean(theirs) || "— nothing yet"}`,
-            ``,
-            `> reviewer: [ ] yes, use it  [ ] wrong or unnatural`,
-          ]
+      ? [
+          ``,
+          `- *my sketch of the ${O} — context only, not for you to judge:*  ${
+            alts.length > 1 ? alts.join("  /  ") : clean(theirs) || "— nothing yet"
+          }`,
+          ``,
+          `> [ ] real and natural   [ ] not something we say   [ ] not used here, may be fine elsewhere`,
+          `>`,
+          `> what it means, in your own words: _______________________________________`,
+        ]
       : [
           ``,
           `- **note:** I could not tell which half is ${L} — answer for whichever one is.`,
           ``,
-          `> reviewer: [ ] yes, use it  [ ] wrong or unnatural`,
+          `> [ ] real and natural   [ ] not something we say`,
+          `>`,
+          `> what it means, in your own words: ______________________________________`,
         ];
     const flag = pen
       ? `\n\n- ⚑ **REGION:** logged as Peninsular. If this is simply not said in Mexico, tick "not used here" rather than "wrong" — we carry both varieties and it will go to the Spain reviewer.`
@@ -201,16 +216,24 @@ finished entries.
 
 ### What I am asking
 
-For each row: **is the ${L} expression real, current, and does it mean what the
-pairing needs it to mean?** That is all. Not the example sentence, not the
-register, not the regions — those do not exist yet.
+Two things per row, and nothing else:
 
-The ${O} is shown so the pairing makes sense. Ignore it unless something looks
-plainly wrong, in which case say so.
+1. **Is the ${L} expression real and natural?** Tick a box.
+2. **What does it mean, in your own words?** One short line.
 
-A one-word answer per row is a complete answer. If a ${L} expression is wrong
-and you know the right one, that line is worth more than everything else in
-this file.
+That is the whole job. I am not asking you to approve anything — these are
+not cards yet, they have no examples, no register tags and no sources. They
+are expressions I am about to turn into entries, and I would rather find out
+now than after the work.
+
+**Why I ask for the meaning rather than showing you one.** Each of these is
+paired with an expression in the other language. You should not have to judge
+that pairing — it is in a language you may not read, and it is my job. If you
+tell me what the ${L} actually means, I can check my pairing against it
+myself. Where a pairing is wrong, that line is what will catch it.
+
+The ${O} under each row is my own sketch, shown only so the row makes sense.
+Ignore it unless something is plainly off, in which case say so.
 
 Generated ${new Date().toISOString().slice(0, 10)}.
 
