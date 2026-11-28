@@ -357,7 +357,12 @@ export function buildYear(year, bank, eventsFile, overridesFile, opts = {}) {
     } else if (e.pinWindow) {
       const from = `${year}-${e.pinWindow.from}`;
       const to = `${year}-${e.pinWindow.to}`;
-      const free = datesBetween(from, to, year).filter((d) => !schedule.has(d));
+      // A window that crosses the year boundary (e.g. 12-20..01-06) is the union
+      // of [Jan 1 .. to] and [from .. Dec 31] within the year being built.
+      const span = to < from
+        ? [...datesBetween(`${year}-01-01`, to, year), ...datesBetween(from, `${year}-12-31`, year)]
+        : datesBetween(from, to, year);
+      const free = span.filter((d) => !schedule.has(d));
       if (free.length === 0) {
         notes.push(`WARN ${e.id} pinWindow ${e.pinWindow.from}..${e.pinWindow.to} is fully taken — will not appear`);
         continue;
