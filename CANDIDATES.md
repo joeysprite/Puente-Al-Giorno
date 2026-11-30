@@ -2334,3 +2334,99 @@ dative-subject card. Both put the person in the dative and let the thing do the 
 
 **Yield: 1 queued · 1 drafted (0325) · 10 new · 1 scheduling constraint surfaced (3-day
 Valentine's window vs 12 cards) · 1 construction confirmed four times over (*ti va*).**
+
+---
+
+## Italian exclamations and discourse markers, 12 (2026-11-30)
+
+**2 banked · 3 already queued · 1 logged in the ladders section · 6 new.**
+
+### ⚑ *Ma dai!* is already inside an approved entry, and my dedupe missed it
+
+**0066** (*Dai ↔ ¡Ándale!*, `approved`) carries this in its own `it.meaning`
+field: *"Come on!; go on; also softening disbelief (**ma dai** = no way)."*
+
+So *Ma dai* is not merely adjacent to 0066 — it is documented inside it. And
+yet a candidate row for *Ma dai* is **in the file `native-it-03` is holding
+right now**, because the bank cross-check I added on 2026-11-28 compares
+`es.text` and `it.text` only, and 0066's text is *Dai*.
+
+**That is a real hole in the check.** It catches an expression already banked
+under the same spelling and misses one banked as a variant inside another
+entry's meaning or note. Nothing to do about this list — the reviewer's answer
+costs nothing — but the next dedupe pass should search `meaning` and
+`review.notes`, not just `text`.
+
+⚑ Worth deciding separately: *dai* (encouragement) and *ma dai* (disbelief) are
+**different speech acts on the same word**. 0066 covers both in one card. That
+may be right, or *ma dai* may deserve its own entry — the Spanish partners
+differ (*¡ándale!* encourages; *¡no me digas!* / *¡qué va!* express disbelief).
+
+### Already covered
+
+| Expression | Where |
+|---|---|
+| ***Ne vale la pena!*** | **banked 0035** (`approved`) — and 0035's bridge is specifically about the *ne*: *"one small Italian word doing all the damage."* Fully covered. |
+| ***Può darsi…*** | **banked 0259** (`needs_review`), currently with the reviewers. |
+| ***Ci mancherebbe!*** | queued **L1365**, already analysed at length: same verb (*mancare*/*faltar*), same literal sense, same dual polarity, and the trap is the **mood** — IT conditional *mancherebbe* against ES imperfect *faltaba*, where a Spanish speaker reasoning across produces *ci mancava altro*, real Italian meaning something else. ⚑ **Not in the packet sent to the reviewer** — it sits outside the two staged sections. Worth pulling in. |
+| ***E chi se ne frega!*** | queued **L1560** as *Non me ne può fregare di meno* ↔ MX *me vale gorro*, one of the three euphemism pairs. This is the shorter and far more common form of the same verb; use it as the Italian half rather than the long one. |
+| ***Che palle!*** | queued **L291** (*qué hueva* MX / *qué palo* ES, marked vulgar-ish) **and** in the file with `native-it-03` now. |
+| ***Mi sa di sì!*** | logged in the register-ladders section (2026-11-24) as *Mi sa di no*, with the Spanish partners already found: *me da que no* / MX *me late que no*. Same expression, opposite polarity. |
+
+### ⚑ The clitic gap, confirmed from a second source — and it is worse than I said
+
+Five of these twelve are clitic constructions:
+
+| | |
+|---|---|
+| Che **ne** so | partitive *ne* |
+| **Ne** vale la pena | partitive *ne* |
+| **Ci** mancherebbe | locative *ci* |
+| E chi se **ne** frega | reflexive + *ne* |
+| **Ci** sono | locative *ci*, lexicalised |
+
+On 2026-11-24 the register ladders produced the same result: **five of seven**
+rows were clitic constructions. Two unrelated sources, two weeks apart, both
+landing in the same place. That is no longer an observation about one list.
+
+⚑ **And I overstated the coverage.** On 11-24 I said four entries teach this
+territory (0012, 0035, 0295, 0310). A stricter check — bridges that actually
+*name* the mechanism rather than merely containing a clitic — returns
+**one: 0035**. Against 241 entries.
+
+⚑ **The recommendation from that section no longer stands.** It said *"this is
+one or two cards, not five"* — collapse them, because under the
+no-cross-reference rule each card would re-introduce the dative or the
+fossilised clitic from scratch. The rhyme and euphemism calls on 2026-11-27
+went the other way for exactly the same argument: subscribers see one card a
+day, so rows landing months apart do not read as repetition. **Those decisions
+apply here.** Ship them individually; the clitic is the single largest
+systematic gap between the two languages and one card cannot carry it.
+
+### ⚑ *Mica* is a separate gap, and not a clitic
+
+***Mica male!*** does not belong with the five above. *Mica* is a **negative
+reinforcer** — originally "a crumb", now a particle that strengthens or softens
+a negation (*non è mica male*, *mica male*, *mica tanto*). Spanish has no
+counterpart particle; it reaches for adverbs instead (*nada mal*, *no está
+nada mal*).
+
+The lookup matched this against **0033** (*Meno male ↔ Menos mal*) at 50%, but
+that is a different word doing a different job — *meno male* is relief,
+*mica male* is understated approval. No collision.
+
+### A — new, worth drafting
+
+| Italian | Spanish sketch (unverified) | Assessment |
+|---|---|---|
+| Che ne so! | *¡Yo qué sé!* / MX *¡vaya a saber!* | ⚑ **Strongest of the six.** Both throw up their hands with a bare interrogative, and the structures are nearly parallel — but Italian carries the *ne* and Spanish carries an overt subject pronoun *yo* that is otherwise optional. Two different ways of adding emphasis to a shrug. |
+| Mica male! | *¡No está nada mal!* | ⚑ See above. Particle against adverb; a genuine structural asymmetry, and the bank has nothing on *mica*. |
+| Siamo alle solite! | *¡Ya estamos otra vez!* / MX *¡otra vez la burra al trigo!* | ⚑ The MX form is far richer — *the donkey back in the wheat*, an animal that will not learn — against Italian's bare *"we're at the usual ones."* Spanish has the image, Italian the abstraction. ⚑ Check against *a otra cosa, mariposa* and the other rhyme rows for saturation on "here we go again". |
+| Ci sono! | *¡Ya está!* / *¡Listo!* / MX *¡va!* | ⚑ Italian says *I am there*, locating readiness in space. Spanish says *it's done*. Same clitic family as the rows above. |
+| In che senso? | *¿En qué sentido?* | Near-exact calque. Freebie, very thin — and *senso* already appears in queued L1248 (*me da cosa ↔ mi fa senso*) in a different sense, which is the more interesting row. |
+| E chi se ne frega! | MX *¡me vale gorro!* | Not new as a pair (L1560) but new as a **form** — swap this in as the Italian half, it is what people actually say. |
+
+**Yield: 6 new · 2 banked · 3 queued · 1 already in the ladders · 1 dedupe hole
+found in my own bank cross-check · 1 earlier recommendation withdrawn (collapse
+the clitic rows) · 1 earlier claim corrected (clitic coverage is 1 entry, not
+4).**
