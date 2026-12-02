@@ -419,7 +419,9 @@ for (const f of files) {
     footerTemplate: `<div style="font:7.5pt 'Helvetica Neue',Helvetica,sans-serif;color:#8a8a8a;width:100%;padding:0 14mm;text-align:center"><span class="pageNumber"></span> / <span class="totalPages"></span></div>`,
   });
   await page.close();
-  const entries = (md.match(/^###\s+\d{4}\s/gm) ?? []).length;
+  // Worklists head entries with a 4-digit id, candidate lists with "1." — count
+  // both, or a 34-page candidate PDF reports "0 entries" and reads as a failure.
+  const entries = (md.match(/^###\s+(?:\d{4}\s|\d{1,3}\.\s)/gm) ?? []).length;
   console.log(`${pdf} ← ${entries} entries`);
 }
 await browser.close();
