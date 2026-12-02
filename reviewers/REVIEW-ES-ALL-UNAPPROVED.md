@@ -1,6 +1,6 @@
 # Spanish review — every unapproved entry
 
-**101 entries.** LatAm-default audience: anything Peninsular-only must say so.
+**103 entries.** LatAm-default audience: anything Peninsular-only must say so.
 
 Generated 2026-12-02.
 
@@ -27,8 +27,9 @@ Do not edit above the boxes, these files are generated.
 
 ---
 
-## Dated — a slot is running filler until these are approved (7)
+## Dated — a slot is running filler until these are approved (8)
 
+- **0326** needed by **2026-12-12**
 - **0313** needed by **2026-12-16**
 - **0327** needed by **2026-12-18**
 - **0291** needed by **2026-12-19**
@@ -36,6 +37,18 @@ Do not edit above the boxes, these files are generated.
 - **0290** needed by **2026-12-25**
 - **0328** needed by **2026-12-28**
 - **0329** needed by **2026-12-31**
+
+### 0326 — El maratón Guadalupe-Reyes
+
+- **lit.** "the Guadalupe-to-Kings marathon"
+- **meaning:** Mexican colloquial name for the stretch from 12 December (Virgin of Guadalupe) to 6 January (Three Kings): almost four weeks of posadas, parties, and eating, joked about as an endurance event.
+- **example:** Ya empezó el maratón Guadalupe-Reyes y no he parado de comer tamales.
+  — *The Guadalupe-Reyes marathon has started and I haven't stopped eating tamales.*
+- **register:** colloquial · **exam:** avoid_in_exam · **regions:** mx · **status:** needs_review
+- ⚑ **REGION:** A Mexican expression; elsewhere the dates mean little as a pair.
+- ⚑ **QUESTION:** has answered. The Spanish half 'El maratón Guadalupe-Reyes' is a real Mexican colloquialism and may carry an entry on its own, or pair with a different Italian expression. The Italian reviewer's objection was that 'Dall'Immacolata all'Epifania' is a correct sentence rather than a fixed expression, NOT that it is archaic.  confirm register (colloquial) and that the expression is national, not regional.
+
+> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
 ### 0313 — Pedir posada
 
@@ -118,7 +131,7 @@ Do not edit above the boxes, these files are generated.
 
 ---
 
-## With a question for you (51)
+## With a question for you (52)
 
 Each of these has a QUESTION line. They are the entries where your answer changes the outcome.
 
@@ -567,6 +580,17 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *The children left their shoes ready for the Three Kings.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
 - ⚑ **QUESTION:** confirm the capitalization convention and whether MX phrasing diverges from the ES example given.
+
+> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
+
+### 0314 — La cabalgata de Reyes
+
+- **lit.** "the ride/parade of the Kings"
+- **meaning:** The evening parade of January 5th in which the Three Kings appear in person — on floats, camels, or horseback — throwing sweets to the crowd along the route. It's the emotional peak of the whole season for children, who wake up to their gifts the next morning. First documented in Alcoy in 1866 (celebrated continuously since 1885), it spread across Spain through the early 20th century, reached Mexico in 1975 (Irapuato), and later Czechia and Poland.
+- **example:** Toda la familia salió a ver la cabalgata la noche del 5 de enero.
+  — *The whole family went out to watch the parade on the night of January 5th.*
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es · **status:** needs_review
+- ⚑ **QUESTION:** has answered. The Spanish half 'El maratón Guadalupe-Reyes' is a real Mexican colloquialism and may carry an entry on its own, or pair with a different Italian expression. The Italian reviewer's objection was that 'Dall'Immacolata all'Epifania' is a correct sentence rather than a fixed expression, NOT that it is archaic. […]
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 

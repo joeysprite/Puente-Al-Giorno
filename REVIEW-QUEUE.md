@@ -15,9 +15,9 @@ not listed — this is a work queue, not a catalogue.
 | 2. Editorial and register calls | 5 |
 | 3. Rests on an unverified claim | 31 |
 | 4. May not earn a slot | 4 |
-| 5. Drafted, awaiting review | 50 |
+| 5. Drafted, awaiting review | 52 |
 | 6. Early drafts | 17 |
-| 7. Nothing needed — approved and clean | 83 |
+| 7. Nothing needed — approved and clean | 81 |
 | **total** | **241** |
 
 ---
@@ -158,7 +158,7 @@ Real, correct, and possibly not worth a subscriber's day. Trap-free twins and vo
 
 ---
 
-## 5. Drafted, awaiting review  (50)
+## 5. Drafted, awaiting review  (52)
 
 Ordinary queue. Sources unverified and no native sign-off, but nothing specific is flagged as at risk.
 
@@ -204,6 +204,7 @@ Ordinary queue. Sources unverified and no native sign-off, but nothing specific 
 | 0311 | Ser un agarrado ↔ Avere il braccino corto | needs_review | 0/2 verified | IT REVIEWER: confirm the diminutive is obligatory — the whole second half of the bridge rests on braccino rather than braccio being the fixed form. |
 | 0312 | Los Reyes Magos ↔ La Befana | needs_review | 0/2 verified | ES REVIEWER: confirm the capitalization convention and whether MX phrasing diverges from the ES example given. |
 | 0313 | Pedir posada ↔ La novena di Natale | needs_review | 0/2 verified | ES REVIEWER: confirm whether to widen regions beyond Mexico (Guatemala has posadas too, in smaller form) or keep the regionNote as the honest hedge. |
+| 0314 | La cabalgata de Reyes ↔ Il corteo dei Magi | needs_review | 0/2 verified | ES REVIEWER: confirm regions — cabalgatas are also established in Venezuela (1959) and elsewhere; I kept it to mx/es deliberately narrow rather than guess at the full list. |
 | 0315 | De la noche a la mañana ↔ Dall'oggi al domani | needs_review | 0/2 verified | PAIRING IS DICTIONARY-BACKED: PONS lists dall'oggi al domani against both 'de la noche a la mañana' and 'de un día para otro', and diccionarios.com gives the same. |
 | 0319 | Ir como un tiro ↔ Andare come un treno | needs_review | 1/2 verified | IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. |
 | 0320 | Descubrir el pastel ↔ Scoprire gli altarini | needs_review | 0/2 verified | ES REVIEWER: (a) confirm 'descubrir el pastel' is current in MX and not only Peninsular; (b) my example is my own invention — confirm it sounds natural. |
@@ -211,6 +212,7 @@ Ordinary queue. Sources unverified and no native sign-off, but nothing specific 
 | 0323 | Echar chispas ↔ Avere un diavolo per capello | needs_review | 0/2 verified | ES REVIEWER: (a) is 'echar chispas' current in MX? (b) ⚑ I HAVE CLAIMED IT IS ALWAYS VISIBLE ANGER — if it can also describe anger someone is hiding, the bridge's central contrast collapses. |
 | 0324 | Decirle a alguien cuatro verdades ↔ Dirne quattro a qualcuno | needs_review | 0/2 verified | IT REVIEWER: confirm the clitic placement in my example ('gliene ha dette quattro') and the agreement on 'dette'. |
 | 0325 | Te extraño ↔ Mi manchi | needs_review | 0/2 verified | ES REVIEWER: (a) confirm 'te extraño' is the MX default and my regionNote is right about Spain; (b) ⚑ I CLAIM 'me haces falta' IS HEAVIER THAN 'te extraño' — closer to 'I need you'. |
+| 0326 | El maratón Guadalupe-Reyes ↔ Dall'Immacolata all'Epifania | needs_review | 0/2 verified | ES REVIEWER: confirm register (colloquial) and that the expression is national, not regional. |
 | 0327 | El aguinaldo ↔ La tredicesima | needs_review | 0/2 verified | ES REVIEWER: confirm the posada candy-bag sense is current MX usage. |
 | 0328 | ¡Inocente palomita! ↔ Pesce d'aprile! | needs_review | 0/2 verified | ES REVIEWER: confirm 'inocente palomita' as Mexican-strong and the full rhyme. |
 | 0329 | Las doce uvas ↔ Le lenticchie di Capodanno | needs_review | 0/2 verified | ES REVIEWER: confirm Mexican usage ('fin de año' vs 'Nochevieja'). |
@@ -243,7 +245,7 @@ Not yet worked up.
 
 ---
 
-## 7. Nothing needed — approved and clean  (83)
+## 7. Nothing needed — approved and clean  (81)
 
 Not listed. These carry no flags and need nothing from you — see BANK.md for the full catalogue. The count is here so the numbers still add up.
 

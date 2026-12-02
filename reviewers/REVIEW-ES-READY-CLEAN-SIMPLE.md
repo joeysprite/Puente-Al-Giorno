@@ -1,6 +1,6 @@
-# Spanish review — 21 entries, no open questions
+# Spanish review — 22 entries, no open questions
 
-**21 entries. Nothing here needs anything from me first** — no region
+**22 entries. Nothing here needs anything from me first** — no region
 claims to adjudicate, no unanswered questions. Every one is waiting only on a
 native ear. LatAm-default audience: anything Peninsular-only must say so.
 
@@ -195,6 +195,16 @@ No sources, no grammar claims, no drafting notes — answer from your own ear.
 - **example:** Los niños dejaron sus zapatos listos para los Reyes Magos.
   — *The children left their shoes ready for the Three Kings.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+
+> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
+
+### 0314 — La cabalgata de Reyes
+
+- **lit.** "the ride/parade of the Kings"
+- **meaning:** The evening parade of January 5th in which the Three Kings appear in person — on floats, camels, or horseback — throwing sweets to the crowd along the route. It's the emotional peak of the whole season for children, who wake up to their gifts the next morning. First documented in Alcoy in 1866 (celebrated continuously since 1885), it spread across Spain through the early 20th century, reached Mexico in 1975 (Irapuato), and later Czechia and Poland.
+- **example:** Toda la familia salió a ver la cabalgata la noche del 5 de enero.
+  — *The whole family went out to watch the parade on the night of January 5th.*
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es · **status:** needs_review
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 

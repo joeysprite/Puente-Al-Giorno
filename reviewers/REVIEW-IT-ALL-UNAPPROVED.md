@@ -1,6 +1,6 @@
 # Italian review — every unapproved entry
 
-**10 entries.** Exam relevance: CILS oral safety is a selling point — check the formality tags.
+**12 entries.** Exam relevance: CILS oral safety is a selling point — check the formality tags.
 
 Generated 2026-12-02.
 
@@ -27,9 +27,21 @@ Do not edit above the boxes, these files are generated.
 
 ---
 
-## Dated — a slot is running filler until these are approved (1)
+## Dated — a slot is running filler until these are approved (2)
 
+- **0326** needed by **2026-12-12**
 - **0313** needed by **2026-12-16**
+
+### 0326 — Dall'Immacolata all'Epifania
+
+- **lit.** "from the Immaculate Conception to Epiphany"
+- **meaning:** The traditional span of the Italian Christmas season: the tree and presepe go up on 8 December, a national holiday, and come down after 6 January.
+- **example:** Da noi l'albero si fa all'Immacolata e si smonta dopo l'Epifania.
+  — *At our house the tree goes up on the Immacolata and comes down after Epiphany.*
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
+- ⚑ **QUESTION:** 's objection was that 'Dall'Immacolata all'Epifania' is a correct sentence rather than a fixed expression, NOT that it is archaic.  confirm 'dall'Immacolata all'Epifania' reads as a natural phrase, not a constructed one, and the tree-on-the-8th custom.
+
+> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
 ### 0313 — La novena di Natale
 
@@ -44,7 +56,7 @@ Do not edit above the boxes, these files are generated.
 
 ---
 
-## With a question for you (7)
+## With a question for you (8)
 
 Each of these has a QUESTION line. They are the entries where your answer changes the outcome.
 
@@ -111,6 +123,18 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *He got the position and he's been over the moon for a week.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - ⚑ **QUESTION:** (context: Both are attested; I chose the shorter.) is 'contento come una Pasqua' current, or does it read old-fashioned?
+
+> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
+
+### 0314 — Il corteo dei Magi
+
+- **lit.** "the procession of the Magi"
+- **meaning:** A single historic Epiphany procession unique to Milan, not a nationwide custom: costumed figures walk from the Duomo to the Basilica di Sant'Eustorgio, pausing to reenact the Magi's encounter with Herod, and ending with gifts laid before a living nativity scene. Documented since 1336, tied to the belief that Sant'Eustorgio once held the Magi's actual relics — mostly carried off to Cologne in the 12th century, with a fragment returned to Milan only in 1903. Most of Italy has no equivalent civic parade for January 6th; the day's popular figure elsewhere is la Befana, not a procession of Kings.
+- **example:** Il 6 gennaio, il corteo dei Magi attraversa il centro di Milano fino a Sant'Eustorgio.
+  — *On January 6th, the procession of the Magi crosses central Milan on its way to Sant'Eustorgio.*
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
+- ⚑ **REGION:** Specific to Milan. Most Italian cities have no equivalent Epiphany procession — unlike la cabalgata in Spain and Mexico, this is not a nationwide custom.
+- ⚑ **QUESTION:** 's objection was that 'Dall'Immacolata all'Epifania' is a correct sentence rather than a fixed expression, NOT that it is archaic.  confirm the Milan-only claim holds — I looked for a comparable event elsewhere in Italy and found none, but this wants a native check, not just a search result.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 

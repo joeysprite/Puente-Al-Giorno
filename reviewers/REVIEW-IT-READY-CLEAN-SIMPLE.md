@@ -1,6 +1,6 @@
-# Italian review — 27 entries, no open questions
+# Italian review — 28 entries, no open questions
 
-**27 entries. Nothing here needs anything from me first** — no region
+**28 entries. Nothing here needs anything from me first** — no region
 claims to adjudicate, no unanswered questions. Every one is waiting only on a
 native ear. Exam relevance: CILS oral safety is a selling point — check the formality tags.
 
@@ -254,6 +254,16 @@ No sources, no grammar claims, no drafting notes — answer from your own ear.
 - **meaning:** To feel the absence of someone; to wish they were here.
 - **example:** Mi manchi, torna presto.
   — *I miss you — come back soon.*
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
+
+> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
+
+### 0326 — Dall'Immacolata all'Epifania
+
+- **lit.** "from the Immaculate Conception to Epiphany"
+- **meaning:** The traditional span of the Italian Christmas season: the tree and presepe go up on 8 December, a national holiday, and come down after 6 January.
+- **example:** Da noi l'albero si fa all'Immacolata e si smonta dopo l'Epifania.
+  — *At our house the tree goes up on the Immacolata and comes down after Epiphany.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right

@@ -11,9 +11,9 @@ _Regenerate with `node tools/build-bank.mjs` any time the bank changes. This fil
 | Status | Count |
 |--------|-------|
 | approved | 129 |
-| needs_review | 82 |
+| needs_review | 84 |
 | draft | 19 |
-| retired | 11 |
+| retired | 9 |
 
 ---
 
@@ -301,7 +301,7 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0311 | Ser un agarrado | Avere il braccino corto | idiom | B1 | 2 | needs_review | money, body, character |
 | 0312 | Los Reyes Magos | La Befana | formula | B1 | 2 | needs_review | calendar, celebration, religion |
 | 0313 | Pedir posada | La novena di Natale | formula | B1 | 3 | needs_review | calendar, celebration, religion, family |
-| 0314 | La cabalgata de Reyes | Il corteo dei Magi | formula | B2 | 3 | retired | calendar, celebration, religion |
+| 0314 | La cabalgata de Reyes | Il corteo dei Magi | formula | B2 | 3 | needs_review | calendar, celebration, religion |
 | 0315 | De la noche a la mañana | Dall'oggi al domani | collocation | B1 | 2 | needs_review | suddenness, time, change |
 | 0316 | Un día sí y otro no | Un giorno sì e uno no | collocation | B1 | 2 | needs_review | frequency, time, numbers |
 | 0317 | Lo que faltaba | Ci mancava solo questa | marker | B1 | 2 | needs_review | frustration, irony, discourse |
@@ -313,7 +313,7 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0323 | Echar chispas | Avere un diavolo per capello | idiom | B2 | 3 | needs_review | anger, body |
 | 0324 | Decirle a alguien cuatro verdades | Dirne quattro a qualcuno | idiom | B2 | 3 | needs_review | confrontation, numbers |
 | 0325 | Te extraño | Mi manchi | collocation | A2 | 2 | needs_review | affection, absence |
-| 0326 | El maratón Guadalupe-Reyes | Dall'Immacolata all'Epifania | collocation | B2 | 3 | retired | calendar, celebration, religion |
+| 0326 | El maratón Guadalupe-Reyes | Dall'Immacolata all'Epifania | collocation | B2 | 3 | needs_review | calendar, celebration, religion |
 | 0327 | El aguinaldo | La tredicesima | collocation | B1 | 2 | needs_review | work, money, calendar |
 | 0328 | ¡Inocente palomita! | Pesce d'aprile! | collocation | B1 | 2 | needs_review | calendar, humor, celebration |
 | 0329 | Las doce uvas | Le lenticchie di Capodanno | collocation | B1 | 2 | needs_review | calendar, food, celebration |

@@ -13,10 +13,10 @@ been matched to". Two things only this view makes visible:
 | Status | Count |
 |---|---|
 | candidate | 512 |
-| banked | 456 |
+| banked | 460 |
 | no-partner-found | 103 |
-| retired | 22 |
 | rejected | 20 |
+| retired | 18 |
 | **total expressions** | **1113** |
 
 ---
@@ -305,6 +305,7 @@ unless there is a new reason to.
 | da solo | it | banked | Solo (0231) | bank/0231 |
 | Dai | it | banked | ¡Ándale! (0066) | bank/0066 |
 | dall'altro lato | it | banked | Por otro lado (0218) | bank/0218 |
+| Dall'Immacolata all'Epifania | it | banked | El maratón Guadalupe-Reyes (0326) | bank/0326 |
 | Dall'oggi al domani | it | banked | De la noche a la mañana (0315) | bank/0315 |
 | Dar en el clavo | es | banked | Cogliere nel segno (0008) | bank/0008 |
 | Dar la cara | es | banked | Pagare di persona (0112) · metterci la faccia (drafted, withdrawn) / cerca altro | bank/0112, Editor pullback |
@@ -345,6 +346,7 @@ unless there is a new reason to.
 | Echar una mano | es | banked | Dare una mano (0018) | bank/0018 |
 | El aguinaldo | es | banked | La tredicesima (0327) | bank/0327 |
 | El hábito no hace al monje | es | banked | L'abito non fa il monaco (0299) | bank/0299 |
+| El maratón Guadalupe-Reyes | es | banked | Dall'Immacolata all'Epifania (0326) | bank/0326 |
 | El mundo es un pañuelo | es | banked | Il mondo è piccolo (0104) | bank/0104 |
 | El que no arriesga, no gana | es | banked | Chi non risica non rosica (0054) | bank/0054 |
 | El tiempo lo cura todo | es | banked | Il tempo guarisce tutte le ferite (0277) | bank/0277, ES proverb list (Joe) |
@@ -410,6 +412,7 @@ unless there is a new reason to.
 | Ho caldo | it | banked | Tengo calor (0080) | bank/0080 |
 | Hoy por ti, mañana por mí | es | banked | Oggi a me, domani a te (0053) | bank/0053 |
 | Ídem | es | banked | — | bank/0280, italianario (IG, tier C) |
+| Il corteo dei Magi | it | banked | La cabalgata de Reyes (0314) | bank/0314 |
 | Il lupo perde il pelo ma non il vizio | it | banked | La cabra siempre tira al monte (0302) | bank/0302, **banked 0302** |
 | Il mattino ha l'oro in bocca | it | banked | Al que madruga, Dios le ayuda (0056) | bank/0056 |
 | Il mondo è piccolo | it | banked | El mundo es un pañuelo (0104) | bank/0104 |
@@ -430,6 +433,7 @@ unless there is a new reason to.
 | Ir volando | es | banked | Essere di corsa (0263) | bank/0263, IT reviewer (own material) |
 | L'abito non fa il monaco | it | banked | El hábito no hace al monje (0299) | bank/0299, **banked 0299** |
 | La Befana | it | banked | Los Reyes Magos (0312) | bank/0312 |
+| La cabalgata de Reyes | es | banked | Il corteo dei Magi (0314) | bank/0314 |
 | La cabra siempre tira al monte | es | banked | Il lupo perde il pelo ma non il vizio (0302) | bank/0302 |
 | La gatta frettolosa fa i gattini ciechi | it | banked | Vísteme despacio que tengo prisa (0309) | bank/0309 |
 | La goccia che fa traboccare il vaso | it | banked | La última gota que hace rebosar la copa (0092) | bank/0092 |
@@ -1250,14 +1254,10 @@ unless there is a new reason to.
 | A enemigo que huye, puente de plata | es | retired | A nemico che fugge, ponti d'oro (0241) | bank/0241 |
 | A nemico che fugge, ponti d'oro | it | retired | A enemigo que huye, puente de plata (0241) | bank/0241 |
 | Cortarle un traje a uno | es | retired | Tagliare i panni addosso a qualcuno (0094) | bank/0094 |
-| Dall'Immacolata all'Epifania | it | retired | El maratón Guadalupe-Reyes (0326) | bank/0326 |
 | Dare le pecore in custodia al lupo | it | retired | Encomendar las ovejas al lobo (0278) | bank/0278, ES idioms book |
 | De la mano | es | retired | Mano nella mano (0306) | bank/0306 |
 | Echar agua al mar | es | retired | Portare acqua al mare (0251) | bank/0251, ES idioms book |
-| El maratón Guadalupe-Reyes | es | retired | Dall'Immacolata all'Epifania (0326) | bank/0326 |
 | Encomendar las ovejas al lobo | es | retired | Dare le pecore in custodia al lupo (0278) | bank/0278, ES idioms book |
-| Il corteo dei Magi | it | retired | La cabalgata de Reyes (0314) | bank/0314 |
-| La cabalgata de Reyes | es | retired | Il corteo dei Magi (0314) | bank/0314 |
 | La pentola guardata non bolle mai | it | retired | Quien espera, desespera (0296) | bank/0296 |
 | Loco de atar | es | retired | Matto da legare (0269) | bank/0269, storylearning.com |
 | Mano nella mano | it | retired | De la mano (0306) | bank/0306 |
