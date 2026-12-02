@@ -10,7 +10,10 @@
     "exampleTranslation": "The whole family went out to watch the parade on the night of January 5th.",
     "register": "standard",
     "formality": "ok_in_exam",
-    "regions": ["mx", "es"],
+    "regions": [
+      "mx",
+      "es"
+    ],
     "regionNote": null,
     "sources": [
       {
@@ -30,7 +33,9 @@
     "exampleTranslation": "On January 6th, the procession of the Magi crosses central Milan on its way to Sant'Eustorgio.",
     "register": "standard",
     "formality": "ok_in_exam",
-    "regions": ["it"],
+    "regions": [
+      "it"
+    ],
     "regionNote": "Specific to Milan. Most Italian cities have no equivalent Epiphany procession — unlike la cabalgata in Spain and Mexico, this is not a nationwide custom.",
     "sources": [
       {
@@ -44,7 +49,9 @@
   },
   "bridge": {
     "note": "Both trace back to the same Gospel scene and land in the same 24 hours of the calendar, but they are not the same kind of event, and treating them as equivalents undersells both. La cabalgata is modern and civic: first recorded in Alcoy in 1866, spread through Spain by the early 20th century, reached Mexico in 1975, and now happens in nearly every town of any size that speaks Spanish — it IS the mechanism of gift delivery, the night the Kings personally throw sweets to the crowd. Il corteo dei Magi is old and singular: a Milan-only procession documented since 1336, anchored to Sant'Eustorgio's centuries-old claim to have once held the Magi's actual relics, most of which the city lost to Cologne in the 12th century and only partly recovered in 1903. Its purpose is reenactment and veneration, not gift-giving — there is no equivalent in Turin, Rome, or Naples. A learner picturing 'the Italian cabalgata' is picturing something that, outside Milan, does not exist.",
-    "tags": ["interference_risk"],
+    "tags": [
+      "interference_risk"
+    ],
     "interference": {
       "es_to_it": "A Spanish speaker expecting every Italian city to have its own cabalgata-equivalent on January 6th will find nothing outside Milan — and even the Milanese corteo doesn't hand out gifts; it's a historical pageant, not the vehicle for presents.",
       "it_to_es": "An Italian used to the corteo as a single, centuries-old civic-religious event in one city will be surprised at how ordinary and near-universal cabalgatas are in Spain and Mexico: every town of any size runs one, organized as much by neighborhood associations and local businesses as by the church, existing specifically so the Kings can deliver presents in person."
@@ -57,16 +64,20 @@
   },
   "season": null,
   "events": [],
-  "themes": ["calendar", "celebration", "religion"],
+  "themes": [
+    "calendar",
+    "celebration",
+    "religion"
+  ],
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
+    "status": "retired",
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-15 at Joe's suggestion, as a companion to 0312 (Los Reyes Magos / La Befana) rather than a duplicate of it — 0312 covers who the day belongs to; this one covers the specific parade event, which is its own fixed collocation in Spanish ('vamos a ver la cabalgata') with no equivalent phrase on the Italian side. SOURCES NOT HUMAN-VERIFIED: RAE 'cabalgata' and Treccani 'corteo' are the general dictionary words, read via search, not opened by a person — note that RAE's own student dictionary entry for cabalgata names 'la víspera de Reyes Magos' directly in its definition, which is unusually on-the-nose confirmation for a general headword. THE HISTORICAL CLAIMS (Alcoy 1866/1885, Mexico 1975/Irapuato, Milan 1336, the Cologne relic theft and 1903 partial return) come from municipal, heritage-registry, and press sources, not from RAE or Treccani themselves — flagging clearly so no one mistakes secondary sourcing for dictionary sourcing. ES REVIEWER: confirm regions — cabalgatas are also established in Venezuela (1959) and elsewhere; I kept it to mx/es deliberately narrow rather than guess at the full list. IT REVIEWER: confirm the Milan-only claim holds — I looked for a comparable event elsewhere in Italy and found none, but this wants a native check, not just a search result. PLACEMENT: pinWindow 01-05..01-06 rather than a hard pin on either date, since the two halves of the pairing actually fall on different days (cabalgata = evening of the 5th, corteo = the 6th itself). Because 0312 already holds a hard pin on 01-06, expect the scheduler to resolve this one to the 5th in practice — deliberate, not a bug."
+    "notes": "RETIRED 2026-12-02: Reviewer 2026-12-02: \"Honestly never heard of it and never seen\". The Milan-only claim fails even against a native. Drafted by Claude 2026-08-15 at Joe's suggestion, as a companion to 0312 (Los Reyes Magos / La Befana) rather than a duplicate of it — 0312 covers who the day belongs to; this one covers the specific parade event, which is its own fixed collocation in Spanish ('vamos a ver la cabalgata') with no equivalent phrase on the Italian side. SOURCES NOT HUMAN-VERIFIED: RAE 'cabalgata' and Treccani 'corteo' are the general dictionary words, read via search, not opened by a person — note that RAE's own student dictionary entry for cabalgata names 'la víspera de Reyes Magos' directly in its definition, which is unusually on-the-nose confirmation for a general headword. THE HISTORICAL CLAIMS (Alcoy 1866/1885, Mexico 1975/Irapuato, Milan 1336, the Cologne relic theft and 1903 partial return) come from municipal, heritage-registry, and press sources, not from RAE or Treccani themselves — flagging clearly so no one mistakes secondary sourcing for dictionary sourcing. ES REVIEWER: confirm regions — cabalgatas are also established in Venezuela (1959) and elsewhere; I kept it to mx/es deliberately narrow rather than guess at the full list. IT REVIEWER: confirm the Milan-only claim holds — I looked for a comparable event elsewhere in Italy and found none, but this wants a native check, not just a search result. PLACEMENT: pinWindow 01-05..01-06 rather than a hard pin on either date, since the two halves of the pairing actually fall on different days (cabalgata = evening of the 5th, corteo = the 6th itself). Because 0312 already holds a hard pin on 01-06, expect the scheduler to resolve this one to the 5th in practice — deliberate, not a bug."
   },
   "createdOn": "2026-08-15",
-  "retiredReason": null
+  "retiredReason": "Reviewer 2026-12-02: \"Honestly never heard of it and never seen\". The Milan-only claim fails even against a native."
 }

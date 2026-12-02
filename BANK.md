@@ -1,6 +1,6 @@
 # Un puente al giorno — Bank
 
-**Last updated:** 2026-11-28 | **Total entries:** 241 | **Approved:** 129
+**Last updated:** 2026-12-02 | **Total entries:** 241 | **Approved:** 129
 
 _Regenerate with `node tools/build-bank.mjs` any time the bank changes. This file is generated — edit bank/*.json, not this._
 
@@ -11,9 +11,9 @@ _Regenerate with `node tools/build-bank.mjs` any time the bank changes. This fil
 | Status | Count |
 |--------|-------|
 | approved | 129 |
-| needs_review | 91 |
-| draft | 20 |
-| retired | 1 |
+| needs_review | 82 |
+| draft | 19 |
+| retired | 11 |
 
 ---
 
@@ -164,7 +164,7 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0091 | Estar hasta en la sopa | Essere come il prezzemolo | idiom | B2 | 3 | ✓ approved | ubiquity, food, annoyance |
 | 0092 | La última gota que hace rebosar la copa | La goccia che fa traboccare il vaso | idiom | B1 | 2 | ✓ approved | patience, water, limits |
 | 0093 | Tener mal templada la guitarra | Avere la luna storta | idiom | B2 | 3 | ✓ approved | mood, music, weather |
-| 0094 | Cortarle un traje a uno | Tagliare i panni addosso a qualcuno | idiom | B2 | 3 | draft | gossip, clothing, malice |
+| 0094 | Cortarle un traje a uno | Tagliare i panni addosso a qualcuno | idiom | B2 | 3 | retired | gossip, clothing, malice |
 | 0095 | Empezar la casa por el tejado | Mettere il carro davanti ai buoi | idiom | B1 | 2 | ✓ approved | order, building, farming |
 | 0096 | Tener telarañas en los ojos | Avere le fette di salame sugli occhi | idiom | B2 | 3 | ✓ approved | blindness, food, neglect |
 | 0097 | Saber latín | Saperla lunga | idiom | B2 | 3 | draft | cunning, knowledge, education |
@@ -228,7 +228,7 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0238 | Por lo general | di solito | collocation | B1 | 2 | ✓ approved ⚑ | habits |
 | 0239 | De nuevo | di nuovo | collocation | A2 | 1 | draft | repetition |
 | 0240 | En realidad | in realtà | marker | A2 | 1 | draft | discourse |
-| 0241 | A enemigo que huye, puente de plata | A nemico che fugge, ponti d'oro | proverb | B2 | 3 | needs_review | conflict, negotiation |
+| 0241 | A enemigo que huye, puente de plata | A nemico che fugge, ponti d'oro | proverb | B2 | 3 | retired | conflict, negotiation |
 | 0242 | Tener madera de | Avere i numeri | idiom | B2 | 3 | needs_review | character, talent |
 | 0243 | Hacerse como que la virgen le habla | Fare lo gnorri | idiom | B2 | 4 | needs_review | deception, religion |
 | 0244 | Últimamente | Ultimamente | marker | B1 | 1 | needs_review | time, discourse |
@@ -238,8 +238,8 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0248 | No caber en sí | Non stare più nella pelle | idiom | B2 | 3 | needs_review | joy, body |
 | 0249 | Ser un hueso duro de roer | Essere un osso duro | idiom | B1 | 2 | needs_review | difficulty, character |
 | 0250 | Ponerse rojo como un tomate | Diventare rosso come un peperone | idiom | B1 | 2 | needs_review | embarrassment, body, food |
-| 0251 | Echar agua al mar | Portare acqua al mare | idiom | B2 | 3 | needs_review | futility, water |
-| 0252 | Un viento de mil demonios | Un vento del diavolo | idiom | B2 | 3 | needs_review | weather, intensity, religion |
+| 0251 | Echar agua al mar | Portare acqua al mare | idiom | B2 | 3 | retired | futility, water |
+| 0252 | Un viento de mil demonios | Un vento del diavolo | idiom | B2 | 3 | retired | weather, intensity, religion |
 | 0253 | Sea como sea | Sia come sia | marker | B2 | 3 | needs_review | determination, discourse, subjunctive |
 | 0254 | Ser un hacha | Essere in gamba | idiom | B2 | 3 | needs_review | competence, tools, body |
 | 0255 | Creerse la última Coca-Cola del desierto | Avere la puzza sotto il naso | idiom | B2 | 3 | needs_review | arrogance, smell, character |
@@ -249,7 +249,7 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0259 | Puede ser | Può darsi | marker | B1 | 2 | needs_review | possibility, discourse, subjunctive |
 | 0260 | ¿En serio? | Sul serio | marker | A2 | 1 | needs_review | discourse, disbelief |
 | 0261 | No oír ni el vuelo de una mosca | Sentire volare una mosca | idiom | B2 | 3 | needs_review | silence, animals |
-| 0262 | Sacar las castañas del fuego | Togliere le castagne dal fuoco | idiom | B2 | 3 | needs_review | rescue, blame, food |
+| 0262 | Sacar las castañas del fuego | Togliere le castagne dal fuoco | idiom | B2 | 3 | retired | rescue, blame, food |
 | 0263 | Ir volando | Essere di corsa | idiom | B1 | 2 | needs_review | haste, motion |
 | 0264 | Tomar una bocanada de aire | Prendere una boccata d'aria | collocation | B1 | 2 | needs_review | rest, air, body |
 | 0265 | Ver el vaso medio lleno | Vedere il bicchiere mezzo pieno | idiom | B1 | 2 | needs_review | optimism, perception |
@@ -265,7 +265,7 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0275 | Ser un pedazo de pan | Essere un pezzo di pane | idiom | B1 | 2 | needs_review | kindness, food, character |
 | 0276 | Hablar con el corazón en la mano | Avere il cuore in mano | idiom | B2 | 3 | needs_review | honesty, generosity, body |
 | 0277 | El tiempo lo cura todo | Il tempo guarisce tutte le ferite | proverb | B1 | 2 | needs_review | consolation, time, healing |
-| 0278 | Encomendar las ovejas al lobo | Dare le pecore in custodia al lupo | idiom | B2 | 3 | needs_review | misplaced_trust, animals |
+| 0278 | Encomendar las ovejas al lobo | Dare le pecore in custodia al lupo | idiom | B2 | 3 | retired | misplaced_trust, animals |
 | 0279 | Ver la luz al final del túnel | Vedere la luce in fondo al tunnel | idiom | B1 | 2 | needs_review | hope, endurance |
 | 0280 | Ídem | Idem | marker | B1 | 1 | needs_review | agreement, discourse |
 | 0281 | Tener mariposas en el estómago | Avere le farfalle nello stomaco | idiom | B1 | 2 | needs_review | nerves, love, animals |
@@ -283,7 +283,7 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0293 | Que sea lo que Dios quiera | Che Dio ce la mandi buona | marker | B2 | 3 | needs_review | risk, religion, discourse |
 | 0294 | Por si sirve de algo | Per quel che vale | marker | B2 | 3 | needs_review | discourse, modesty, opinion |
 | 0295 | Meter la cuchara | Metterci il becco | idiom | B2 | 3 | needs_review | meddling, food, conversation |
-| 0296 | Quien espera, desespera | La pentola guardata non bolle mai | proverb | B2 | 3 | needs_review | patience, time, food |
+| 0296 | Quien espera, desespera | La pentola guardata non bolle mai | proverb | B2 | 3 | retired | patience, time, food |
 | 0297 | Para variar | Tanto per cambiare | marker | B1 | 2 | needs_review | irony, discourse, routine |
 | 0298 | Ciudad natal | Città natale | collocation | B1 | 2 | needs_review | origins, place, etymology |
 | 0299 | El hábito no hace al monje | L'abito non fa il monaco | proverb | B1 | 2 | needs_review | appearances, religion, judgement |
@@ -293,15 +293,15 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0303 | Quien siembra vientos recoge tempestades | Chi semina vento raccoglie tempesta | proverb | B2 | 3 | needs_review | consequences, weather, farming |
 | 0304 | Querer es poder | Volere è potere | proverb | A2 | 1 | needs_review | determination, willpower |
 | 0305 | Descubrir el agua tibia | Scoprire l'acqua calda | idiom | B2 | 3 | needs_review | obviousness, water, mockery |
-| 0306 | De la mano | Mano nella mano | collocation | B1 | 2 | needs_review | affection, body, contest |
+| 0306 | De la mano | Mano nella mano | collocation | B1 | 2 | retired | affection, body, contest |
 | 0307 | Paso a paso | Passo dopo passo | collocation | A2 | 2 | needs_review | process, gradual, time |
 | 0308 | Tarde o temprano | Prima o poi | marker | B1 | 2 | needs_review | time, inevitability, discourse |
-| 0309 | Vísteme despacio que tengo prisa | La gatta frettolosa fece i gattini ciechi | proverb | B2 | 3 | needs_review | haste, patience, animals |
+| 0309 | Vísteme despacio que tengo prisa | La gatta frettolosa fa i gattini ciechi | proverb | B2 | 3 | needs_review | haste, patience, animals |
 | 0310 | No entender ni papa | Non capirci un tubo | idiom | B1 | 2 | needs_review | incomprehension, food, euphemism |
 | 0311 | Ser un agarrado | Avere il braccino corto | idiom | B1 | 2 | needs_review | money, body, character |
 | 0312 | Los Reyes Magos | La Befana | formula | B1 | 2 | needs_review | calendar, celebration, religion |
 | 0313 | Pedir posada | La novena di Natale | formula | B1 | 3 | needs_review | calendar, celebration, religion, family |
-| 0314 | La cabalgata de Reyes | Il corteo dei Magi | formula | B2 | 3 | needs_review | calendar, celebration, religion |
+| 0314 | La cabalgata de Reyes | Il corteo dei Magi | formula | B2 | 3 | retired | calendar, celebration, religion |
 | 0315 | De la noche a la mañana | Dall'oggi al domani | collocation | B1 | 2 | needs_review | suddenness, time, change |
 | 0316 | Un día sí y otro no | Un giorno sì e uno no | collocation | B1 | 2 | needs_review | frequency, time, numbers |
 | 0317 | Lo que faltaba | Ci mancava solo questa | marker | B1 | 2 | needs_review | frustration, irony, discourse |
@@ -313,7 +313,7 @@ These are marked `approved` but their own `review.notes` field still contains la
 | 0323 | Echar chispas | Avere un diavolo per capello | idiom | B2 | 3 | needs_review | anger, body |
 | 0324 | Decirle a alguien cuatro verdades | Dirne quattro a qualcuno | idiom | B2 | 3 | needs_review | confrontation, numbers |
 | 0325 | Te extraño | Mi manchi | collocation | A2 | 2 | needs_review | affection, absence |
-| 0326 | El maratón Guadalupe-Reyes | Dall'Immacolata all'Epifania | collocation | B2 | 3 | needs_review | calendar, celebration, religion |
+| 0326 | El maratón Guadalupe-Reyes | Dall'Immacolata all'Epifania | collocation | B2 | 3 | retired | calendar, celebration, religion |
 | 0327 | El aguinaldo | La tredicesima | collocation | B1 | 2 | needs_review | work, money, calendar |
 | 0328 | ¡Inocente palomita! | Pesce d'aprile! | collocation | B1 | 2 | needs_review | calendar, humor, celebration |
 | 0329 | Las doce uvas | Le lenticchie di Capodanno | collocation | B1 | 2 | needs_review | calendar, food, celebration |

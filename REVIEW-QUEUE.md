@@ -1,6 +1,6 @@
 # Bank review queue
 
-**Generated** 2026-11-28 by `tools/build-review-queue.mjs`. Do not hand-edit.
+**Generated** 2026-12-02 by `tools/build-review-queue.mjs`. Do not hand-edit.
 
 BANK.md lists entries by id — a catalogue. This orders the same entries by **what
 needs your attention first**: risk of shipping something wrong, then whatever is
@@ -10,27 +10,24 @@ not listed — this is a work queue, not a catalogue.
 
 | Band | Count |
 |---|---|
-| 0. Ships next — check before it goes out | 29 |
+| 0. Ships next — check before it goes out | 26 |
 | 1. Approved but not actually finished | 25 |
 | 2. Editorial and register calls | 5 |
 | 3. Rests on an unverified claim | 31 |
 | 4. May not earn a slot | 4 |
-| 5. Drafted, awaiting review | 56 |
-| 6. Early drafts | 18 |
-| 7. Nothing needed — approved and clean | 73 |
+| 5. Drafted, awaiting review | 50 |
+| 6. Early drafts | 17 |
+| 7. Nothing needed — approved and clean | 83 |
 | **total** | **241** |
 
 ---
 
-## 0. Ships next — check before it goes out  (29)
+## 0. Ships next — check before it goes out  (26)
 
 Scheduled to post. Anything wrong here is public on the date shown.
 
 | ID | Pair | Status | Sources | What to decide |
 |---|---|---|---|---|
-| 0112 | Dar la cara ↔ Pagare di persona | approved | 2/2 verified | FOR THE ITALIAN REVIEWER: (1) Does pagare di persona read as dated or literary to you? It is the one thing I could not judge — Treccani's examples have a slightly formal ring. |
-| 0113 | Hablar con la pared ↔ È come parlare al muro | approved | 2/2 verified | Banked 2026-07-24. |
-| 0114 | No te quedes de brazos cruzados ↔ Non stare con le mani in mano | approved | 2/2 verified | Banked 2026-07-24. |
 | 0115 | No está el horno para bollos ↔ Non è aria | approved | 2/2 verified | Register flag: multiple native discussions describe 'non è aria' as capable of real edge/irritation, not just neutral timing — this needs a reviewer call on whether that's IT-only or true of the ES si |
 | 0117 | Pongamos punto final al asunto ↔ Mettiamoci una pietra sopra | approved | 2/2 verified | Banked 2026-07-24. |
 | 0120 | Dar la talla ↔ Essere all'altezza | approved | 2/2 verified | Authored as a schema demo; sources not human-verified; reviewer sign-off pending. |
@@ -120,14 +117,14 @@ Each of these was drafted around a specific contrast that the drafter flagged as
 | 0254 | Ser un hacha ↔ Essere in gamba | needs_review | 0/2 verified | SCOPE MISMATCH IS DELIBERATE AND IS THE ENTRY'S POINT, but it is also the entry's weakness: ser un hacha is domain-bound, essere in gamba is person-general, so they are not clean equivalents. |
 | 0255 | Creerse la última Coca-Cola del desierto ↔ Avere la puzza sotto il naso | needs_review | 0/2 verified | ES REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. |
 | 0261 | No oír ni el vuelo de una mosca ↔ Sentire volare una mosca | needs_review | 0/2 verified | THE POLARITY CLAIM IS THE ENTRY AND IT NEEDS CHECKING. |
-| 0262 | Sacar las castañas del fuego ↔ Togliere le castagne dal fuoco | needs_review | 0/2 verified | ES REVIEWER: can 'sacar las castañas del fuego' describe getting YOURSELF out of trouble, or is it always for someone else? IT REVIEWER: same question for togliere. |
+| 0262 | Sacar las castañas del fuego ↔ Togliere le castagne dal fuoco | retired | 0/2 verified | ES REVIEWER: can 'sacar las castañas del fuego' describe getting YOURSELF out of trouble, or is it always for someone else? IT REVIEWER: same question for togliere. |
 | 0263 | Ir volando ↔ Essere di corsa | needs_review | 0/2 verified | ES REVIEWER: 'tengo prisa' vs MX 'llevo prisa' — is the llevar form the MX default? Named in the second interference note without a source. |
 | 0266 | Ver el vaso medio vacío ↔ Vedere il bicchiere mezzo vuoto | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 5 (CANDIDATES.md Freebies 21, second half). |
 | 0271 | Llueve sobre mojado ↔ Piove sul bagnato | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 12). |
 | 0273 | Andar pisando huevos ↔ Camminare sulle uova | needs_review | 0/2 verified | CAME IN AS 'near twin, eggs both sides' AND MAY NOT BE A PAIR AT ALL — this is the entry most likely in this batch to be dissolved rather than approved. |
 | 0276 | Hablar con el corazón en la mano ↔ Avere il cuore in mano | needs_review | 0/2 verified | THE DIVERGENCE IS THE ENTRY AND IT IS UNVERIFIED. |
 | 0277 | El tiempo lo cura todo ↔ Il tempo guarisce tutte le ferite | needs_review | 0/2 verified | THE REDUNDANT-LO CLAIM IS THE ENTRY'S HIGH-VALUE CONTENT and I am fairly confident of it as grammar, but ES REVIEWER should confirm that 'el tiempo cura todo' without the lo genuinely sounds incomplet |
-| 0278 | Encomendar las ovejas al lobo ↔ Dare le pecore in custodia al lupo | needs_review | 0/2 verified | IT REVIEWER, THIS DECIDES THE ENTRY: is the phrase as given idiomatic, and if not, what is? If the Italian side needs replacing, the whole encomendar/dare-in-custodia contrast that the bridge rests on |
+| 0278 | Encomendar las ovejas al lobo ↔ Dare le pecore in custodia al lupo | retired | 0/2 verified | IT REVIEWER, THIS DECIDES THE ENTRY: is the phrase as given idiomatic, and if not, what is? If the Italian side needs replacing, the whole encomendar/dare-in-custodia contrast that the bridge rests on |
 | 0283 | No hay dos sin tres ↔ Non c'è due senza tre | needs_review | 0/2 verified | CAME IN MARKED 'NO TRAP FOUND' by the freebie audit; a second pass found the hay/c'è existential contrast, which is real and is the entry. |
 | 0285 | Cada dos por tres ↔ Ogni due per tre | needs_review | 0/2 verified | IT REVIEWER, this decides the entry: is 'ogni' genuinely singular-only elsewhere, making this phrase an exception worth pointing at, or does ogni take plurals freely enough that there is nothing anoma |
 | 0289 | Más largo que un día sin pan ↔ Lungo come la quaresima | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, seasonal batch. |
@@ -137,9 +134,9 @@ Each of these was drafted around a specific contrast that the drafter flagged as
 | 0300 | No es oro todo lo que reluce ↔ Non è tutto oro quel che luccica | needs_review | 0/2 verified | THE WORD-ORDER CLAIM IS THE ENTRY'S ONLY REAL TRAP and it is mine — ES REVIEWER, is 'no es todo oro lo que reluce' actually wrong, or a tolerated variant? If tolerated, this drops to a near-twin freeb |
 | 0303 | Quien siembra vientos recoge tempestades ↔ Chi semina vento raccoglie tempesta | needs_review | 0/2 verified | THE SINGULAR/PLURAL CONTRAST IS THE ENTRY and it is the kind of claim a corpus would settle quickly — both reviewers, is the number genuinely fixed on your side, or do variants circulate? If both lang |
 | 0305 | Descubrir el agua tibia ↔ Scoprire l'acqua calda | needs_review | 0/2 verified | ES REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. |
-| 0306 | De la mano ↔ Mano nella mano | needs_review | 0/2 verified | THE mano a mano DIVERGENCE IS THE ENTRY and it is well corroborated: an Italian-language reference lists 'mano nella mano' as hand-in-hand and 'man mano che / a mano a mano che' as meaning progressive |
+| 0306 | De la mano ↔ Mano nella mano | retired | 0/2 verified | THE mano a mano DIVERGENCE IS THE ENTRY and it is well corroborated: an Italian-language reference lists 'mano nella mano' as hand-in-hand and 'man mano che / a mano a mano che' as meaning progressive |
 | 0307 | Paso a paso ↔ Passo dopo passo | needs_review | 0/2 verified | THE a/dopo CONNECTOR SPLIT IS THE ENTRY and it is the most systematic finding in this batch — it recurs across passo/giorno and is the kind of pattern that pays out beyond the single phrase. |
-| 0309 | Vísteme despacio que tengo prisa ↔ La gatta frettolosa fece i gattini ciechi | needs_review | 0/2 verified | THE PAST-TENSE CLAIM IN THE FIRST INTERFERENCE NOTE IS THE ENTRY'S BEST CONTENT AND NEEDS CONFIRMING: I assert 'fece' is the citation form and 'fa' a circulating variant. |
+| 0309 | Vísteme despacio que tengo prisa ↔ La gatta frettolosa fa i gattini ciechi | needs_review | 0/2 verified | THE PAST-TENSE CLAIM IN THE FIRST INTERFERENCE NOTE IS THE ENTRY'S BEST CONTENT AND NEEDS CONFIRMING: I assert 'fece' is the citation form and 'fa' a circulating variant. |
 | 0310 | No entender ni papa ↔ Non capirci un tubo | needs_review | 0/2 verified | THE EUPHEMISM FINDING IS THE ENTRY'S BEST CONTENT AND ALSO ITS RISK. |
 | 0316 | Un día sí y otro no ↔ Un giorno sì e uno no | needs_review | 0/2 verified | ES REVIEWER: RAE lemmatises 'un dia si y otro no' and records 'cada tercer dia' and 'dia por medio' as the Latin American equivalents, Mexico included. |
 | 0317 | Lo que faltaba ↔ Ci mancava solo questa | needs_review | 0/2 verified | THE ci/BARE CONTRAST IS THE ENTRY and it is my own reading — I claim Italian's ci makes the sarcasm and Spanish's bare form carries it without one. |
@@ -161,15 +158,14 @@ Real, correct, and possibly not worth a subscriber's day. Trap-free twins and vo
 
 ---
 
-## 5. Drafted, awaiting review  (56)
+## 5. Drafted, awaiting review  (50)
 
 Ordinary queue. Sources unverified and no native sign-off, but nothing specific is flagged as at risk.
 
 | ID | Pair | Status | Sources | What to decide |
 |---|---|---|---|---|
 | 0070 | ¡Viva México! ↔ Viva l'Italia! | needs_review | 0/2 verified | Authored as a schema demo; sources not human-verified; reviewer sign-off pending. |
-| 0110 | ¡Feliz Día de la Madre! ↔ Auguri, mamma! | needs_review | 0/2 verified | Authored as a schema demo; sources not human-verified; reviewer sign-off pending. |
-| 0241 | A enemigo que huye, puente de plata ↔ A nemico che fugge, ponti d'oro | needs_review | 0/2 verified | Drafted by Claude 2026-07-25. |
+| 0110 | ¡Feliz Día de la Madre! ↔ Auguri, mamma! | needs_review | 0/2 verified | VARIANT (reviewer 2026-12-02): "or also BUONA FESTA DELLA MAMMA". |
 | 0242 | Tener madera de ↔ Avere i numeri | needs_review | 0/2 verified | FOR THE ITALIAN REVIEWER: (1) Is 'avere i numeri' equally at home outside sport and politics, where most of the attestations sit? (2) Does the bare plural need 'tutti' to sound right — avere tutti i n |
 | 0243 | Hacerse como que la virgen le habla ↔ Fare lo gnorri | needs_review | 0/3 verified | ES REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. |
 | 0244 | Últimamente ↔ Ultimamente | needs_review | 0/2 verified | FOR THE SPANISH REVIEWER: is the 'por último' (finally) sense of últimamente ever actually heard in casual MX speech, or is it as dead in practice as it appears to be in Italian? I could only find one |
@@ -177,8 +173,6 @@ Ordinary queue. Sources unverified and no native sign-off, but nothing specific 
 | 0248 | No caber en sí ↔ Non stare più nella pelle | needs_review | 0/2 verified | FOR THE SPANISH REVIEWER: (1) Is that overweight sense live in MX, or is it Peninsular? If it is not current in Mexico the trap weakens considerably and the entry may not be worth banking. |
 | 0249 | Ser un hueso duro de roer ↔ Essere un osso duro | needs_review | 0/2 verified | FOR THE SPANISH REVIEWER: (1) Is 'de roer' genuinely obligatory in MX, or is bare 'es un hueso duro' equally idiomatic there? The second interference note depends on this. |
 | 0250 | Ponerse rojo como un tomate ↔ Diventare rosso come un peperone | needs_review | 0/2 verified | FOR THE ES REVIEWER: is 'rojo como un tomate' the MX default, or does MX prefer 'rojo como un jitomate'? That would be a genuine regional split worth recording. |
-| 0251 | Echar agua al mar ↔ Portare acqua al mare | needs_review | 0/2 verified | ES REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. |
-| 0252 | Un viento de mil demonios ↔ Un vento del diavolo | needs_review | 0/2 verified | FOR THE IT REVIEWER: is 'un vento del diavolo' actually idiomatic, or is the more natural form 'un vento della malora' / 'un ventaccio'? This is the one thing that would sink the entry. |
 | 0253 | Sea como sea ↔ Sia come sia | needs_review | 0/2 verified | IT REVIEWER: is 'sia come sia' concessive to your ear, and would it be wrong for 'we're finishing this no matter what'? ES REVIEWER: same question in reverse. |
 | 0256 | Como sea ↔ Comunque sia | needs_review | 0/2 verified | ES REVIEWER: is the 'by any means necessary' sense of 'como sea' as live in MX as the 'anyway' sense? The whole first interference note depends on both being current. |
 | 0257 | A donde quiera que vayas ↔ Ovunque tu vada | needs_review | 0/2 verified | ES REVIEWER: is the one-word spelling 'adondequiera' the MX preference? IT REVIEWER: confirm the obligatory 'tu' — the entire bridge rests on it, and if Italians routinely drop it in speech the entry  |
@@ -187,53 +181,49 @@ Ordinary queue. Sources unverified and no native sign-off, but nothing specific 
 | 0260 | ¿En serio? ↔ Sul serio | needs_review | 0/2 verified | IT REVIEWER: is bare 'sul serio?' as a standalone question as natural as 'davvero?' or does davvero dominate? If davvero is the default reaction word, the ES anchor may be better paired with davvero a |
 | 0264 | Tomar una bocanada de aire ↔ Prendere una boccata d'aria | needs_review | 0/2 verified | ES REVIEWER: is 'tomar una bocanada de aire' natural in MX, or is 'tomar aire' / 'salir a tomar el aire' the everyday form with bocanada reading slightly literary? If the latter, the ES anchor may be  |
 | 0265 | Ver el vaso medio lleno ↔ Vedere il bicchiere mezzo pieno | needs_review | 0/2 verified | IT REVIEWER: is the optimist form as common as the pessimist form, or is mezzo vuoto the one people actually say? COPY FIX 2026-08-01: removed a bare bank ID from a learner-facing field (bridge/interf |
-| 0267 | Ahogarse en un vaso de agua ↔ Affogare in un bicchier d'acqua | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 5 (CANDIDATES.md Freebies 6). |
+| 0267 | Ahogarse en un vaso de agua ↔ Affogare in un bicchier d'acqua | needs_review | 0/2 verified | REWORK (reviewer 2026-12-02): "we use PERDERSI IN UN BICCHIER D'ACQUA that means to get lost in something stupid and easy to figure out". |
 | 0268 | Matar la gallina de los huevos de oro ↔ Uccidere la gallina dalle uova d'oro | needs_review | 0/2 verified | IT REVIEWER: is 'dalle uova d'oro' the standard form, or is 'dalle uova d'oro' competing with 'dalle uova d'oro' variants such as 'che faceva le uova d'oro'? The preposition claim carries the entry's  |
 | 0272 | Caballo de batalla ↔ Cavallo di battaglia | needs_review | 0/2 verified | IT REVIEWER: can 'cavallo di battaglia' ever name the contested point in an argument? ES REVIEWER: is the dispute sense current in MX or more Peninsular? Both senses are set pan-regional on the ES sid |
 | 0274 | Meter el dedo en la llaga ↔ Mettere il dito nella piaga | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 19). |
 | 0275 | Ser un pedazo de pan ↔ Essere un pezzo di pane | needs_review | 0/2 verified | IT REVIEWER: are the metaphor and simile forms genuinely both current, and does either dominate? The bridge and both interference notes rest on both being live. |
-| 0279 | Ver la luz al final del túnel ↔ Vedere la luce in fondo al tunnel | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 22). |
+| 0279 | Ver la luz al final del túnel ↔ Vedere la luce in fondo al tunnel | needs_review | 0/2 verified | VARIANT (reviewer 2026-12-02): they annotated the headword "O ANCHE ALLA FINE DEL TUNNEL" — 'alla fine del tunnel' circulates alongside 'in fondo al'. |
 | 0281 | Tener mariposas en el estómago ↔ Avere le farfalle nello stomaco | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 17). |
-| 0284 | Dar tiempo al tiempo ↔ Dare tempo al tempo | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 15). |
+| 0284 | Dar tiempo al tiempo ↔ Dare tempo al tempo | needs_review | 0/2 verified | ANSWERED (reviewer 2026-12-02): "you can use it at the imperative but also as you used it it's ok". |
 | 0286 | Lágrimas de cocodrilo ↔ Lacrime di coccodrillo | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 18). |
 | 0287 | Tener las manos atadas ↔ Avere le mani legate | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 20). |
 | 0288 | Estar como unas pascuas ↔ Essere contento come una Pasqua | needs_review | 0/2 verified | ES REVIEWER: (1) is this live in MX or does it read Peninsular? Most attestations I found are from Spain, and regions is set pan-regional on assumption — trim it if wrong. |
 | 0290 | ¡Feliz Navidad! ↔ Buon Natale! | needs_review | 0/2 verified | ES REVIEWER: is 'felices Navidades' plural the MX default over singular 'feliz Navidad'? PLACEMENT: drafted first with BOTH a pin and an events link; the validator rejects that combination — one place |
 | 0291 | ¡Felices fiestas! ↔ Buone feste! | needs_review | 0/2 verified | IT REVIEWER: confirm that 'buona festa' really does read as a single-occasion wish rather than as a seasonal greeting; the whole es_to_it note rests on it. |
 | 0292 | Nochebuena ↔ La vigilia di Natale | needs_review | 0/2 verified | Drafted by Claude 2026-08-01, seasonal salutations batch. |
-| 0293 | Que sea lo que Dios quiera ↔ Che Dio ce la mandi buona | needs_review | 0/2 verified | Drafted by Claude 2026-08-01 from an English seed ('here goes nothing'), so BOTH sides were found rather than one being given — a different provenance from the reviewer batches and worth noting. |
+| 0293 | Que sea lo que Dios quiera ↔ Che Dio ce la mandi buona | needs_review | 0/2 verified | ANSWERED (reviewer 2026-12-02): "it would not be odd" — saying this to a religious colleague does not land badly. |
 | 0295 | Meter la cuchara ↔ Metterci il becco | needs_review | 0/2 verified | ES REVIEWER: regions set mx/co/ar and deliberately vague about which form dominates where, per the standing regional principle — sharpen it if you want, and your name goes on it. |
-| 0296 | Quien espera, desespera ↔ La pentola guardata non bolle mai | needs_review | 0/2 verified | IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. |
 | 0298 | Ciudad natal ↔ Città natale | needs_review | 0/2 verified | Drafted by Claude 2026-08-01. |
 | 0301 | Del dicho al hecho hay mucho trecho ↔ Tra il dire e il fare c'è di mezzo il mare | needs_review | 0/2 verified | Drafted by Claude 2026-08-01 from a 12-item monthly-calendar carousel by @learnandloveitalian — THE ITALIAN REVIEWER'S OWN ACCOUNT, so tier A on the Italian side: he is teaching these himself, which i |
-| 0302 | La cabra siempre tira al monte ↔ Il lupo perde il pelo ma non il vizio | needs_review | 0/2 verified | Drafted by Claude 2026-08-01 from a 12-item monthly-calendar carousel by @learnandloveitalian — THE ITALIAN REVIEWER'S OWN ACCOUNT, so tier A on the Italian side: he is teaching these himself, which i |
+| 0302 | La cabra siempre tira al monte ↔ Il lupo perde il pelo ma non il vizio | needs_review | 0/2 verified | EXAMPLE FIX (reviewer 2026-12-02): for the example they would say 'non seguiva le regole' rather than the drafted wording. |
 | 0308 | Tarde o temprano ↔ Prima o poi | needs_review | 0/2 verified | IT REVIEWER: is 'prima o poi' genuinely fixed in that order, or does 'poi o prima' ever occur? Drafted by Claude 2026-08-01 from a 19-item binomial set by @ines.tutoring — TIER C, an Instagram tutor w |
 | 0311 | Ser un agarrado ↔ Avere il braccino corto | needs_review | 0/2 verified | IT REVIEWER: confirm the diminutive is obligatory — the whole second half of the bridge rests on braccino rather than braccio being the fixed form. |
 | 0312 | Los Reyes Magos ↔ La Befana | needs_review | 0/2 verified | ES REVIEWER: confirm the capitalization convention and whether MX phrasing diverges from the ES example given. |
 | 0313 | Pedir posada ↔ La novena di Natale | needs_review | 0/2 verified | ES REVIEWER: confirm whether to widen regions beyond Mexico (Guatemala has posadas too, in smaller form) or keep the regionNote as the honest hedge. |
-| 0314 | La cabalgata de Reyes ↔ Il corteo dei Magi | needs_review | 0/2 verified | ES REVIEWER: confirm regions — cabalgatas are also established in Venezuela (1959) and elsewhere; I kept it to mx/es deliberately narrow rather than guess at the full list. |
 | 0315 | De la noche a la mañana ↔ Dall'oggi al domani | needs_review | 0/2 verified | PAIRING IS DICTIONARY-BACKED: PONS lists dall'oggi al domani against both 'de la noche a la mañana' and 'de un día para otro', and diccionarios.com gives the same. |
-| 0319 | Ir como un tiro ↔ Andare come un treno | needs_review | 0/2 verified | IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. |
+| 0319 | Ir como un tiro ↔ Andare come un treno | needs_review | 1/2 verified | IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. |
 | 0320 | Descubrir el pastel ↔ Scoprire gli altarini | needs_review | 0/2 verified | ES REVIEWER: (a) confirm 'descubrir el pastel' is current in MX and not only Peninsular; (b) my example is my own invention — confirm it sounds natural. |
 | 0321 | Tener ángel ↔ Avere un certo non so che | needs_review | 0/2 verified | SOURCES NOT HUMAN-VERIFIED; the Italian citation points at Treccani's 'sapere' entry, which carries the 'non so che' sub-sense — IT REVIEWER: if there is a better headword, say which. |
 | 0323 | Echar chispas ↔ Avere un diavolo per capello | needs_review | 0/2 verified | ES REVIEWER: (a) is 'echar chispas' current in MX? (b) ⚑ I HAVE CLAIMED IT IS ALWAYS VISIBLE ANGER — if it can also describe anger someone is hiding, the bridge's central contrast collapses. |
 | 0324 | Decirle a alguien cuatro verdades ↔ Dirne quattro a qualcuno | needs_review | 0/2 verified | IT REVIEWER: confirm the clitic placement in my example ('gliene ha dette quattro') and the agreement on 'dette'. |
 | 0325 | Te extraño ↔ Mi manchi | needs_review | 0/2 verified | ES REVIEWER: (a) confirm 'te extraño' is the MX default and my regionNote is right about Spain; (b) ⚑ I CLAIM 'me haces falta' IS HEAVIER THAN 'te extraño' — closer to 'I need you'. |
-| 0326 | El maratón Guadalupe-Reyes ↔ Dall'Immacolata all'Epifania | needs_review | 0/2 verified | ES REVIEWER: confirm register (colloquial) and that the expression is national, not regional. |
 | 0327 | El aguinaldo ↔ La tredicesima | needs_review | 0/2 verified | ES REVIEWER: confirm the posada candy-bag sense is current MX usage. |
 | 0328 | ¡Inocente palomita! ↔ Pesce d'aprile! | needs_review | 0/2 verified | ES REVIEWER: confirm 'inocente palomita' as Mexican-strong and the full rhyme. |
 | 0329 | Las doce uvas ↔ Le lenticchie di Capodanno | needs_review | 0/2 verified | ES REVIEWER: confirm Mexican usage ('fin de año' vs 'Nochevieja'). |
 
 ---
 
-## 6. Early drafts  (18)
+## 6. Early drafts  (17)
 
 Not yet worked up.
 
 | ID | Pair | Status | Sources | What to decide |
 |---|---|---|---|---|
 | 0037 | Mal de muchos, consuelo de tontos ↔ Mal comune, mezzo gaudio | draft | 0/2 verified | Submitted by Joe 2026-07-16 (Italian side). |
-| 0094 | Cortarle un traje a uno ↔ Tagliare i panni addosso a qualcuno | draft | 0/2 verified | ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). |
 | 0097 | Saber latín ↔ Saperla lunga | draft | 0/2 verified | ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). |
 | 0104 | El mundo es un pañuelo ↔ Il mondo è piccolo | draft | 0/2 verified | ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). |
 | 0201 | A propósito ↔ a proposito | draft | 0/2 verified | ES pairing chosen by Claude, unverified — reviewer to confirm. |
@@ -253,7 +243,7 @@ Not yet worked up.
 
 ---
 
-## 7. Nothing needed — approved and clean  (73)
+## 7. Nothing needed — approved and clean  (83)
 
 Not listed. These carry no flags and need nothing from you — see BANK.md for the full catalogue. The count is here so the numbers still add up.
 

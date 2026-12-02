@@ -8,7 +8,8 @@
  "Avere il morale a terra": {
   "meaning": "to be thoroughly demoralised; spirits at rock bottom",
   "lit_a": "to have one's morale on the ground",
-  "lit_b": "to have one's morale on the floor"
+  "lit_b": "to have one's morale on the floor",
+  "reviewer_2026_12_02": "heard chiefly in books and on Netflix; the natural spoken form is 'Sono giù' (lit. I'm down)"
  },
  "Vedere tutto nero": {
   "meaning": "to be relentlessly pessimistic; to expect the worst of everything",
@@ -471,16 +472,6 @@
   "lit_a": "hen's brain",
   "lit_b": "plover's brain / chicken's memory"
  },
- "Avere le braccine corte": {
-  "meaning": "to be miserly; never to reach for the bill",
-  "lit_a": "to have short little arms",
-  "lit_b": "to be an elbow (MX) / tight-fisted"
- },
- "Raro come una mosca bianca": {
-  "meaning": "exceedingly rare; hardly ever seen",
-  "lit_a": "rare as a white fly",
-  "lit_b": "rarer than a green dog"
- },
  "Che palle": {
   "meaning": "how tedious; what a drag — mildly vulgar",
   "lit_a": "what balls",
@@ -591,16 +582,6 @@
   "lit_a": "go and get yourself blessed",
   "lit_b": "go and fry asparagus"
  },
- "Mettere lo zampino": {
-  "meaning": "to interfere in something that isn't your business",
-  "lit_a": "to put one's little paw in",
-  "lit_b": "to put one's spoon in (MX)"
- },
- "Buon viso a cattivo gioco": {
-  "meaning": "to put a brave face on a bad situation",
-  "lit_a": "good face to a bad game",
-  "lit_b": "to bad weather, a good face"
- },
  "Stare sullo stomaco": {
   "meaning": "to find someone hard to stomach; to dislike them",
   "lit_a": "to sit on the stomach",
@@ -610,11 +591,6 @@
   "meaning": "to have a crush on someone",
   "lit_a": "to have a cooking / a baked thing",
   "lit_b": "to be nailed (MX) / to be arrow-struck"
- },
- "Due pesi e due misure": {
-  "meaning": "to apply different standards to different people",
-  "lit_a": "two weights and two measures",
-  "lit_b": "a double yardstick / two measuring rods"
  },
  "Ci sta": {
   "meaning": "that works; that's acceptable",
@@ -644,5 +620,30 @@
   "meaning": "to be over and done with; no longer worth raising",
   "lit_a": "to be passed water",
   "lit_b": "to be passed water"
+ },
+ "Essere una mosca bianca": {
+  "meaning": "exceedingly rare; hardly ever seen",
+  "lit_a": "rare as a white fly",
+  "lit_b": "rarer than a green dog"
+ },
+ "Metterci lo zampino": {
+  "meaning": "to interfere in something that isn't your business",
+  "lit_a": "to put one's little paw in",
+  "lit_b": "to put one's spoon in (MX)"
+ },
+ "Fare buon viso a cattivo gioco": {
+  "meaning": "to put a brave face on a bad situation",
+  "lit_a": "good face to a bad game",
+  "lit_b": "to bad weather, a good face"
+ },
+ "Avere due pesi e due misure": {
+  "meaning": "to apply different standards to different people",
+  "lit_a": "two weights and two measures",
+  "lit_b": "a double yardstick / two measuring rods"
+ },
+ "Avere il braccino corto": {
+  "meaning": "to be miserly; never to reach for the bill",
+  "lit_a": "to have short little arms",
+  "lit_b": "to be an elbow (MX) / tight-fisted"
  }
 }

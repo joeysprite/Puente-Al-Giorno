@@ -73,9 +73,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 16). CAME IN MARKED 'NO TRAP FOUND in form; only hook is the origin claim'. I have deliberately NOT used that origin claim — the candidate row said the Spanish came first, and I could not source it, so it is absent from the bridge rather than asserted. WEAKEST ENTRY OF THE BATCH: what content it has is the ogni-plus-plural anomaly, and THAT IS MY OWN GRAMMATICAL OBSERVATION, UNSOURCED. IT REVIEWER, this decides the entry: is 'ogni' genuinely singular-only elsewhere, making this phrase an exception worth pointing at, or does ogni take plurals freely enough that there is nothing anomalous here? If the latter, this entry has no content and belongs with 0282 in the confidence-builder pile. SOURCES NOT HUMAN-VERIFIED and both are number headwords that may well not carry the locution — check."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"the idiom is perfect and really used, OGNI is always + singular noun\". The singular-only claim holds; the entry is not a confidence-builder. Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 16). CAME IN MARKED 'NO TRAP FOUND in form; only hook is the origin claim'. I have deliberately NOT used that origin claim — the candidate row said the Spanish came first, and I could not source it, so it is absent from the bridge rather than asserted. WEAKEST ENTRY OF THE BATCH: what content it has is the ogni-plus-plural anomaly, and THAT IS MY OWN GRAMMATICAL OBSERVATION, UNSOURCED. IT REVIEWER, this decides the entry: is 'ogni' genuinely singular-only elsewhere, making this phrase an exception worth pointing at, or does ogni take plurals freely enough that there is nothing anomalous here? If the latter, this entry has no content and belongs with 0282 in the confidence-builder pile. SOURCES NOT HUMAN-VERIFIED and both are number headwords that may well not carry the locution — check."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

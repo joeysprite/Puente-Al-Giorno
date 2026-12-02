@@ -25,7 +25,7 @@ have built the whole entry around the wrong idea.
 The Italian under each row is my own sketch of the counterpart, shown only for
 context. It may be in a language you do not read; it is not yours to rule on.
 
-Generated 2026-11-28.
+Generated 2026-12-02.
 
 ---
 
@@ -973,9 +973,7 @@ Generated 2026-11-28.
 > if the meaning is wrong, or a different Spanish expression says it better: ____
 
 ### 97. ser codo (MX!) / más agarrado que...
-- **lit.** "to be an elbow (MX) / tight-fisted"
-- **meaning:** to be miserly; never to reach for the bill
-- **my sketch of the Italian:** Avere le braccine corte — *"to have short little arms"* · *context only, not yours to judge*
+- **my sketch of the Italian:** Avere le braccine corte · *context only, not yours to judge*
 
 > [ ] the Spanish is real and natural, and the meaning above is right
 > [ ] not something we say   [ ] not used here, may be fine elsewhere
@@ -983,9 +981,7 @@ Generated 2026-11-28.
 > if the meaning is wrong, or a different Spanish expression says it better: ____
 
 ### 98. más raro que un perro verde
-- **lit.** "rarer than a green dog"
-- **meaning:** exceedingly rare; hardly ever seen
-- **my sketch of the Italian:** Raro come una mosca bianca — *"rare as a white fly"* · *context only, not yours to judge*
+- **my sketch of the Italian:** Raro come una mosca bianca · *context only, not yours to judge*
 
 > [ ] the Spanish is real and natural, and the meaning above is right
 > [ ] not something we say   [ ] not used here, may be fine elsewhere
@@ -1217,9 +1213,7 @@ Generated 2026-11-28.
 > if the meaning is wrong, or a different Spanish expression says it better: ____
 
 ### 121. meter la cuchara (MX)
-- **lit.** "to put one's spoon in (MX)"
-- **meaning:** to interfere in something that isn't your business
-- **my sketch of the Italian:** Mettere lo zampino — *"to put one's little paw in"* · *context only, not yours to judge*
+- **my sketch of the Italian:** Mettere lo zampino · *context only, not yours to judge*
 
 > [ ] the Spanish is real and natural, and the meaning above is right
 > [ ] not something we say   [ ] not used here, may be fine elsewhere
@@ -1227,9 +1221,7 @@ Generated 2026-11-28.
 > if the meaning is wrong, or a different Spanish expression says it better: ____
 
 ### 122. al mal tiempo, buena cara
-- **lit.** "to bad weather, a good face"
-- **meaning:** to put a brave face on a bad situation
-- **my sketch of the Italian:** Buon viso a cattivo gioco — *"good face to a bad game"* · *context only, not yours to judge*
+- **my sketch of the Italian:** Buon viso a cattivo gioco · *context only, not yours to judge*
 
 > [ ] the Spanish is real and natural, and the meaning above is right
 > [ ] not something we say   [ ] not used here, may be fine elsewhere
@@ -1257,7 +1249,6 @@ Generated 2026-11-28.
 > if the meaning is wrong, or a different Spanish expression says it better: ____
 
 ### 125. Due pesi e due misure  /  doble rasero / dos varas de medir
-- **meaning:** to apply different standards to different people
 - **note:** I could not tell which half is Spanish — answer for whichever one is.
 
 > [ ] real and natural, meaning right   [ ] not something we say

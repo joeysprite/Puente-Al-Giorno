@@ -71,8 +71,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-11-24 from CANDIDATES.md row 9. ⚑ THE CANDIDATE ROW WAS WRONG AND HAS BEEN CORRECTED: it gave the Spanish as 'descubrir el polvorín', which did not verify in any Spanish source. The attested idiom is 'descubrir el pastel'. The 2026-10-11 audit ranked the polvorín form as its top Tier 1 row, so that ranking was built on an unverified expression. SOURCES NOT HUMAN-VERIFIED. ES REVIEWER: (a) confirm 'descubrir el pastel' is current in MX and not only Peninsular; (b) my example is my own invention — confirm it sounds natural. IT REVIEWER: (a) confirm 'scoprire gli altarini' is still in use and not dated; (b) confirm the gloss 'a hidden habit rather than a hidden plan' is a real distinction and not something I have invented to make the bridge work. ⚑ SATURATION: Spanish has at least three expressions for revealing a secret — 'descubrir el pastel', 'irse de la lengua' and 'tirar de la manta' (both queued). Only one should be banked."
   },
   "createdOn": "2026-11-24",

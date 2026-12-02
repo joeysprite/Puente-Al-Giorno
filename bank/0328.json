@@ -75,8 +75,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-11-15 at Joe's request for an Advent/national-traditions December. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person); dates and customs come from press/heritage sources, not RAE/Treccani. Phrase type set to collocation; may be better as 'formula'. ES REVIEWER: confirm 'inocente palomita' as Mexican-strong and the full rhyme. IT REVIEWER: confirm paper-fish custom is still alive."
   }
 }

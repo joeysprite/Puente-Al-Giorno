@@ -7,7 +7,7 @@
   "season": null,
   "events": [],
   "createdOn": "2026-11-15",
-  "retiredReason": null,
+  "retiredReason": "Reviewer 2026-12-02: \"The sentence is correct, but it's not an expression, it's just a normal sentence\". Fails the definition of an entry, not its accuracy.",
   "id": "0326",
   "type": "collocation",
   "cue": "When does the Christmas season actually start?",
@@ -73,10 +73,10 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
+    "status": "retired",
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-11-15 at Joe's request for an Advent/national-traditions December. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person); dates and customs come from press/heritage sources, not RAE/Treccani. ES REVIEWER: confirm register (colloquial) and that the expression is national, not regional. IT REVIEWER: confirm 'dall'Immacolata all'Epifania' reads as a natural phrase, not a constructed one, and the tree-on-the-8th custom."
+    "notes": "RETIRED 2026-12-02: Reviewer 2026-12-02: \"The sentence is correct, but it's not an expression, it's just a normal sentence\". Fails the definition of an entry, not its accuracy. Drafted by Claude 2026-11-15 at Joe's request for an Advent/national-traditions December. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person); dates and customs come from press/heritage sources, not RAE/Treccani. ES REVIEWER: confirm register (colloquial) and that the expression is national, not regional. IT REVIEWER: confirm 'dall'Immacolata all'Epifania' reads as a natural phrase, not a constructed one, and the tree-on-the-8th custom."
   }
 }

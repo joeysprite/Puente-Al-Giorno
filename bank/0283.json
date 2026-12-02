@@ -74,9 +74,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 11). CAME IN MARKED 'NO TRAP FOUND' by the freebie audit; a second pass found the hay/c'è existential contrast, which is real and is the entry. SOURCES WEAK: ES is a bare refranero root URL again (see 0251, 0277 — this defect now affects three entries and should be fixed as a batch), IT is a `tre` headword that may not carry the proverb. THE ETYMOLOGY IN THE BRIDGE IS STATED AS FACT TO SUBSCRIBERS AND IS UNVERIFIED: hay < ha + y (< Latin ibi), and ci as a locative particle. Both are, to my knowledge, standard historical linguistics rather than folk etymology, but I have not sourced either this session and the bridge asserts them plainly. VERIFY BEFORE APPROVAL or soften the claim to describe the synchronic structure without the history. Both reviewers: does the parallel read as illuminating or as a grammar lecture interrupting a proverb?"
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"it's okk\" — the parallel reads as illuminating, not as a grammar lecture. Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 11). CAME IN MARKED 'NO TRAP FOUND' by the freebie audit; a second pass found the hay/c'è existential contrast, which is real and is the entry. SOURCES WEAK: ES is a bare refranero root URL again (see 0251, 0277 — this defect now affects three entries and should be fixed as a batch), IT is a `tre` headword that may not carry the proverb. THE ETYMOLOGY IN THE BRIDGE IS STATED AS FACT TO SUBSCRIBERS AND IS UNVERIFIED: hay < ha + y (< Latin ibi), and ci as a locative particle. Both are, to my knowledge, standard historical linguistics rather than folk etymology, but I have not sourced either this session and the bridge asserts them plainly. VERIFY BEFORE APPROVAL or soften the claim to describe the synchronic structure without the history. Both reviewers: does the parallel read as illuminating or as a grammar lecture interrupting a proverb?"
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

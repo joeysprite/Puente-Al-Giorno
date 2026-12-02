@@ -44,8 +44,8 @@
         "authority": "Native reviewer",
         "headword": "Andare come un treno",
         "attestedBy": "native-it-03",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "verifiedOn": "2026-12-02",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -73,9 +73,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Andare come un treno' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-26 from a @learnandloveitalian basic-vs-idiom carousel — TIER A on the Italian side, not on the Spanish or the bridge. SOURCES NOT HUMAN-VERIFIED and the IT citation is Reverso (corpus, not dictionary) — check whether Treccani or De Mauro carries 'andare come un treno' under `treno`, and replace if so. THE TWO SECONDARY SENSES ARE THE RISK AND BOTH ARE MINE: I claim (a) Italian 'va come un treno' said of a person can be a coarse physical compliment, and (b) Spanish 'estar como un tren' means attractive, not fast. If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split. BOTH REVIEWERS: please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at all — the entry may need a different ES anchor for a Mexican audience."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ATTESTATION GIVEN (reviewer 2026-12-02): \"used not only for transportation, also for people\" — 'andare come un treno' is real and current, and the use extends beyond vehicles. No dictionary lemmatises it; this answer is the source. Recorded against native-it-03 with jf noting receipt. IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Andare come un treno' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-26 from a @learnandloveitalian basic-vs-idiom carousel — TIER A on the Italian side, not on the Spanish or the bridge. SOURCES NOT HUMAN-VERIFIED and the IT citation is Reverso (corpus, not dictionary) — check whether Treccani or De Mauro carries 'andare come un treno' under `treno`, and replace if so. THE TWO SECONDARY SENSES ARE THE RISK AND BOTH ARE MINE: I claim (a) Italian 'va come un treno' said of a person can be a coarse physical compliment, and (b) Spanish 'estar como un tren' means attractive, not fast. If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split. BOTH REVIEWERS: please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at all — the entry may need a different ES anchor for a Mexican audience."
   },
   "createdOn": "2026-08-26",
   "retiredReason": null

@@ -1,6 +1,6 @@
 # Expression registry — master list
 
-**Generated** 2026-11-28 by `tools/build-registry.mjs`. Do not hand-edit.
+**Generated** 2026-12-02 by `tools/build-registry.mjs`. Do not hand-edit.
 
 One row per **expression**, not per pairing. CANDIDATES.md answers "what pairings are
 we considering"; this answers "what expressions do we know about, and what has each one
@@ -13,10 +13,10 @@ been matched to". Two things only this view makes visible:
 | Status | Count |
 |---|---|
 | candidate | 512 |
-| banked | 476 |
+| banked | 456 |
 | no-partner-found | 103 |
+| retired | 22 |
 | rejected | 20 |
-| retired | 2 |
 | **total expressions** | **1113** |
 
 ---
@@ -51,7 +51,7 @@ policy is switched on.
 | Scoprire gli altarini | it | Descubrir el pastel (0320) · Descubrir el polvorín |
 | Scoprire l'acqua calda | it | Descubrir el agua tibia (0305) · Descubrir / inventar el hilo negro |
 | Ser un pedazo de pan | es | Essere un pezzo di pane (0275) · Buono come il pane |
-| Vísteme despacio que tengo prisa | es | La gatta frettolosa fece i gattini ciechi (0309) · Chi ha fretta perde tempo |
+| Vísteme despacio que tengo prisa | es | La gatta frettolosa fa i gattini ciechi (0309) · Chi ha fretta perde tempo |
 | Vuotare il sacco | it | Cantar de plano (0108) · Vaciar el costal |
 | (ES side unresearched) | es | Nella botte piccola c'è il vino buono · Non c'è trippa per gatti · Gallina vecchia fa buon brodo · Salvarsi in calcio d'angolo · Un pollo da spennare · Avere le orecchie che fischiano · Avere la coda di paglia · Specchietto per le allodole · Se non è zuppa è pan bagnato · Trovare pane per i tuoi denti · Essere un pappa molle · Fare le nozze con i fichi secchi · Sotto la pioggia fame, sotto la neve pane · Meglio mangiare pane e cipolla a casa tua che maccheroni a casa di altri · Il diavolo fa le pentole ma non i coperchi · Chi ha il pane non ha i denti e chi ha i denti non ha il pane · Il buon marinaio si conosce al cattivo tempo · Impara l'arte e mettila da parte · Un padre campa cento figli e cento figli non campano un padre · A Santo vecchio non si accendono più candele · Chi aspetta, Dio l'assetta · La sera leoni, la mattina conigli · Una mezza bugia è una menzogna intera · A lavar la testa all'asino si perde il ranno e il sapone · Chi va a letto senza cena, tutta notte si dimena · A pagare e a morire si è sempre in tempo · L'Epifania tutte le feste porta via · Si vive bene all'ombra del campanile · Prima di parlare, taci · Avere fortuna come un cane in chiesa · Rubando poco si va in galera, rubando tanto si fa carriera · Tutti i nodi vengono al pettine · Levarsi la sete col prosciutto · Essere l'ago della bilancia · Ammainare le vele · Trovare terreno morbido · Ad ogni poeta manca un verso · Fare il giro delle sette chiese |
 | de tal palo, tal astilla | ? | Tale madre tale figlia · Il figlio del gatto prende i topi |
@@ -194,7 +194,6 @@ unless there is a new reason to.
 | A decir verdad | es | banked | a dire il vero (0203) | bank/0203, Italian Matters list |
 | a dire il vero | it | banked | A decir verdad (0203) | bank/0203, Italian Matters list |
 | A donde quiera que vayas | es | banked | Ovunque tu vada (0257) | bank/0257, ES reviewer (3rd-party PDF) |
-| A enemigo que huye, puente de plata | es | banked | A nemico che fugge, ponti d'oro (0241) | bank/0241 |
 | A escondidas | es | banked | di nascosto (0220) | bank/0220 |
 | A hierro candente, batir de repente | es | banked | Battere il ferro finché è caldo (0057) | bank/0057 |
 | A la fuerza | es | banked | per forza (0216) | bank/0216 |
@@ -202,7 +201,6 @@ unless there is a new reason to.
 | A lo hecho, pecho | es | banked | Piangere sul latte versato (0061) | bank/0061 |
 | a lungo andare | it | banked | A la larga (0204) | bank/0204 |
 | a memoria | it | banked | De memoria (0234) | bank/0234 |
-| A nemico che fugge, ponti d'oro | it | banked | A enemigo que huye, puente de plata (0241) | bank/0241 |
 | A occhio e croce | it | banked | A ojo de buen cubero (0038) | bank/0038 |
 | A ojo de buen cubero | es | banked | A occhio e croce (0038) | bank/0038 |
 | a poco a poco | it | banked | Poco a poco (0236) | bank/0236 |
@@ -299,7 +297,6 @@ unless there is a new reason to.
 | Con todo respeto | es | banked | con tutto il rispetto (0210) | bank/0210 |
 | con tutto il rispetto | it | banked | Con todo respeto (0210) | bank/0210 |
 | Cortar los lazos | es | banked | Tagliare i ponti (0322) | bank/0322, ES idioms book |
-| Cortarle un traje a uno | es | banked | Tagliare i panni addosso a qualcuno (0094) | bank/0094 |
 | Costar un ojo de la cara | es | banked | Costare un occhio della testa (0003) | bank/0003 |
 | Costare un occhio della testa | it | banked | Costar un ojo de la cara (0003) | bank/0003 |
 | Creerse la última Coca-Cola del desierto | es | banked | Avere la puzza sotto il naso (0255) | bank/0255, IT reviewer (own material) |
@@ -308,20 +305,17 @@ unless there is a new reason to.
 | da solo | it | banked | Solo (0231) | bank/0231 |
 | Dai | it | banked | ¡Ándale! (0066) | bank/0066 |
 | dall'altro lato | it | banked | Por otro lado (0218) | bank/0218 |
-| Dall'Immacolata all'Epifania | it | banked | El maratón Guadalupe-Reyes (0326) | bank/0326 |
 | Dall'oggi al domani | it | banked | De la noche a la mañana (0315) | bank/0315 |
 | Dar en el clavo | es | banked | Cogliere nel segno (0008) | bank/0008 |
 | Dar la cara | es | banked | Pagare di persona (0112) · metterci la faccia (drafted, withdrawn) / cerca altro | bank/0112, Editor pullback |
 | Dar la talla | es | banked | Essere all'altezza (0120) | bank/0120 |
 | Dar la vuelta a la tortilla | es | banked | Rivoltare la frittata (0028) | bank/0028 |
 | Dar tiempo al tiempo | es | banked | Dare tempo al tempo (0284) · Dai tempo al tempo | bank/0284, storylearning.com |
-| Dare le pecore in custodia al lupo | it | banked | Encomendar las ovejas al lobo (0278) | bank/0278, ES idioms book |
 | Dare tempo al tempo | it | banked | Dar tiempo al tiempo (0284) | bank/0284 |
 | Dare una mano | it | banked | Echar una mano (0018) | bank/0018 |
 | De ahora en adelante | es | banked | d'ora in poi (0219) | bank/0219 |
 | De algún modo | es | banked | in qualche modo (0212) | bank/0212 |
 | De buenas a primeras | es | banked | Su due piedi (0076) | bank/0076 |
-| De la mano | es | banked | Mano nella mano (0306) | bank/0306 |
 | De la noche a la mañana | es | banked | Dall'oggi al domani (0315) | bank/0315 |
 | De memoria | es | banked | a memoria (0234) | bank/0234 |
 | De nuevo | es | banked | di nuovo (0239) | bank/0239 |
@@ -346,13 +340,11 @@ unless there is a new reason to.
 | Dormire come un ghiro | it | banked | Dormir a pierna suelta (0020) | bank/0020 |
 | Due anni fa | it | banked | Hace dos años (0030) | bank/0030 |
 | È come parlare al muro | it | banked | Hablar con la pared (0113) | bank/0113 |
-| Echar agua al mar | es | banked | Portare acqua al mare (0251) | bank/0251, ES idioms book |
 | Echar chispas | es | banked | Avere un diavolo per capello (0323) | bank/0323 |
 | Echar leña al fuego | es | banked | Gettare benzina sul fuoco (0011) | bank/0011 |
 | Echar una mano | es | banked | Dare una mano (0018) | bank/0018 |
 | El aguinaldo | es | banked | La tredicesima (0327) | bank/0327 |
 | El hábito no hace al monje | es | banked | L'abito non fa il monaco (0299) | bank/0299 |
-| El maratón Guadalupe-Reyes | es | banked | Dall'Immacolata all'Epifania (0326) | bank/0326 |
 | El mundo es un pañuelo | es | banked | Il mondo è piccolo (0104) | bank/0104 |
 | El que no arriesga, no gana | es | banked | Chi non risica non rosica (0054) | bank/0054 |
 | El tiempo lo cura todo | es | banked | Il tempo guarisce tutte le ferite (0277) | bank/0277, ES proverb list (Joe) |
@@ -366,7 +358,6 @@ unless there is a new reason to.
 | En silencio | es | banked | in silenzio (0227) | bank/0227 |
 | En todo caso | es | banked | in ogni caso (0224) | bank/0224 |
 | En voz alta | es | banked | a voce alta (0235) | bank/0235 |
-| Encomendar las ovejas al lobo | es | banked | Dare le pecore in custodia al lupo (0278) | bank/0278, ES idioms book |
 | Entre marido y mujer, nadie se debe meter | es | banked | Tra moglie e marito non mettere il dito (0058) | bank/0058 |
 | Essere a due passi | it | banked | Estar a dos pasos (0116) | bank/0116 |
 | Essere al settimo cielo | it | banked | Estar en el séptimo cielo (0245) · ✅ **DRAFTED 0245** — estar en el séptimo cielo | bank/0245, IT reviewer (own material) |
@@ -419,7 +410,6 @@ unless there is a new reason to.
 | Ho caldo | it | banked | Tengo calor (0080) | bank/0080 |
 | Hoy por ti, mañana por mí | es | banked | Oggi a me, domani a te (0053) | bank/0053 |
 | Ídem | es | banked | — | bank/0280, italianario (IG, tier C) |
-| Il corteo dei Magi | it | banked | La cabalgata de Reyes (0314) | bank/0314 |
 | Il lupo perde il pelo ma non il vizio | it | banked | La cabra siempre tira al monte (0302) | bank/0302, **banked 0302** |
 | Il mattino ha l'oro in bocca | it | banked | Al que madruga, Dios le ayuda (0056) | bank/0056 |
 | Il mondo è piccolo | it | banked | El mundo es un pañuelo (0104) | bank/0104 |
@@ -440,12 +430,10 @@ unless there is a new reason to.
 | Ir volando | es | banked | Essere di corsa (0263) | bank/0263, IT reviewer (own material) |
 | L'abito non fa il monaco | it | banked | El hábito no hace al monje (0299) | bank/0299, **banked 0299** |
 | La Befana | it | banked | Los Reyes Magos (0312) | bank/0312 |
-| La cabalgata de Reyes | es | banked | Il corteo dei Magi (0314) | bank/0314 |
 | La cabra siempre tira al monte | es | banked | Il lupo perde il pelo ma non il vizio (0302) | bank/0302 |
-| La gatta frettolosa fece i gattini ciechi | it | banked | Vísteme despacio que tengo prisa (0309) | bank/0309 |
+| La gatta frettolosa fa i gattini ciechi | it | banked | Vísteme despacio que tengo prisa (0309) | bank/0309 |
 | La goccia che fa traboccare il vaso | it | banked | La última gota que hace rebosar la copa (0092) | bank/0092 |
 | La novena di Natale | it | banked | Pedir posada (0313) | bank/0313 |
-| La pentola guardata non bolle mai | it | banked | Quien espera, desespera (0296) | bank/0296 |
 | La tredicesima | it | banked | El aguinaldo (0327) | bank/0327 |
 | La última gota que hace rebosar la copa | es | banked | La goccia che fa traboccare il vaso (0092) | bank/0092 |
 | La vigilia di Natale | it | banked | Nochebuena (0292) | bank/0292 |
@@ -465,7 +453,6 @@ unless there is a new reason to.
 | Mancare un venerdì | it | banked | Faltarle a uno un tornillo (0111) | bank/0111 |
 | Mandar al quinto pino | es | banked | Mandare a quel paese (0105) | bank/0105 |
 | Mandare a quel paese | it | banked | Mandar al quinto pino (0105) | bank/0105 |
-| Mano nella mano | it | banked | De la mano (0306) | bank/0306 |
 | Más largo que un día sin pan | es | banked | Lungo come la quaresima (0289) | bank/0289 |
 | Más vale pájaro en mano que cien volando | es | banked | Meglio un uovo oggi che una gallina domani (0052) | bank/0052 |
 | Matar dos pájaros de un tiro | es | banked | Prendere due piccioni con una fava (0005) | bank/0005 |
@@ -555,7 +542,6 @@ unless there is a new reason to.
 | Por otro lado | es | banked | dall'altro lato (0218) | bank/0218 |
 | Por si sirve de algo | es | banked | Per quel che vale (0294) | bank/0294 |
 | Por suerte | es | banked | per fortuna (0230) | bank/0230 |
-| Portare acqua al mare | it | banked | Echar agua al mar (0251) | bank/0251, ES idioms book |
 | Prendere due piccioni con una fava | it | banked | Matar dos pájaros de un tiro (0005) | bank/0005 |
 | Prendere in giro | it | banked | Tomar el pelo (0006) | bank/0006 |
 | Prendere una boccata d'aria | it | banked | Tomar una bocanada de aire (0264) · tomar una bocanada de aire (fresco) | bank/0264, IT reviewer (own material) |
@@ -567,7 +553,6 @@ unless there is a new reason to.
 | Que sea lo que Dios quiera | es | banked | Che Dio ce la mandi buona (0293) | bank/0293 |
 | Quedarse de piedra | es | banked | Rimanere di sasso (0012) | bank/0012 |
 | Querer es poder | es | banked | Volere è potere (0304) | bank/0304 |
-| Quien espera, desespera | es | banked | La pentola guardata non bolle mai (0296) | bank/0296 |
 | Quien fue a Sevilla perdió su silla | es | banked | Chi va a Roma perde la poltrona (0048) | bank/0048 |
 | Quien siembra vientos recoge tempestades | es | banked | Chi semina vento raccoglie tempesta (0303) | bank/0303 |
 | Quieras o no | es | banked | Volente o nolente (0246) · ✅ **DRAFTED 0246** — Volente o nolente | bank/0246, ES reviewer (3rd-party PDF) |
@@ -578,7 +563,6 @@ unless there is a new reason to.
 | Romper el hielo | es | banked | Rompere il ghiaccio (0282) | bank/0282, FluentU 40 |
 | Rompere il ghiaccio | it | banked | Romper el hielo (0282) | bank/0282, FluentU 40 |
 | Saber latín | es | banked | Saperla lunga (0097) | bank/0097 |
-| Sacar las castañas del fuego | es | banked | Togliere le castagne dal fuoco (0262) | bank/0262, ES idioms book |
 | Saltare la mosca al naso | it | banked | Hinchársele las narices a alguien (0085) | bank/0085 |
 | Saperla lunga | it | banked | Saber latín (0097) | bank/0097 |
 | Scoprire gli altarini | it | banked | Descubrir el pastel (0320) · Descubrir el polvorín | bank/0320, ES idioms book |
@@ -602,7 +586,6 @@ unless there is a new reason to.
 | Su due piedi | it | banked | De buenas a primeras (0076) | bank/0076 |
 | Subirse a la parra | es | banked | Uscire dai gangheri (0098) | bank/0098 |
 | Sul serio | it | banked | ¿En serio? (0260) | bank/0260, Italian Matters list |
-| Tagliare i panni addosso a qualcuno | it | banked | Cortarle un traje a uno (0094) | bank/0094 |
 | Tagliare i ponti | it | banked | Cortar los lazos (0322) | bank/0322, ES idioms book |
 | Tanto per cambiare | it | banked | Para variar (0297) | bank/0297 |
 | Tarde o temprano | es | banked | Prima o poi (0308) | bank/0308 |
@@ -624,7 +607,6 @@ unless there is a new reason to.
 | Ti voglio bene | it | banked | Te quiero (0077) | bank/0077 |
 | Tirar la toalla | es | banked | Gettare la spugna (0004) | bank/0004 |
 | Tirare l'acqua al proprio mulino | it | banked | Arrimar el ascua a su sardina (0081) | bank/0081 |
-| Togliere le castagne dal fuoco | it | banked | Sacar las castañas del fuego (0262) | bank/0262, ES idioms book |
 | Tomar el pelo | es | banked | Prendere in giro (0006) | bank/0006 |
 | Tomar una bocanada de aire | es | banked | Prendere una boccata d'aria (0264) | bank/0264 |
 | Tra il dire e il fare c'è di mezzo il mare | it | banked | Del dicho al hecho hay mucho trecho (0301) | bank/0301, **banked 0301** |
@@ -635,8 +617,6 @@ unless there is a new reason to.
 | Últimamente | es | banked | — | bank/0244 |
 | Un día sí y otro no | es | banked | Un giorno sì e uno no (0316) | bank/0316 |
 | Un giorno sì e uno no | it | banked | Un día sí y otro no (0316) | bank/0316 |
-| Un vento del diavolo | it | banked | Un viento de mil demonios (0252) | bank/0252, ES idioms book |
-| Un viento de mil demonios | es | banked | Un vento del diavolo (0252) | bank/0252, ES idioms book |
 | Uscire dai gangheri | it | banked | Subirse a la parra (0098) | bank/0098 |
 | Valer la pena | es | banked | Valere la pena (0035) | bank/0035 |
 | Valere la pena | it | banked | Valer la pena (0035) | bank/0035 |
@@ -647,7 +627,7 @@ unless there is a new reason to.
 | Ver el vaso medio lleno | es | banked | Vedere il bicchiere mezzo pieno (0265) | bank/0265 |
 | Ver el vaso medio vacío | es | banked | Vedere il bicchiere mezzo vuoto (0266) | bank/0266 |
 | Ver la luz al final del túnel | es | banked | Vedere la luce in fondo al tunnel (0279) | bank/0279, IT reviewer (own material) |
-| Vísteme despacio que tengo prisa | es | banked | La gatta frettolosa fece i gattini ciechi (0309) · Chi ha fretta perde tempo | bank/0309, form? |
+| Vísteme despacio que tengo prisa | es | banked | La gatta frettolosa fa i gattini ciechi (0309) · Chi ha fretta perde tempo | bank/0309, form? |
 | Viva l'Italia! | it | banked | ¡Viva México! (0070) | bank/0070 |
 | Volente o nolente | it | banked | Quieras o no (0246) | bank/0246 |
 | Volere è potere | it | banked | Querer es poder (0304) | bank/0304 |
@@ -1267,8 +1247,28 @@ unless there is a new reason to.
 | Si te caes siete veces, levántate ocho | es | no-partner-found | — | ES proverb list (Joe) |
 | Tanto rumore per nulla | ? | no-partner-found | — | form? |
 | Va a ciapà i ratt! | it | no-partner-found | — | Consonni book (tier B) |
+| A enemigo que huye, puente de plata | es | retired | A nemico che fugge, ponti d'oro (0241) | bank/0241 |
+| A nemico che fugge, ponti d'oro | it | retired | A enemigo que huye, puente de plata (0241) | bank/0241 |
+| Cortarle un traje a uno | es | retired | Tagliare i panni addosso a qualcuno (0094) | bank/0094 |
+| Dall'Immacolata all'Epifania | it | retired | El maratón Guadalupe-Reyes (0326) | bank/0326 |
+| Dare le pecore in custodia al lupo | it | retired | Encomendar las ovejas al lobo (0278) | bank/0278, ES idioms book |
+| De la mano | es | retired | Mano nella mano (0306) | bank/0306 |
+| Echar agua al mar | es | retired | Portare acqua al mare (0251) | bank/0251, ES idioms book |
+| El maratón Guadalupe-Reyes | es | retired | Dall'Immacolata all'Epifania (0326) | bank/0326 |
+| Encomendar las ovejas al lobo | es | retired | Dare le pecore in custodia al lupo (0278) | bank/0278, ES idioms book |
+| Il corteo dei Magi | it | retired | La cabalgata de Reyes (0314) | bank/0314 |
+| La cabalgata de Reyes | es | retired | Il corteo dei Magi (0314) | bank/0314 |
+| La pentola guardata non bolle mai | it | retired | Quien espera, desespera (0296) | bank/0296 |
 | Loco de atar | es | retired | Matto da legare (0269) | bank/0269, storylearning.com |
+| Mano nella mano | it | retired | De la mano (0306) | bank/0306 |
 | Matto da legare | it | retired | Loco de atar (0269) | bank/0269, storylearning.com |
+| Portare acqua al mare | it | retired | Echar agua al mar (0251) | bank/0251, ES idioms book |
+| Quien espera, desespera | es | retired | La pentola guardata non bolle mai (0296) | bank/0296 |
+| Sacar las castañas del fuego | es | retired | Togliere le castagne dal fuoco (0262) | bank/0262, ES idioms book |
+| Tagliare i panni addosso a qualcuno | it | retired | Cortarle un traje a uno (0094) | bank/0094 |
+| Togliere le castagne dal fuoco | it | retired | Sacar las castañas del fuego (0262) | bank/0262, ES idioms book |
+| Un vento del diavolo | it | retired | Un viento de mil demonios (0252) | bank/0252, ES idioms book |
+| Un viento de mil demonios | es | retired | Un vento del diavolo (0252) | bank/0252, ES idioms book |
 | Cane non mangia cane | it | rejected | perro no come perro / entre bueyes no hay cornadas | FluentU 40 |
 | Conosco i miei polli | ? | rejected | conozco a mis clásicos? / sé de qué pie cojea | FluentU 40 |
 | conozco a mis clásicos? / sé de qué pie cojea | ? | rejected | Conosco i miei polli | FluentU 40 |

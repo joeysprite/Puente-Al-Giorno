@@ -72,9 +72,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-07-27. SOURCES NOT HUMAN-VERIFIED — read out of search results, so verifiedOn/verifiedBy stay null on both sides. FOR THE SPANISH REVIEWER: is the 'por último' (finally) sense of últimamente ever actually heard in casual MX speech, or is it as dead in practice as it appears to be in Italian? I could only find one formal/ceremonial-register example. FOR THE ITALIAN REVIEWER: does 'ultimamente' carry any register weight relative to 'recentemente' or 'negli ultimi tempi' — is it the neutral everyday choice, or does it skew slightly more casual/spoken? DESIGN NOTE: difficulty set to 1 and no interference_risk tag, since the entry's value is confirming safety rather than flagging a trap — deliberately the opposite pattern from most of this bank. If that reads as out of place next to the trap-heavy entries, worth a call on whether 'safe cognate' entries need their own visual treatment downstream (cards, teasers) so users don't brace for a trick that isn't coming."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"neutral\" — no register weight relative to recentemente. Tag stands. Drafted by Claude 2026-07-27. SOURCES NOT HUMAN-VERIFIED — read out of search results, so verifiedOn/verifiedBy stay null on both sides. FOR THE SPANISH REVIEWER: is the 'por último' (finally) sense of últimamente ever actually heard in casual MX speech, or is it as dead in practice as it appears to be in Italian? I could only find one formal/ceremonial-register example. FOR THE ITALIAN REVIEWER: does 'ultimamente' carry any register weight relative to 'recentemente' or 'negli ultimi tempi' — is it the neutral everyday choice, or does it skew slightly more casual/spoken? DESIGN NOTE: difficulty set to 1 and no interference_risk tag, since the entry's value is confirming safety rather than flagging a trap — deliberately the opposite pattern from most of this bank. If that reads as out of place next to the trap-heavy entries, worth a call on whether 'safe cognate' entries need their own visual treatment downstream (cards, teasers) so users don't brace for a trick that isn't coming."
   },
   "createdOn": "2026-07-27",
   "retiredReason": null

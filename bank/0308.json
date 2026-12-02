@@ -74,9 +74,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "CLEAN CONTRAST: opposite poles named in opposite orders, with English a third variant again. THE CLAIM THAT 'antes o después' IS UNDERSTOOD BUT NOT THE SET PHRASE IS MINE — ES REVIEWER, is it a tolerated variant in MX or does it read as translated? The whole it_to_es note depends on it. IT REVIEWER: is 'prima o poi' genuinely fixed in that order, or does 'poi o prima' ever occur? Drafted by Claude 2026-08-01 from a 19-item binomial set by @ines.tutoring — TIER C, an Instagram tutor who is NOT our Italian reviewer (@learnandloveitalian). Carries no reviewer weight. SOURCES NOT HUMAN-VERIFIED."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"we use only PRIMA O POI not POI O PRIMA\". The fixed order is real and the it_to_es note stands. CLEAN CONTRAST: opposite poles named in opposite orders, with English a third variant again. THE CLAIM THAT 'antes o después' IS UNDERSTOOD BUT NOT THE SET PHRASE IS MINE — ES REVIEWER, is it a tolerated variant in MX or does it read as translated? The whole it_to_es note depends on it. IT REVIEWER: is 'prima o poi' genuinely fixed in that order, or does 'poi o prima' ever occur? Drafted by Claude 2026-08-01 from a 19-item binomial set by @ines.tutoring — TIER C, an Instagram tutor who is NOT our Italian reviewer (@learnandloveitalian). Carries no reviewer weight. SOURCES NOT HUMAN-VERIFIED."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

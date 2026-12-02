@@ -28,7 +28,7 @@
     ]
   },
   "it": {
-    "text": "La gatta frettolosa fece i gattini ciechi",
+    "text": "La gatta frettolosa fa i gattini ciechi",
     "literal": "the hurried cat made blind kittens",
     "meaning": "The more urgent something is, the more carefully it has to be done.",
     "example": "Non mandare ancora il report. La gatta frettolosa fece i gattini ciechi.",
@@ -50,7 +50,7 @@
     ]
   },
   "bridge": {
-    "note": "The same warning, staged in two places that could hardly be further apart. Italian goes to the birth of a litter: hurry it and the kittens come out blind, a harm that is permanent and falls on someone other than the one who rushed. Spanish goes to a royal dressing room and puts the line in the mouth of the man being dressed — dress me slowly, I am in a hurry — so the rebuke is a paradox spoken by the person with the least patience in the room. One proverb shows you a consequence; the other lets you hear someone realise it out loud. Both descend from the same Latin advice to make haste slowly.",
+    "note": "The same warning, staged in two places that could hardly be further apart. Italian goes to the birth of a litter: hurry it and the kittens come out blind, a harm that is permanent and falls on someone other than the one who rushed. Spanish goes to a royal dressing room and puts the line in the mouth of the man being dressed — dress me slowly, I am in a hurry — so the rebuke is a paradox spoken by the person with the least patience in the room. One proverb shows you a consequence; the other lets you hear someone realise it out loud. Both descend from the same Latin advice to make haste slowly. The Italian reviewer reports this as used by parents and grandparents rather than their own generation.",
     "tags": [
       "shared_metaphor",
       "interference_risk"
@@ -74,9 +74,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-09. IT SOURCE IS STRONG: Treccani lists this among the core proverb set under `frettolosa`, giving 'la gatta frettolosa (o presciolosa) fece i gattini ciechi'. Note the variant 'presciolosa' recorded there. Wiktionary gives 'chi va piano, va sano e va lontano' as a synonym, which MAY RESOLVE THE LONG-OPEN CANDIDATE ROW for that proverb — it has been logged twice (calendar batch and Consonni book) with no ES side found. If the two Italian proverbs are synonyms, the ES side offered here is a candidate for that row too; Joe to decide whether they become two entries or one. ES SOURCE IS WEAK — a Murcia regional-education refranero PDF, tier Corpus. The phrase is unquestionably current but deserves an RAE or CVC citation; several sources also attribute it variously to Fernando VII (via Pérez Galdós's Episodios Nacionales), Louis XI, Napoleon and Charles III, which is the signature of a folk attribution rather than a documented one — the bridge therefore does NOT name a king, only a royal dressing room. Both trace to Augustus's 'festina lente'. THE PAST-TENSE CLAIM IN THE FIRST INTERFERENCE NOTE IS THE ENTRY'S BEST CONTENT AND NEEDS CONFIRMING: I assert 'fece' is the citation form and 'fa' a circulating variant. IT REVIEWER, is that right, and is either markedly more common in speech? Sources here show both. FOURTH cat entry across bank and queue — saturation check before scheduling. SOURCE SWAP 2026-11-27: the carm.es education PDF is replaced by RAE's vestir entry, which lemmatises the expression exactly: 'visteme despacio, que tengo prisa ... Usado para encarecer la necesidad de no proceder atropelladamente.' RAE also records the variant 'visteme despacio, que estoy de prisa'."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "TEXT FIX (reviewer 2026-12-02): 'LA GATTA FRETTOLOSA FA I GATTINI CIECHI' — present tense fa, not the passato remoto fece the entry carried. Drafted by Claude 2026-08-09. IT SOURCE IS STRONG: Treccani lists this among the core proverb set under `frettolosa`, giving 'la gatta frettolosa (o presciolosa) fece i gattini ciechi'. Note the variant 'presciolosa' recorded there. Wiktionary gives 'chi va piano, va sano e va lontano' as a synonym, which MAY RESOLVE THE LONG-OPEN CANDIDATE ROW for that proverb — it has been logged twice (calendar batch and Consonni book) with no ES side found. If the two Italian proverbs are synonyms, the ES side offered here is a candidate for that row too; Joe to decide whether they become two entries or one. ES SOURCE IS WEAK — a Murcia regional-education refranero PDF, tier Corpus. The phrase is unquestionably current but deserves an RAE or CVC citation; several sources also attribute it variously to Fernando VII (via Pérez Galdós's Episodios Nacionales), Louis XI, Napoleon and Charles III, which is the signature of a folk attribution rather than a documented one — the bridge therefore does NOT name a king, only a royal dressing room. Both trace to Augustus's 'festina lente'. THE PAST-TENSE CLAIM IN THE FIRST INTERFERENCE NOTE IS THE ENTRY'S BEST CONTENT AND NEEDS CONFIRMING: I assert 'fece' is the citation form and 'fa' a circulating variant. IT REVIEWER, is that right, and is either markedly more common in speech? Sources here show both. FOURTH cat entry across bank and queue — saturation check before scheduling. SOURCE SWAP 2026-11-27: the carm.es education PDF is replaced by RAE's vestir entry, which lemmatises the expression exactly: 'visteme despacio, que tengo prisa ... Usado para encarecer la necesidad de no proceder atropelladamente.' RAE also records the variant 'visteme despacio, que estoy de prisa'."
   },
   "createdOn": "2026-08-09",
   "retiredReason": null

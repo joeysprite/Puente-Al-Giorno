@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 19). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THIS IS A DIFFERENT KIND OF ENTRY AND JOE SHOULD DECIDE WHETHER THE BANK WANTS IT: there is no learner error here. The freebie audit found no form trap, and the bridge instead teaches shared ancestry (John 20) plus a regular pl-/ll- sound correspondence. That makes it a confidence-and-pattern entry rather than a trap entry, in the same family as 0244. Legitimate, arguably valuable — the sound change genuinely predicts other vocabulary — but it should be counted against whatever cap exists on non-trap entries rather than passed off as a normal one. Tagged cognate_pair + shared_metaphor, both EASY tags, so it counts toward the 33% easy-only ceiling. THE MX VARIANT 'poner el dedo en la llaga' is attested and may be the more common form there — ES REVIEWER, if so the es.text should probably change."
   },
   "createdOn": "2026-08-01",

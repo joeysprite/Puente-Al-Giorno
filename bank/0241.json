@@ -70,12 +70,12 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
+    "status": "retired",
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-07-25. SOURCES NOT HUMAN-VERIFIED — both were read out of search results, not opened by a person, so verifiedOn/verifiedBy stay null on both sides. Treccani carries the Italian under the `ponte` headword and in its guerra-e-usi-militari proverb cluster; the Spanish has a full CVC Refranero ficha tracing it to Gonzalo Fernández de Córdoba with attestations back to Vallés 1549. QUESTIONS FOR REVIEWERS: (1) Register — both sides read formal to me, more newspaper column than conversation; if either is closer to `literary` or `dated`, say so, since formality is currently set ok_in_exam on both. (2) ES regions — is it live in AR/CO? (3) Is the plural obligatory in Italian, or does the singular 'ponte d'oro' also circulate? SCHEDULING NOTE: shares the ponte/puente headword with 0060 (hacer puente / fare il ponte) — keep them apart in the schedule, or run them deliberately as a pair. CROSS-REFERENCE: 0056 also has Italian reaching for gold where Spanish does not (il mattino ha l'oro in bocca); if a third turns up there may be an editorial thread worth naming."
+    "notes": "RETIRED 2026-12-02: Reviewer 2026-12-02: \"Never heard\". No Italian half survives. Drafted by Claude 2026-07-25. SOURCES NOT HUMAN-VERIFIED — both were read out of search results, not opened by a person, so verifiedOn/verifiedBy stay null on both sides. Treccani carries the Italian under the `ponte` headword and in its guerra-e-usi-militari proverb cluster; the Spanish has a full CVC Refranero ficha tracing it to Gonzalo Fernández de Córdoba with attestations back to Vallés 1549. QUESTIONS FOR REVIEWERS: (1) Register — both sides read formal to me, more newspaper column than conversation; if either is closer to `literary` or `dated`, say so, since formality is currently set ok_in_exam on both. (2) ES regions — is it live in AR/CO? (3) Is the plural obligatory in Italian, or does the singular 'ponte d'oro' also circulate? SCHEDULING NOTE: shares the ponte/puente headword with 0060 (hacer puente / fare il ponte) — keep them apart in the schedule, or run them deliberately as a pair. CROSS-REFERENCE: 0056 also has Italian reaching for gold where Spanish does not (il mattino ha l'oro in bocca); if a third turns up there may be an editorial thread worth naming."
   },
   "createdOn": "2026-07-25",
-  "retiredReason": null
+  "retiredReason": "Reviewer 2026-12-02: \"Never heard\". No Italian half survives."
 }

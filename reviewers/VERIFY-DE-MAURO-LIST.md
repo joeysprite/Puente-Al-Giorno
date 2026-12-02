@@ -1,6 +1,6 @@
 # Stage 2 — citations to check
 
-**17 citations.** Generated 2026-11-28.
+**17 citations.** Generated 2026-12-02.
 
 Open each link, look up the bold headword, and decide whether the page
 supports the claim after the dash. Tick what holds; write `absent` or what

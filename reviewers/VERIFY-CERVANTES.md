@@ -1,6 +1,6 @@
 # Stage 2 — source verification worksheet
 
-**9 citations across 240 entries.** Generated 2026-11-28.
+**6 citations across 230 entries.** Generated 2026-12-02.
 
 Only `jf` can sign this gate. Grouped by dictionary so you open each site once.
 
@@ -19,16 +19,13 @@ reviewers judge that — just whether the citation holds.
 
 ---
 
-## Cervantes — 9 citations
+## Cervantes — 6 citations
 
 | ✓ | id | lang | headword | claim the page must support | url |
 |---|---|---|---|---|---|
 | [ ] | 0037 | es | **ficha 58798** | Shared misfortune is a fool's comfort — dismissing the solace of company in misery. | https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=58798&Lng=0 |
-| [ ] | 0241 | es | **ficha 58062** | Let a retreating adversary go — smooth their exit instead of chasing them down. | https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=58062&Lng=0 |
 | [ ] | 0277 | es | **el tiempo lo cura todo** | Pain and difficulty fade with time. | https://cvc.cervantes.es/lengua/refranero/ |
-| [ ] | 0278 | es | **encomendar las ovejas al lobo** | To put something in the care of the very person likely to destroy it. | https://cvc.cervantes.es/lengua/refranero/ |
 | [ ] | 0283 | es | **no hay dos sin tres** | Things that have happened twice tend to happen a third time. | https://cvc.cervantes.es/lengua/refranero/ |
-| [ ] | 0296 | es | **quien espera, desespera** | Waiting for something makes it feel as though it will never arrive. | https://cvc.cervantes.es/lengua/refranero/ |
 | [ ] | 0299 | es | **el hábito no hace al monje** | Outward appearance does not tell you what someone actually is. | https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=58589 |
 | [ ] | 0301 | es | **del dicho al hecho hay mucho trecho** | Saying you will do something is a long way from doing it. | https://cvc.cervantes.es/lengua/refranero/ |
 | [ ] | 0303 | es | **quien siembra vientos recoge tempestades** | Actions that stir up trouble come back multiplied. | https://cvc.cervantes.es/lengua/refranero/ |
@@ -127,7 +124,6 @@ reviewers judge that — just whether the citation holds.
 | 0091 | Estar hasta en la sopa / Essere come il prezzemolo | approved | 0 |
 | 0092 | La última gota que hace rebosar la copa / La goccia che fa traboccare il vaso | approved | 0 |
 | 0093 | Tener mal templada la guitarra / Avere la luna storta | approved | 0 |
-| 0094 | Cortarle un traje a uno / Tagliare i panni addosso a qualcuno | draft | 0 |
 | 0095 | Empezar la casa por el tejado / Mettere il carro davanti ai buoi | approved | 0 |
 | 0096 | Tener telarañas en los ojos / Avere le fette di salame sugli occhi | approved | 0 |
 | 0097 | Saber latín / Saperla lunga | draft | 0 |
@@ -191,7 +187,6 @@ reviewers judge that — just whether the citation holds.
 | 0238 | Por lo general / di solito | approved | 0 |
 | 0239 | De nuevo / di nuovo | draft | 0 |
 | 0240 | En realidad / in realtà | draft | 0 |
-| 0241 | A enemigo que huye, puente de plata / A nemico che fugge, ponti d'oro | needs_review | 1 |
 | 0242 | Tener madera de / Avere i numeri | needs_review | 0 |
 | 0243 | Hacerse como que la virgen le habla / Fare lo gnorri | needs_review | 0 |
 | 0244 | Últimamente / Ultimamente | needs_review | 0 |
@@ -201,8 +196,6 @@ reviewers judge that — just whether the citation holds.
 | 0248 | No caber en sí / Non stare più nella pelle | needs_review | 0 |
 | 0249 | Ser un hueso duro de roer / Essere un osso duro | needs_review | 0 |
 | 0250 | Ponerse rojo como un tomate / Diventare rosso come un peperone | needs_review | 0 |
-| 0251 | Echar agua al mar / Portare acqua al mare | needs_review | 0 |
-| 0252 | Un viento de mil demonios / Un vento del diavolo | needs_review | 0 |
 | 0253 | Sea como sea / Sia come sia | needs_review | 0 |
 | 0254 | Ser un hacha / Essere in gamba | needs_review | 0 |
 | 0255 | Creerse la última Coca-Cola del desierto / Avere la puzza sotto il naso | needs_review | 0 |
@@ -212,7 +205,6 @@ reviewers judge that — just whether the citation holds.
 | 0259 | Puede ser / Può darsi | needs_review | 0 |
 | 0260 | ¿En serio? / Sul serio | needs_review | 0 |
 | 0261 | No oír ni el vuelo de una mosca / Sentire volare una mosca | needs_review | 0 |
-| 0262 | Sacar las castañas del fuego / Togliere le castagne dal fuoco | needs_review | 0 |
 | 0263 | Ir volando / Essere di corsa | needs_review | 0 |
 | 0264 | Tomar una bocanada de aire / Prendere una boccata d'aria | needs_review | 0 |
 | 0265 | Ver el vaso medio lleno / Vedere il bicchiere mezzo pieno | needs_review | 0 |
@@ -227,7 +219,6 @@ reviewers judge that — just whether the citation holds.
 | 0275 | Ser un pedazo de pan / Essere un pezzo di pane | needs_review | 0 |
 | 0276 | Hablar con el corazón en la mano / Avere il cuore in mano | needs_review | 0 |
 | 0277 | El tiempo lo cura todo / Il tempo guarisce tutte le ferite | needs_review | 1 |
-| 0278 | Encomendar las ovejas al lobo / Dare le pecore in custodia al lupo | needs_review | 1 |
 | 0279 | Ver la luz al final del túnel / Vedere la luce in fondo al tunnel | needs_review | 0 |
 | 0280 | Ídem / Idem | needs_review | 0 |
 | 0281 | Tener mariposas en el estómago / Avere le farfalle nello stomaco | needs_review | 0 |
@@ -245,7 +236,6 @@ reviewers judge that — just whether the citation holds.
 | 0293 | Que sea lo que Dios quiera / Che Dio ce la mandi buona | needs_review | 0 |
 | 0294 | Por si sirve de algo / Per quel che vale | needs_review | 0 |
 | 0295 | Meter la cuchara / Metterci il becco | needs_review | 0 |
-| 0296 | Quien espera, desespera / La pentola guardata non bolle mai | needs_review | 1 |
 | 0297 | Para variar / Tanto per cambiare | needs_review | 0 |
 | 0298 | Ciudad natal / Città natale | needs_review | 0 |
 | 0299 | El hábito no hace al monje / L'abito non fa il monaco | needs_review | 1 |
@@ -255,15 +245,13 @@ reviewers judge that — just whether the citation holds.
 | 0303 | Quien siembra vientos recoge tempestades / Chi semina vento raccoglie tempesta | needs_review | 1 |
 | 0304 | Querer es poder / Volere è potere | needs_review | 0 |
 | 0305 | Descubrir el agua tibia / Scoprire l'acqua calda | needs_review | 0 |
-| 0306 | De la mano / Mano nella mano | needs_review | 0 |
 | 0307 | Paso a paso / Passo dopo passo | needs_review | 0 |
 | 0308 | Tarde o temprano / Prima o poi | needs_review | 0 |
-| 0309 | Vísteme despacio que tengo prisa / La gatta frettolosa fece i gattini ciechi | needs_review | 0 |
+| 0309 | Vísteme despacio que tengo prisa / La gatta frettolosa fa i gattini ciechi | needs_review | 0 |
 | 0310 | No entender ni papa / Non capirci un tubo | needs_review | 0 |
 | 0311 | Ser un agarrado / Avere il braccino corto | needs_review | 0 |
 | 0312 | Los Reyes Magos / La Befana | needs_review | 0 |
 | 0313 | Pedir posada / La novena di Natale | needs_review | 0 |
-| 0314 | La cabalgata de Reyes / Il corteo dei Magi | needs_review | 0 |
 | 0315 | De la noche a la mañana / Dall'oggi al domani | needs_review | 0 |
 | 0316 | Un día sí y otro no / Un giorno sì e uno no | needs_review | 0 |
 | 0317 | Lo que faltaba / Ci mancava solo questa | needs_review | 0 |
@@ -275,7 +263,6 @@ reviewers judge that — just whether the citation holds.
 | 0323 | Echar chispas / Avere un diavolo per capello | needs_review | 0 |
 | 0324 | Decirle a alguien cuatro verdades / Dirne quattro a qualcuno | needs_review | 0 |
 | 0325 | Te extraño / Mi manchi | needs_review | 0 |
-| 0326 | El maratón Guadalupe-Reyes / Dall'Immacolata all'Epifania | needs_review | 0 |
 | 0327 | El aguinaldo / La tredicesima | needs_review | 0 |
 | 0328 | ¡Inocente palomita! / Pesce d'aprile! | needs_review | 0 |
 | 0329 | Las doce uvas / Le lenticchie di Capodanno | needs_review | 0 |

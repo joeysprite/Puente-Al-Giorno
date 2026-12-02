@@ -70,8 +70,8 @@
   "review": {
     "status": "draft",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "From Joe's Italian teacher's prepositions crash course, 2026-07-16. ES pairing chosen by Claude, unverified — reviewer to confirm."
   },
   "createdOn": "2026-07-16",

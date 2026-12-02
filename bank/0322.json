@@ -71,8 +71,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-11-24 from CANDIDATES.md row 8. SOURCES NOT HUMAN-VERIFIED. ⚑ BOTH REVIEWERS: the whole bridge rests on a claim I cannot source — that 'tagliare i ponti' carries more finality than 'cortar los lazos'. If a native does not feel that difference, the entry has no bridge and should be retired to Unmatched rather than shipped as a twin. ES REVIEWER: is the plural 'los lazos' the usual form, or is 'cortar lazos' without the article more common in MX? IT REVIEWER: confirm 'tagliare i ponti' is neutral enough for ok_in_exam."
   },
   "createdOn": "2026-11-24",

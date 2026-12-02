@@ -73,9 +73,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 23, from the @italianario tier-C Instagram set). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THE REGISTER QUESTION FROM THE CANDIDATE ROW IS STILL OPEN AND MATTERS: the row asked whether Spanish 'ídem' reads bookish or jokey where Italian 'idem' is ordinary casual speech. I have set BOTH to colloquial/neutral, which assumes they match — if they do not, this becomes a register_differs entry and the bridge needs rewriting around that instead of the accent. ES REVIEWER, this is the deciding question: would you actually say 'ídem' out loud in conversation in MX, or does it belong to writing and to jokes? IT REVIEWER: same for Italian, and confirm the source card's framing that 'idem' is the natural spoken upgrade over 'anche io'. DIFFICULTY SET TO 1 and the entry's only trap is an accent mark — this is close to the floor of what earns a bank slot, and if the register question resolves as 'they match', consider whether it is worth shipping at all."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"yes, is the natural spoken upgrade over 'anche io'\". Confirms the source card's framing. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 23, from the @italianario tier-C Instagram set). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THE REGISTER QUESTION FROM THE CANDIDATE ROW IS STILL OPEN AND MATTERS: the row asked whether Spanish 'ídem' reads bookish or jokey where Italian 'idem' is ordinary casual speech. I have set BOTH to colloquial/neutral, which assumes they match — if they do not, this becomes a register_differs entry and the bridge needs rewriting around that instead of the accent. ES REVIEWER, this is the deciding question: would you actually say 'ídem' out loud in conversation in MX, or does it belong to writing and to jokes? IT REVIEWER: same for Italian, and confirm the source card's framing that 'idem' is the natural spoken upgrade over 'anche io'. DIFFICULTY SET TO 1 and the entry's only trap is an accent mark — this is close to the floor of what earns a bank slot, and if the register question resolves as 'they match', consider whether it is worth shipping at all."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

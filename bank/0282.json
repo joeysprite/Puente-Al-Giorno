@@ -73,8 +73,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 7). NO TRAP EXISTS AND THE ENTRY SAYS SO. Two hunts — the batch-wide freebie audit and a second dedicated pass before drafting — found nothing: no preposition, article, number, register or valence divergence. The only content I could honestly add is that both languages happen to have an irregular participle for 'break', which is a real parallel but is not an interference point. THIS IS A CONFIDENCE-BUILDER, in the same family as 0244 and 0274, and Joe should decide whether the bank ships it at all rather than approving it as a normal entry. It carries two EASY tags and difficulty 1, so it counts fully against the 33% easy-only ceiling while teaching the least of anything drafted so far. My recommendation: hold it back unless the product wants a deliberate 'you already know this one' slot."
   },
   "createdOn": "2026-08-01",

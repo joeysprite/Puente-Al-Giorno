@@ -2430,3 +2430,109 @@ that is a different word doing a different job — *meno male* is relief,
 found in my own bank cross-check · 1 earlier recommendation withdrawn (collapse
 the clitic rows) · 1 earlier claim corrected (clitic coverage is 1 entry, not
 4).**
+
+---
+
+## Italian reviewer's return (2026-12-02) — first Stage 3 since July
+
+`native-it-03` returned both packets marked up. **111 entries: 91 ticked, 20 not.
+131 candidate rows: 93 passed, 9 rejected, 29 flagged.** Full tabulation in the
+commit; this section records what it changes for the queue.
+
+### ⚑ The dominant finding is a dimension the bank could not express
+
+Twenty-six expressions came back **real but not spoken**: "just in movies or
+books", "only grandparents use this", "correct but not so common", "I know it
+but I honestly never used it". Not wrong — *unspoken*.
+
+Nothing in the schema says that. `register` covers formality and `regions`
+covers place; neither covers whether a living speaker would say it today. The
+bank had been treating dictionary attestation as currency, and the two came
+apart here hard:
+
+> **0251 *portare acqua al mare*** was sourced to Treccani's `acqua` entry on
+> 2026-11-27 — Treccani lemmatises it: *"portar a. al mare, portare qualche cosa
+> in un luogo dove ce n'è già in abbondanza"*. The reviewer: **"NEVER HEARD".**
+
+Attested in the dictionary, absent from the speaker. Stage 2 and Stage 3 were
+built as independent gates and this is why: neither one alone can tell you an
+expression is usable. **Ruling (Joe, 2026-12-02): these ship, with the fact
+noted in the bridge. No new schema field.**
+
+### ⚑ 0296 was an English calque, as suspected
+
+***La pentola guardata non bolle mai*** — "never heard". Drafted 2026-08-01
+from an English seed, absent from Treccani's `pentola` and `bollire`, sourced
+only to a translation aggregator. Retired. **The Spanish half, *Quien espera,
+desespera*, is sound and wants a real Italian partner.**
+
+### ⚑ One of the four recall-sourced entries failed
+
+0094, 0097, 0104 and 0105 took their Italian half from Claude's recall with no
+source. The reviewer ticked three and rejected ***tagliare i panni addosso*** —
+"NEVER HEARD". A 25% failure rate on unsourced recall, on a sample of four.
+
+### ⚑ I sent a Spanish expression to the Italian reviewer
+
+Row 93, ***me importa un pepino/bledo***: **"non è italiano"**. The
+language-split scorer in `build-candidate-triage.mjs` put it in the wrong
+packet. I measured that scorer at 96% and called the remaining 4% acceptable;
+this is one of them, and it cost a reviewer's time. The row itself is sound —
+the gloss file has *farsene un baffo* as the Italian half — only the column
+assignment was wrong.
+
+### Retired (10)
+
+0241 · 0251 · 0252 · 0262 · 0278 · 0296 · 0306 · 0314 · 0326 · 0094
+
+0306 (*mano nella mano*) and 0326 (*dall'Immacolata all'Epifania*) failed for
+the same reason and it is not currency: **"it's not an expression, it's a
+description of an action"** and **"it's just a normal sentence"**. Worth noting
+as a drafting failure mode distinct from being wrong.
+
+⚑ **0326 was due 12-12.** That December slot goes back to filler.
+
+### Reworks, with the correction supplied (6)
+
+| id | reviewer's form or sense |
+|---|---|
+| 0253 | *vada come vada*, not *sia come sia* |
+| 0267 | ***perdersi*** in un bicchier d'acqua — and the sense is getting lost in something trivially easy, not being overwhelmed |
+| 0268 | ***essere/avere*** la gallina dalle uova d'oro — Italian names the source, not its destruction, so the pairing may not hold at all |
+| 0276 | *parlare con il cuore in mano* = **honesty**, not generosity. ⚑ My ES/IT split was inverted and the bridge rested on it. |
+| 0261 | negative frame only → the central contrast collapses, as my own question said it would |
+| 0270 | ticked as natural, but *in un pagliaio* is tolerated → **the entry has nothing left to teach** |
+
+### Candidate corrections to carry into drafting
+
+| as queued | reviewer's form |
+|---|---|
+| fare il proprio comodo | **fare i propri comodi** |
+| Alla come viene, viene | **come viene, viene** |
+| Avere le braccine corte | **Avere il braccino corto** (matches banked 0311) |
+| Raro come una mosca bianca | **essere una mosca bianca** |
+| Mettere lo zampino | **metterci lo zampino** |
+| Buon viso a cattivo gioco | **fare buon viso a cattivo gioco** |
+| Due pesi e due misure | **avere due pesi e due misure** |
+| scaricare il barile | **fare da scaricabarile** — supplied with the Treccani definition pasted in |
+| studiare sodo | **lavorare sodo** |
+| spuntarla / avere la meglio | ⚑ **two different expressions, not one**: *spuntarla* is dodging the consequences of doing something wrong; *avere la meglio* is winning. My gloss merged them. |
+| fare da solo / non spartire | *fare da solo* is literally translatable, drop it; **non avere niente da spartire con…** is the real expression |
+| Avere il morale a terra | heard only in books and on Netflix; **"Sono giù"** is what people say |
+
+### New material volunteered by the reviewer
+
+- ***La fortuna è cieca***, offered alongside *l'amore è cieco* — with the
+  joking extension ***"ma la sfiga ci vede bene"*** (but bad luck sees fine).
+  Two rows: a proverb and a modern comic inversion of it.
+- *meno male* stands alone; *meno male che* needs a clause.
+- *insomma* and *dunque* both also open a sentence as "well".
+- ***bigiare*** is commoner than *marinare la scuola* in their area.
+
+### Where the bank stands after applying this
+
+**241 entries: 129 approved · 82 needs_review · 19 draft · 11 retired.**
+
+**91 entries now carry `itReviewer`.** Every one of them still needs the Spanish
+reviewer and `jf`'s source signatures — Stage 2 stands at 1 of 203 citations.
+The Italian gate is no longer the constraint; the other two are.

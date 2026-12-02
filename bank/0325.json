@@ -70,8 +70,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-11-24 from the @learnandloveitalian Valentine's calendar (Tier A on the Italian side only). SOURCES NOT HUMAN-VERIFIED. ES REVIEWER: (a) confirm 'te extraño' is the MX default and my regionNote is right about Spain; (b) ⚑ I CLAIM 'me haces falta' IS HEAVIER THAN 'te extraño' — closer to 'I need you'. If that is wrong the it_to_es trap has no basis and should be set to null. IT REVIEWER: (a) confirm 'mi manchi' is neutral enough for ok_in_exam and not only romantic — I have assumed it works for family and friends too; (b) confirm 'ti manco' really is the error a Spanish speaker makes rather than something no one would say. ⚑ NOT PINNED: the source was a Valentine's calendar, but this works year-round and the 02-12/02-14 window is already taken. Left unpinned deliberately."
   },
   "createdOn": "2026-11-24",

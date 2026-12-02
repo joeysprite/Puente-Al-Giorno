@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01. ORIGIN OF THE ENTRY: Joe's Italian teacher glossed 'città natale' as 'Christmas town'; Joe thought 'birth town' was more accurate and asked. He was right, and the research confirms it — Latin natalis is the older, broader adjective ('relating to birth', from natus/nasci), applied in Rome to birthdays AND to city foundations (Natalis Romae, 21 April). The Christmas sense is a fourth-century narrowing, so the teacher's gloss reads the youngest meaning back onto the oldest. THIS ALSO CAUGHT AN ERROR IN 0290, corrected the same day: that entry claimed Navidad and Natale come from the same Latin word, which is false — Navidad is from nativitatem, Natale from natalis. TYPE is collocation, not idiom: nothing here is figurative. If the bank does not want vocabulary pairs, this does not belong — same question raised on 0292 (Nochebuena) and the 'flor de Pascua' candidate row. THE ENTRY'S VALUE IS ETYMOLOGICAL RATHER THAN INTERFERENCE-BASED, and the es_to_it note is honest that nothing goes wrong in production; the risk is only in reading. Joe to decide whether that clears the bar. SOURCES NOT HUMAN-VERIFIED, and the Treccani URL is a guess at the disambiguated headword (natale1 vs natale2) — CHECK IT, since Treccani almost certainly splits the adjective from the noun and the entry should cite the adjective. The etymology in the bridge is corroborated across several independent Italian sources and Wikipedia, but no single dictionary citation is attached to it — if the bridge is going to assert Roman usage as fact, it should rest on better than that."
   },
   "createdOn": "2026-08-01",

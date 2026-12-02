@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 17). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened, and both may lack the locution since it is recent. THE ENGLISH-BORROWING CLAIM IS THE BRIDGE AND IT IS UNVERIFIED: I assert both sides are 20th-century calques of the English phrase rather than parallel native developments. It is very likely right — the perfection of the match is itself the evidence — but it is an etymological claim stated as fact to subscribers, so it needs a source or a reviewer's confirmation before approval, not just plausibility. If either language turns out to have an older independent attestation, the whole bridge is wrong. EDITORIAL: this entry is the clearest test case for whether the bank is willing to say 'this pair is easy because it is borrowed' out loud. 0279 (luce in fondo al tunnel) has the same provenance issue and I did NOT put it in the learner-facing bridge there — the two should be handled the same way once Joe decides which."
   },
   "createdOn": "2026-08-01",

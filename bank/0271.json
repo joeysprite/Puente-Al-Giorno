@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 12). CAME IN AS 'exact twin, freebie' AND IS NOT ONE — the freebie audit flagged a possible valence split and the check confirmed it on the Italian side. IT SOURCE IS UNUSUALLY GOOD FOR THIS BATCH: Treccani's `piovere` entry carries the locution explicitly as bivalent ('a proposito di fortuna o avversità, di eventi piacevoli o spiacevoli che capitano a chi ne ha già abbastanza'). Still marked unverified because the page was read from a search snippet, not opened. Several independent Italian sources add that the negative reading is the older and more frequent one (Pascoli, and Passeroni 1743 before him), so the bivalence may be lopsided in practice — worth a frequency note if the reviewer confirms. THE SPANISH HALF OF THE CLAIM IS UNVERIFIED AND IS WHAT THE ENTRY RESTS ON: I assert 'llueve sobre mojado' is negative-only. ES REVIEWER, if Spanish is also bivalent, this entry collapses back to a freebie and should be re-sorted. This is a 0037-class valence entry if it holds."
   },
   "createdOn": "2026-08-01",

@@ -10,10 +10,21 @@
     "exampleTranslation": "Since the scholarship came through he's been walking on air.",
     "register": "colloquial",
     "formality": "neutral",
-    "regions": ["mx", "es", "ar", "co"],
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
     "regionNote": null,
     "sources": [
-      { "authority": "RAE (DLE)", "url": "https://www.rae.es/diccionario-estudiante/cielo", "headword": "cielo", "verifiedOn": null, "verifiedBy": null }
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://www.rae.es/diccionario-estudiante/cielo",
+        "headword": "cielo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
     ]
   },
   "it": {
@@ -24,15 +35,27 @@
     "exampleTranslation": "When she heard she'd got in, she was over the moon.",
     "register": "standard",
     "formality": "ok_in_exam",
-    "regions": ["it"],
+    "regions": [
+      "it"
+    ],
     "regionNote": null,
     "sources": [
-      { "authority": "Treccani", "url": "https://www.treccani.it/vocabolario/cielo_(Sinonimi-e-Contrari)/", "headword": "cielo", "verifiedOn": null, "verifiedBy": null }
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/cielo_(Sinonimi-e-Contrari)/",
+        "headword": "cielo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
     ]
   },
   "bridge": {
-    "note": "One of the few idioms where both languages inherited the same sky and counted to the same number. Treccani files it under the Ptolemaic sense of cielo — each of the concentric celestial spheres — so the seventh is not a poetic exaggeration but a specific address in medieval cosmology, the highest sphere a person could reach. Spanish took the identical image from the identical source. And then, having agreed on everything else, the two languages disagree about one preposition.",
-    "tags": ["shared_metaphor", "preposition_differs", "interference_risk"],
+    "note": "One of the few idioms where both languages inherited the same sky and counted to the same number. Treccani files it under the Ptolemaic sense of cielo — each of the concentric celestial spheres — so the seventh is not a poetic exaggeration but a specific address in medieval cosmology, the highest sphere a person could reach. Spanish took the identical image from the identical source. And then, having agreed on everything else, the two languages disagree about one preposition. Worth saying plainly: the Italian reviewer reports hearing 'essere al settimo cielo' chiefly in films and books rather than in conversation, and uses only the 'al' form.",
+    "tags": [
+      "shared_metaphor",
+      "preposition_differs",
+      "interference_risk"
+    ],
     "interference": {
       "es_to_it": "Italian goes AL settimo cielo, not NEL. The Spanish 'en el' maps naturally onto 'nel' and that is the error: the Italian is fixed with a, giving al. You are AT the seventh sky, not IN it — as though it were a destination reached rather than a place occupied.",
       "it_to_es": "Spanish takes EN el séptimo cielo, never 'al'. Also a register step: RAE marks this sense of cielo colloquial, so it sits a rung below the Italian, which is neutral enough for an exam."
@@ -42,14 +65,17 @@
   "pinWindow": null,
   "season": null,
   "events": [],
-  "themes": ["joy", "religion"],
+  "themes": [
+    "joy",
+    "religion"
+  ],
   "cefr": "B1",
   "difficulty": 2,
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 1 of the Top-picks drafting run. SOURCES NOT HUMAN-VERIFIED — both URLs appeared in search results and were read from the returned snippet, not opened by a person; verifiedOn/verifiedBy null on both sides. RAE's Diccionario del estudiante carries this under `cielo` as a colloquial locution meaning an extremely pleasant place or situation. Treccani's `cielo` entry lists 'essere al settimo cielo' under sense 3, the Ptolemaic/Dantean celestial spheres. FOR THE ITALIAN REVIEWER: is 'nel settimo cielo' ever heard, or is 'al' genuinely the only form? The whole bridge rests on that being fixed. FOR THE SPANISH REVIEWER: RAE marks it coloq. — does that match your ear in MX, or is it more neutral there than the dictionary suggests? Register is currently set colloquial/neutral on ES against standard/ok_in_exam on IT, and that asymmetry is doing work in the second interference note. EXAMPLES ARE ORIGINAL, not taken from either dictionary."
   },
   "createdOn": "2026-08-01",

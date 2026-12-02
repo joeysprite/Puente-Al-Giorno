@@ -71,8 +71,8 @@
   "review": {
     "status": "draft",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "From Joe's Italian teacher's prepositions crash course, 2026-07-16. ES pairing chosen by Claude, unverified — reviewer to confirm. Cue drafted by Claude 2026-07-20 from the entry's meaning and bridge — English situational framing, not a language claim, so it needs editorial taste rather than native review. Override freely. | 2026-07-24: further review instructions stripped from shipping fields (bridge.it_to_es) — the earlier sweep caught 'reviewer to confirm' but missed other phrasings ('Reviewer to advise', 'Reviewer should pick'). Factual content kept. | 2026-07-24: it→es rewritten — an inline 'reviewer to sharpen' had survived the sweep because it followed an em-dash rather than a sentence break. The direction now states the contrast instead of deferring it."
   },
   "createdOn": "2026-07-16",

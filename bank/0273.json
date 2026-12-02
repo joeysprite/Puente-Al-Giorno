@@ -72,9 +72,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 4). CAME IN AS 'near twin, eggs both sides' AND MAY NOT BE A PAIR AT ALL — this is the entry most likely in this batch to be dissolved rather than approved. The audit flagged ES=slowness / IT=caution; I have drafted it as a genuine divergence, on the 0028 (frittata) model where near-identical imagery hides a real split. BUT: if the reviewers say the two senses barely overlap, this is not a pairing, it is two expressions that happen to share an image, and it belongs in Risk or dissolved entirely. ES REVIEWER, THIS IS THE DECIDING QUESTION: in MX, does 'andar pisando huevos' mean slow, careful, or both, and which comes first to your ear? I have listed both senses in es.meaning on the assumption of both; if it is slowness only, the entry has no bridge. IT REVIEWER: can 'camminare sulle uova' ever mean slowly? SOURCES NOT HUMAN-VERIFIED and RAE may file this under `huevo` sub-senses or not at all — check."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"no, only the meaning you put before\". No slowness sense; the meaning stands. Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 4). CAME IN AS 'near twin, eggs both sides' AND MAY NOT BE A PAIR AT ALL — this is the entry most likely in this batch to be dissolved rather than approved. The audit flagged ES=slowness / IT=caution; I have drafted it as a genuine divergence, on the 0028 (frittata) model where near-identical imagery hides a real split. BUT: if the reviewers say the two senses barely overlap, this is not a pairing, it is two expressions that happen to share an image, and it belongs in Risk or dissolved entirely. ES REVIEWER, THIS IS THE DECIDING QUESTION: in MX, does 'andar pisando huevos' mean slow, careful, or both, and which comes first to your ear? I have listed both senses in es.meaning on the assumption of both; if it is slowness only, the entry has no bridge. IT REVIEWER: can 'camminare sulle uova' ever mean slowly? SOURCES NOT HUMAN-VERIFIED and RAE may file this under `huevo` sub-senses or not at all — check."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

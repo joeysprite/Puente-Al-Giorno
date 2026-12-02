@@ -74,9 +74,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 3 (CANDIDATES.md Top picks 22). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. TYPE: drafted first as `formula`, rejected by the validator — `formula` in this schema requires a pin/pinWindow/event link, i.e. it means an occasion-bound greeting, not any fixed phrase. Corrected to `collocation`. This also settles a scope worry worth recording: 0070/0100/0110 were retired for being `formula`, but they were CALENDAR greetings (new year, mother's day). This entry is a fixed subordinate frame with a slot, so it is not the retired type and the v1 scope exclusion does not apply to it. ES REVIEWER: is the one-word spelling 'adondequiera' the MX preference? IT REVIEWER: confirm the obligatory 'tu' — the entire bridge rests on it, and if Italians routinely drop it in speech the entry needs rewriting."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"you kind of need the subject because 'vada' is the same also for io and lui/lei (congiuntivo presente)\". The obligatory 'tu' is real and the bridge stands as written. Drafted by Claude 2026-08-01, batch 3 (CANDIDATES.md Top picks 22). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. TYPE: drafted first as `formula`, rejected by the validator — `formula` in this schema requires a pin/pinWindow/event link, i.e. it means an occasion-bound greeting, not any fixed phrase. Corrected to `collocation`. This also settles a scope worry worth recording: 0070/0100/0110 were retired for being `formula`, but they were CALENDAR greetings (new year, mother's day). This entry is a fixed subordinate frame with a slot, so it is not the retired type and the v1 scope exclusion does not apply to it. ES REVIEWER: is the one-word spelling 'adondequiera' the MX preference? IT REVIEWER: confirm the obligatory 'tu' — the entire bridge rests on it, and if Italians routinely drop it in speech the entry needs rewriting."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

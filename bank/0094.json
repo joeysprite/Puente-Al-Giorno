@@ -72,12 +72,12 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "draft",
+    "status": "retired",
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Rare case where both languages independently chose tailoring for slander."
+    "notes": "RETIRED 2026-12-02: Reviewer 2026-12-02: \"NEVER HEARD\". This was one of four entries whose Italian half came from Claude's recall with no source — the others are 0097, 0104, 0105, all three of which the reviewer ticked. ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Rare case where both languages independently chose tailoring for slander."
   },
   "createdOn": "2026-07-21",
-  "retiredReason": null
+  "retiredReason": "Reviewer 2026-12-02: \"NEVER HEARD\". This was one of four entries whose Italian half came from Claude's recall with no source — the others are 0097, 0104, 0105, all three of which the reviewer ticked."
 }

@@ -73,9 +73,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 15). CAME IN MARKED 'NO TRAP FOUND — word-for-word identical'; a second pass found the dai ambiguity, which only appears in the imperative. THAT MEANS THE ENTRY'S CONTENT IS NOT IN ITS OWN CITATION FORM — it.text is the infinitive 'dare tempo al tempo' but the trap lives in 'dai tempo al tempo'. Either the citation form should change to the imperative (which is how the phrase is usually heard) or the bridge is teaching something adjacent to the entry. IT REVIEWER, please advise which form should be the headword. If you say the infinitive is correct as the citation, this entry probably drops back to trap-free and should be treated like 0282. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"you can use it at the imperative but also as you used it it's ok\". The infinitive citation form is fine. Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 15). CAME IN MARKED 'NO TRAP FOUND — word-for-word identical'; a second pass found the dai ambiguity, which only appears in the imperative. THAT MEANS THE ENTRY'S CONTENT IS NOT IN ITS OWN CITATION FORM — it.text is the infinitive 'dare tempo al tempo' but the trap lives in 'dai tempo al tempo'. Either the citation form should change to the imperative (which is how the phrase is usually heard) or the bridge is teaching something adjacent to the entry. IT REVIEWER, please advise which form should be the headword. If you say the infinitive is correct as the citation, this entry probably drops back to trap-free and should be treated like 0282. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

@@ -72,9 +72,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 18). SOURCES NOT HUMAN-VERIFIED — standard headword URLs, not opened. RAE should carry 'ser un hacha' under `hacha`; Treccani should carry 'in gamba' under `gamba`. SCOPE MISMATCH IS DELIBERATE AND IS THE ENTRY'S POINT, but it is also the entry's weakness: ser un hacha is domain-bound, essere in gamba is person-general, so they are not clean equivalents. If the reviewers judge the gap too wide to call a pairing, the alternates logged in CANDIDATES.md are 'ser un crack' and 'estar espabilado' for the general-competence sense. ES REVIEWER: (1) is 'ser un hacha' current in MX or does it read dated next to 'ser un crack'/'ser una fiera'? A WordReference thread flagged it as traditional. (2) regions set to mx+es only, pending your call. IT REVIEWER: is the farewell use 'sta' in gamba' still live, or generational? It carries the second interference note."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"'Sta in gamba' never heard\". Drop the farewell sense and the interference note built on it. Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 18). SOURCES NOT HUMAN-VERIFIED — standard headword URLs, not opened. RAE should carry 'ser un hacha' under `hacha`; Treccani should carry 'in gamba' under `gamba`. SCOPE MISMATCH IS DELIBERATE AND IS THE ENTRY'S POINT, but it is also the entry's weakness: ser un hacha is domain-bound, essere in gamba is person-general, so they are not clean equivalents. If the reviewers judge the gap too wide to call a pairing, the alternates logged in CANDIDATES.md are 'ser un crack' and 'estar espabilado' for the general-competence sense. ES REVIEWER: (1) is 'ser un hacha' current in MX or does it read dated next to 'ser un crack'/'ser una fiera'? A WordReference thread flagged it as traditional. (2) regions set to mx+es only, pending your call. IT REVIEWER: is the farewell use 'sta' in gamba' still live, or generational? It carries the second interference note."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

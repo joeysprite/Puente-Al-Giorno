@@ -1,6 +1,6 @@
 # Stage 2 — source verification worksheet
 
-**97 citations across 240 entries.** Generated 2026-11-28.
+**91 citations across 230 entries.** Generated 2026-12-02.
 
 Only `jf` can sign this gate. Grouped by dictionary so you open each site once.
 
@@ -19,13 +19,12 @@ reviewers judge that — just whether the citation holds.
 
 ---
 
-## RAE (DLE) — 97 citations
+## RAE (DLE) — 91 citations
 
 | ✓ | id | lang | headword | claim the page must support | url |
 |---|---|---|---|---|---|
 | [ ] | 0068 | es | **madre** | Good heavens; oh my — surprise, dismay, awe. | https://dle.rae.es/madre |
 | [ ] | 0070 | es | **vivir** | The cry of the Grito, on the night of 15 September. | https://dle.rae.es/vivir |
-| [ ] | 0094 | es | **traje** | To badmouth someone in their absence; to run them down. | https://dle.rae.es/traje |
 | [ ] | 0097 | es | **latín** | To be shrewd; to be nobody's fool. | https://dle.rae.es/lat%C3%ADn |
 | [ ] | 0100 | es | **año** | New Year's greeting. | https://dle.rae.es/a%C3%B1o |
 | [ ] | 0104 | es | **pañuelo** | It's a small world — said on an unexpected coincidence. | https://dle.rae.es/pañuelo |
@@ -53,7 +52,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0248 | es | **caber** | To be so full of an emotion — usually joy or pride — that you cannot contain it. | https://dle.rae.es/caber |
 | [ ] | 0249 | es | **hueso** | To be tough — a person or problem that resists being dealt with easily. | https://dle.rae.es/hueso |
 | [ ] | 0250 | es | **tomate** | To blush deeply, usually from embarrassment. | https://dle.rae.es/tomate |
-| [ ] | 0252 | es | **demonio** | A violent, howling wind. | https://dle.rae.es/demonio |
 | [ ] | 0253 | es | **ser** | No matter what; one way or another. | https://dle.rae.es/ser |
 | [ ] | 0254 | es | **hacha** | To be extremely good at a particular activity. | https://dle.rae.es/hacha |
 | [ ] | 0256 | es | **ser** | Anyway; whatever — used to wave away details. Also: by any means necessary. | https://dle.rae.es/ser |
@@ -62,7 +60,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0259 | es | **poder** | Maybe; that's possible. | https://dle.rae.es/poder |
 | [ ] | 0260 | es | **serio** | Really? Are you serious? | https://dle.rae.es/serio |
 | [ ] | 0261 | es | **mosca** | For a place to be completely silent. | https://dle.rae.es/mosca |
-| [ ] | 0262 | es | **castaña** | To sort out a difficult situation, typically one someone else created. | https://dle.rae.es/casta%C3%B1a |
 | [ ] | 0263 | es | **volar** | To go somewhere or do something in great haste. | https://dle.rae.es/volar |
 | [ ] | 0264 | es | **bocanada** | To take a deep breath of air; by extension, to step out for a break. | https://dle.rae.es/bocanada |
 | [ ] | 0265 | es | **vaso** | To take the optimistic view of a situation. | https://dle.rae.es/vaso |
@@ -96,7 +93,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0300 | es | **oro** | Impressive appearances often hide something less valuable. | https://dle.rae.es/oro |
 | [ ] | 0302 | es | **cabra** | People revert to their true nature, however they have been trained or dressed up. | https://dle.rae.es/cabra |
 | [ ] | 0304 | es | **querer** | If you genuinely want something, you will find a way. | https://dle.rae.es/querer |
-| [ ] | 0306 | es | **mano** | Hand in hand; holding hands, literally or figuratively. | https://dle.rae.es/mano |
 | [ ] | 0307 | es | **paso** | Step by step; one stage at a time. | https://dle.rae.es/paso |
 | [ ] | 0308 | es | **tarde** | Sooner or later; it will happen eventually. | https://dle.rae.es/tarde |
 | [ ] | 0309 | es | **vísteme despacio, que tengo prisa** | The more urgent something is, the more carefully it has to be done. | https://dle.rae.es/vestir |
@@ -104,7 +100,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0311 | es | **agarrado** | To be mean with money; to avoid paying whenever possible. | https://dle.rae.es/agarrado |
 | [ ] | 0312 | es | **rey** | The Three Wise Men — Melchior, Caspar, and Balthasar — who in Spanish and Latin American tradition visit on the night of January 5th bearing gifts. January 6th is their day, and for many families it outweighs Christmas as the real gift-giving occasion. | https://dle.rae.es/rey |
 | [ ] | 0313 | es | **posada** | To take part in the Mexican Advent ritual las posadas (16–24 December): each night a procession reenacts Mary and Joseph's search for shelter, going door to door and singing a call-and-response litany asking to be let in, until one house finally opens and the night's celebration begins. | https://dle.rae.es/posada |
-| [ ] | 0314 | es | **cabalgata** | The evening parade of January 5th in which the Three Kings appear in person — on floats, camels, or horseback — throwing sweets to the crowd along the route. It's the emotional peak of the whole season for children, who wake up to their gifts the next morning. First documented in Alcoy in 1866 (celebrated continuously since 1885), it spread across Spain through the early 20th century, reached Mexico in 1975 (Irapuato), and later Czechia and Poland. | https://dle.rae.es/cabalgata |
 | [ ] | 0315 | es | **noche** | Overnight; suddenly and without warning. | https://dle.rae.es/noche |
 | [ ] | 0316 | es | **un día sí y otro no** | On alternate days; every other day. | https://dle.rae.es/d%C3%ADa |
 | [ ] | 0317 | es | **faltar** | Said sarcastically when one more unwanted thing arrives on top of everything else. | https://dle.rae.es/faltar |
@@ -116,7 +111,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0323 | es | **chispa** | To be visibly, violently angry. | https://dle.rae.es/chispa |
 | [ ] | 0324 | es | **verdad** | To tell someone frankly and angrily what you think of their behaviour. | https://dle.rae.es/verdad |
 | [ ] | 0325 | es | **extrañar** | To feel the absence of someone; to wish they were here. | https://dle.rae.es/extra%C3%B1ar |
-| [ ] | 0326 | es | **maratón** | Mexican colloquial name for the stretch from 12 December (Virgin of Guadalupe) to 6 January (Three Kings): almost four weeks of posadas, parties, and eating, joked about as an endurance event. | https://dle.rae.es/marat%C3%B3n |
 | [ ] | 0327 | es | **aguinaldo** | The year-end bonus Mexican employers must pay by 20 December, by law at least fifteen days' wages. In a posada, 'aguinaldo' is also the small bag of candy and fruit handed to guests. | https://dle.rae.es/aguinaldo |
 | [ ] | 0328 | es | **inocentada** | What you shout after fooling someone on 28 December, Día de los Santos Inocentes, the Spanish-speaking world's prank day. The full line runs 'inocente palomita, que te dejaste engañar'. | https://dle.rae.es/inocentada |
 | [ ] | 0329 | es | **uva** | One grape for each stroke of midnight on 31 December, a wish or a month of luck with each. In Spain it's timed to the bells of the Puerta del Sol on television; Mexico keeps the custom too. | https://dle.rae.es/uva |
@@ -215,7 +209,6 @@ reviewers judge that — just whether the citation holds.
 | 0091 | Estar hasta en la sopa / Essere come il prezzemolo | approved | 0 |
 | 0092 | La última gota que hace rebosar la copa / La goccia che fa traboccare il vaso | approved | 0 |
 | 0093 | Tener mal templada la guitarra / Avere la luna storta | approved | 0 |
-| 0094 | Cortarle un traje a uno / Tagliare i panni addosso a qualcuno | draft | 1 |
 | 0095 | Empezar la casa por el tejado / Mettere il carro davanti ai buoi | approved | 0 |
 | 0096 | Tener telarañas en los ojos / Avere le fette di salame sugli occhi | approved | 0 |
 | 0097 | Saber latín / Saperla lunga | draft | 1 |
@@ -279,7 +272,6 @@ reviewers judge that — just whether the citation holds.
 | 0238 | Por lo general / di solito | approved | 0 |
 | 0239 | De nuevo / di nuovo | draft | 1 |
 | 0240 | En realidad / in realtà | draft | 1 |
-| 0241 | A enemigo que huye, puente de plata / A nemico che fugge, ponti d'oro | needs_review | 0 |
 | 0242 | Tener madera de / Avere i numeri | needs_review | 1 |
 | 0243 | Hacerse como que la virgen le habla / Fare lo gnorri | needs_review | 0 |
 | 0244 | Últimamente / Ultimamente | needs_review | 1 |
@@ -289,8 +281,6 @@ reviewers judge that — just whether the citation holds.
 | 0248 | No caber en sí / Non stare più nella pelle | needs_review | 1 |
 | 0249 | Ser un hueso duro de roer / Essere un osso duro | needs_review | 1 |
 | 0250 | Ponerse rojo como un tomate / Diventare rosso come un peperone | needs_review | 1 |
-| 0251 | Echar agua al mar / Portare acqua al mare | needs_review | 0 |
-| 0252 | Un viento de mil demonios / Un vento del diavolo | needs_review | 1 |
 | 0253 | Sea como sea / Sia come sia | needs_review | 1 |
 | 0254 | Ser un hacha / Essere in gamba | needs_review | 1 |
 | 0255 | Creerse la última Coca-Cola del desierto / Avere la puzza sotto il naso | needs_review | 0 |
@@ -300,7 +290,6 @@ reviewers judge that — just whether the citation holds.
 | 0259 | Puede ser / Può darsi | needs_review | 1 |
 | 0260 | ¿En serio? / Sul serio | needs_review | 1 |
 | 0261 | No oír ni el vuelo de una mosca / Sentire volare una mosca | needs_review | 1 |
-| 0262 | Sacar las castañas del fuego / Togliere le castagne dal fuoco | needs_review | 1 |
 | 0263 | Ir volando / Essere di corsa | needs_review | 1 |
 | 0264 | Tomar una bocanada de aire / Prendere una boccata d'aria | needs_review | 1 |
 | 0265 | Ver el vaso medio lleno / Vedere il bicchiere mezzo pieno | needs_review | 1 |
@@ -315,7 +304,6 @@ reviewers judge that — just whether the citation holds.
 | 0275 | Ser un pedazo de pan / Essere un pezzo di pane | needs_review | 1 |
 | 0276 | Hablar con el corazón en la mano / Avere il cuore in mano | needs_review | 1 |
 | 0277 | El tiempo lo cura todo / Il tempo guarisce tutte le ferite | needs_review | 0 |
-| 0278 | Encomendar las ovejas al lobo / Dare le pecore in custodia al lupo | needs_review | 0 |
 | 0279 | Ver la luz al final del túnel / Vedere la luce in fondo al tunnel | needs_review | 1 |
 | 0280 | Ídem / Idem | needs_review | 1 |
 | 0281 | Tener mariposas en el estómago / Avere le farfalle nello stomaco | needs_review | 1 |
@@ -333,7 +321,6 @@ reviewers judge that — just whether the citation holds.
 | 0293 | Que sea lo que Dios quiera / Che Dio ce la mandi buona | needs_review | 1 |
 | 0294 | Por si sirve de algo / Per quel che vale | needs_review | 0 |
 | 0295 | Meter la cuchara / Metterci il becco | needs_review | 1 |
-| 0296 | Quien espera, desespera / La pentola guardata non bolle mai | needs_review | 0 |
 | 0297 | Para variar / Tanto per cambiare | needs_review | 1 |
 | 0298 | Ciudad natal / Città natale | needs_review | 1 |
 | 0299 | El hábito no hace al monje / L'abito non fa il monaco | needs_review | 0 |
@@ -343,15 +330,13 @@ reviewers judge that — just whether the citation holds.
 | 0303 | Quien siembra vientos recoge tempestades / Chi semina vento raccoglie tempesta | needs_review | 0 |
 | 0304 | Querer es poder / Volere è potere | needs_review | 1 |
 | 0305 | Descubrir el agua tibia / Scoprire l'acqua calda | needs_review | 0 |
-| 0306 | De la mano / Mano nella mano | needs_review | 1 |
 | 0307 | Paso a paso / Passo dopo passo | needs_review | 1 |
 | 0308 | Tarde o temprano / Prima o poi | needs_review | 1 |
-| 0309 | Vísteme despacio que tengo prisa / La gatta frettolosa fece i gattini ciechi | needs_review | 1 |
+| 0309 | Vísteme despacio que tengo prisa / La gatta frettolosa fa i gattini ciechi | needs_review | 1 |
 | 0310 | No entender ni papa / Non capirci un tubo | needs_review | 1 |
 | 0311 | Ser un agarrado / Avere il braccino corto | needs_review | 1 |
 | 0312 | Los Reyes Magos / La Befana | needs_review | 1 |
 | 0313 | Pedir posada / La novena di Natale | needs_review | 1 |
-| 0314 | La cabalgata de Reyes / Il corteo dei Magi | needs_review | 1 |
 | 0315 | De la noche a la mañana / Dall'oggi al domani | needs_review | 1 |
 | 0316 | Un día sí y otro no / Un giorno sì e uno no | needs_review | 1 |
 | 0317 | Lo que faltaba / Ci mancava solo questa | needs_review | 1 |
@@ -363,7 +348,6 @@ reviewers judge that — just whether the citation holds.
 | 0323 | Echar chispas / Avere un diavolo per capello | needs_review | 1 |
 | 0324 | Decirle a alguien cuatro verdades / Dirne quattro a qualcuno | needs_review | 1 |
 | 0325 | Te extraño / Mi manchi | needs_review | 1 |
-| 0326 | El maratón Guadalupe-Reyes / Dall'Immacolata all'Epifania | needs_review | 1 |
 | 0327 | El aguinaldo / La tredicesima | needs_review | 1 |
 | 0328 | ¡Inocente palomita! / Pesce d'aprile! | needs_review | 1 |
 | 0329 | Las doce uvas / Le lenticchie di Capodanno | needs_review | 1 |

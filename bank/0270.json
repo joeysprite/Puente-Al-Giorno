@@ -73,9 +73,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 9). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. HONEST WEIGHT ASSESSMENT: the entry's whole claim is one article. That is real and teachable but thin, and this is the lightest of the trap-bearing freebies. If the bank needs to shed easy entries to stay under the 33% easy-only ceiling, this is a candidate to cut before the others. IT REVIEWER: is 'in un pagliaio' genuinely never heard, or is it a tolerated variant? The entry has nothing left if it is tolerated."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "REWORK (reviewer 2026-12-02): \"I always use 'in un pagliaio'\" — ticked as natural, but my own note said the entry has nothing left if 'in un pagliaio' is tolerated. The ago/pagliaio contrast was the whole content. Ticked for naturalness, empty of teaching. Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 9). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. HONEST WEIGHT ASSESSMENT: the entry's whole claim is one article. That is real and teachable but thin, and this is the lightest of the trap-bearing freebies. If the bank needs to shed easy entries to stay under the 33% easy-only ceiling, this is a candidate to cut before the others. IT REVIEWER: is 'in un pagliaio' genuinely never heard, or is it a tolerated variant? The entry has nothing left if it is tolerated."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

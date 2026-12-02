@@ -1,6 +1,6 @@
 # Stage 2 — source verification worksheet
 
-**93 citations across 240 entries.** Generated 2026-11-28.
+**84 citations across 230 entries.** Generated 2026-12-02.
 
 Only `jf` can sign this gate. Grouped by dictionary so you open each site once.
 
@@ -19,20 +19,18 @@ reviewers judge that — just whether the citation holds.
 
 ---
 
-## Treccani — 93 citations
+## Treccani — 84 citations
 
 | ✓ | id | lang | headword | claim the page must support | url |
 |---|---|---|---|---|---|
 | [ ] | 0037 | it | **gaudio** | A trouble shared is a trouble halved — company in misery genuinely comforts. | https://www.treccani.it/vocabolario/gaudio/ |
 | [ ] | 0068 | it | **mamma** | Good heavens; oh my — surprise, dismay, awe. | https://www.treccani.it/vocabolario/mamma/ |
 | [ ] | 0070 | it | **viva** | Patriotic cry, heard on 2 June. | https://www.treccani.it/vocabolario/viva/ |
-| [ ] | 0094 | it | **panno** | To badmouth someone in their absence; to run them down. | https://www.treccani.it/vocabolario/panno/ |
 | [ ] | 0097 | it | **sapere** | To be shrewd; to know more than one lets on. | https://www.treccani.it/vocabolario/sapere1/ |
 | [ ] | 0100 | it | **buono** | New Year's greeting. | https://www.treccani.it/vocabolario/buono/ |
 | [ ] | 0104 | it | **mondo** | It's a small world. | https://www.treccani.it/vocabolario/mondo/ |
 | [ ] | 0105 | it | **paese** | To tell someone to get lost. | https://www.treccani.it/vocabolario/paese/ |
 | [ ] | 0110 | it | **augurio** | Mother's Day greeting. | https://www.treccani.it/vocabolario/augurio/ |
-| [ ] | 0241 | it | **ponte** | Ease the withdrawal of an adversary who is already leaving; a cornered opponent fights harder. | https://www.treccani.it/vocabolario/ponte/ |
 | [ ] | 0242 | it | **numero** | To have the qualities and credentials something calls for — for the figures to add up in your favour. | https://www.treccani.it/vocabolario/numero_(Sinonimi-e-Contrari)/ |
 | [ ] | 0243 | it | **gnorri** | To feign ignorance — to pretend you don't know or don't follow, when you do. | https://www.treccani.it/vocabolario/gnorri_(Sinonimi-e-Contrari)/ |
 | [ ] | 0244 | it | **ultimaménte** | In the period just before now; recently. | https://www.treccani.it/vocabolario/ultimamente/ |
@@ -42,8 +40,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0248 | it | **pelle** | To be unable to contain one's excitement or impatience. | https://www.treccani.it/vocabolario/pelle/ |
 | [ ] | 0249 | it | **osso** | To be tough — a person or obstacle that does not give way easily. | https://www.treccani.it/vocabolario/osso/ |
 | [ ] | 0250 | it | **peperone** | To blush deeply, usually from embarrassment. | https://www.treccani.it/vocabolario/peperone/ |
-| [ ] | 0251 | it | **acqua (locuz. «portar acqua al mare»)** | To do something entirely pointless, adding to what is already abundant. | https://www.treccani.it/vocabolario/acqua/ |
-| [ ] | 0252 | it | **diavolo** | A violent, howling wind. | https://www.treccani.it/vocabolario/diavolo/ |
 | [ ] | 0253 | it | **essere** | Be that as it may; in any case. | https://www.treccani.it/vocabolario/essere2/ |
 | [ ] | 0254 | it | **gamba** | To be capable, sharp and dependable — as a person, not only at one task. | https://www.treccani.it/vocabolario/gamba/ |
 | [ ] | 0255 | it | **puzza** | To be snobbish and disdainful, treating others as beneath one. | https://www.treccani.it/vocabolario/puzza/ |
@@ -52,7 +48,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0259 | it | **dare** | Maybe; that's possible. | https://www.treccani.it/vocabolario/dare/ |
 | [ ] | 0260 | it | **serio** | Seriously; for real — as a question, really?, and as an adverb, in earnest. | https://www.treccani.it/vocabolario/serio/ |
 | [ ] | 0261 | it | **mosca** | For a place to be completely silent — used in the negative frame 'si sentirebbe volare una mosca'. | https://www.treccani.it/vocabolario/mosca/ |
-| [ ] | 0262 | it | **castagna** | To sort out a difficult situation for someone else, at one's own cost. | https://www.treccani.it/vocabolario/castagna/ |
 | [ ] | 0263 | it | **corsa** | To be in a hurry. | https://www.treccani.it/vocabolario/corsa/ |
 | [ ] | 0264 | it | **boccata** | To go out briefly for fresh air. | https://www.treccani.it/vocabolario/boccata/ |
 | [ ] | 0265 | it | **bicchiere** | To take the optimistic view of a situation. | https://www.treccani.it/vocabolario/bicchiere/ |
@@ -67,7 +62,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0275 | it | **pane** | To be a thoroughly good-natured, harmless person. | https://www.treccani.it/vocabolario/pane/ |
 | [ ] | 0276 | it | **cuore** | To be openly generous and warm-hearted; to hold nothing back. | https://www.treccani.it/vocabolario/cuore/ |
 | [ ] | 0277 | it | **tempo** | Pain and difficulty fade with time. | https://www.treccani.it/vocabolario/tempo1/ |
-| [ ] | 0278 | it | **lupo** | To put something in the care of the very person likely to destroy it. | https://www.treccani.it/vocabolario/lupo/ |
 | [ ] | 0279 | it | **tunnel** | To begin to see the end of a long difficulty. | https://www.treccani.it/vocabolario/tunnel/ |
 | [ ] | 0280 | it | **idem** | Likewise; same here. | https://www.treccani.it/vocabolario/idem/ |
 | [ ] | 0281 | it | **farfalla** | To feel a nervous flutter, usually from excitement or attraction. | https://www.treccani.it/vocabolario/farfalla/ |
@@ -94,14 +88,12 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0303 | it | **seminare** | Actions that stir up trouble come back multiplied. | https://www.treccani.it/vocabolario/seminare/ |
 | [ ] | 0304 | it | **volere** | If you genuinely want something, you will find a way. | https://www.treccani.it/vocabolario/volere/ |
 | [ ] | 0305 | it | **acqua** | To present something long obvious as though it were a discovery. | https://www.treccani.it/vocabolario/acqua/ |
-| [ ] | 0306 | it | **mano** | Hand in hand; holding hands, literally or figuratively. | https://www.treccani.it/vocabolario/mano/ |
 | [ ] | 0307 | it | **passo** | Step by step; one stage at a time. | https://www.treccani.it/vocabolario/passo1/ |
 | [ ] | 0308 | it | **prima** | Sooner or later; it will happen eventually. | https://www.treccani.it/vocabolario/prima/ |
 | [ ] | 0309 | it | **frettolosa (proverbi)** | The more urgent something is, the more carefully it has to be done. | https://www.treccani.it/vocabolario/ricerca/frettolosa/Sinonimi_e_Contrari/ |
 | [ ] | 0311 | it | **braccio** | To be mean with money; to avoid reaching for one's wallet. | https://www.treccani.it/vocabolario/braccio/ |
 | [ ] | 0312 | it | **befana** | The folk personification of Epiphany (6 January): an old woman who flies on a broomstick and leaves sweets for good children and coal for bad ones on the night of the 5th–6th. The 6th is a national holiday — schools, offices, and many shops close, though supermarkets and malls in larger towns often stay open on reduced, Sunday-style hours. | https://www.treccani.it/vocabolario/befana/ |
 | [ ] | 0313 | it | **novena** | Nine days of prayer and song leading up to Christmas (16–24 December) — the same nine days, marking the nine months Jesus spent in Mary's womb. In its most visible form, especially in the South (Naples, Sicily, Abruzzo), it is carried by travelling zampognari — bagpipers — who play from house to house or in front of nativity scenes; further north it survives mainly as sung prayer inside church. There is no door-to-door 'ask and be turned away' dialogue: the Italian novena is a devotion performed, not a story reenacted. | https://www.treccani.it/vocabolario/novena/ |
-| [ ] | 0314 | it | **corteo** | A single historic Epiphany procession unique to Milan, not a nationwide custom: costumed figures walk from the Duomo to the Basilica di Sant'Eustorgio, pausing to reenact the Magi's encounter with Herod, and ending with gifts laid before a living nativity scene. Documented since 1336, tied to the belief that Sant'Eustorgio once held the Magi's actual relics — mostly carried off to Cologne in the 12th century, with a fragment returned to Milan only in 1903. Most of Italy has no equivalent civic parade for January 6th; the day's popular figure elsewhere is la Befana, not a procession of Kings. | https://www.treccani.it/vocabolario/corteo/ |
 | [ ] | 0315 | it | **oggi** | Overnight; suddenly and without warning. | https://www.treccani.it/vocabolario/oggi/ |
 | [ ] | 0316 | it | **giorno** | On alternate days; every other day. | https://www.treccani.it/vocabolario/giorno/ |
 | [ ] | 0317 | it | **mancare** | Said sarcastically when one more unwanted thing arrives on top of everything else. | https://www.treccani.it/vocabolario/mancare/ |
@@ -112,7 +104,6 @@ reviewers judge that — just whether the citation holds.
 | [ ] | 0323 | it | **diavolo** | To be in a towering rage. | https://www.treccani.it/vocabolario/diavolo/ |
 | [ ] | 0324 | it | **quattro** | To tell someone off bluntly; to say what you have been holding back. | https://www.treccani.it/vocabolario/quattro/ |
 | [ ] | 0325 | it | **mancare** | To feel the absence of someone; to wish they were here. | https://www.treccani.it/vocabolario/mancare/ |
-| [ ] | 0326 | it | **immacolata** | The traditional span of the Italian Christmas season: the tree and presepe go up on 8 December, a national holiday, and come down after 6 January. | https://www.treccani.it/vocabolario/immacolata/ |
 | [ ] | 0327 | it | **tredicesima** | A thirteenth monthly salary paid to employees in December, on top of the twelve regular ones. It is part of the annual salary, spread across the year by contract, not a discretionary bonus. | https://www.treccani.it/enciclopedia/tredicesima_(Dizionario-di-Economia-e-Finanza)/ |
 | [ ] | 0328 | it | **pesce** | What you say after fooling someone on 1 April, Italy's prank day. Children traditionally stick a paper fish on someone's back. | https://www.treccani.it/vocabolario/pesce/ |
 | [ ] | 0329 | it | **lenticchia** | Lentils eaten at the New Year's Eve dinner, usually with cotechino or zampone, because their coin-like shape is said to bring money in the year ahead. | https://www.treccani.it/vocabolario/lenticchia/ |
@@ -211,7 +202,6 @@ reviewers judge that — just whether the citation holds.
 | 0091 | Estar hasta en la sopa / Essere come il prezzemolo | approved | 0 |
 | 0092 | La última gota que hace rebosar la copa / La goccia che fa traboccare il vaso | approved | 0 |
 | 0093 | Tener mal templada la guitarra / Avere la luna storta | approved | 0 |
-| 0094 | Cortarle un traje a uno / Tagliare i panni addosso a qualcuno | draft | 1 |
 | 0095 | Empezar la casa por el tejado / Mettere il carro davanti ai buoi | approved | 0 |
 | 0096 | Tener telarañas en los ojos / Avere le fette di salame sugli occhi | approved | 0 |
 | 0097 | Saber latín / Saperla lunga | draft | 1 |
@@ -275,7 +265,6 @@ reviewers judge that — just whether the citation holds.
 | 0238 | Por lo general / di solito | approved | 0 |
 | 0239 | De nuevo / di nuovo | draft | 0 |
 | 0240 | En realidad / in realtà | draft | 0 |
-| 0241 | A enemigo que huye, puente de plata / A nemico che fugge, ponti d'oro | needs_review | 1 |
 | 0242 | Tener madera de / Avere i numeri | needs_review | 1 |
 | 0243 | Hacerse como que la virgen le habla / Fare lo gnorri | needs_review | 1 |
 | 0244 | Últimamente / Ultimamente | needs_review | 1 |
@@ -285,8 +274,6 @@ reviewers judge that — just whether the citation holds.
 | 0248 | No caber en sí / Non stare più nella pelle | needs_review | 1 |
 | 0249 | Ser un hueso duro de roer / Essere un osso duro | needs_review | 1 |
 | 0250 | Ponerse rojo como un tomate / Diventare rosso come un peperone | needs_review | 1 |
-| 0251 | Echar agua al mar / Portare acqua al mare | needs_review | 1 |
-| 0252 | Un viento de mil demonios / Un vento del diavolo | needs_review | 1 |
 | 0253 | Sea como sea / Sia come sia | needs_review | 1 |
 | 0254 | Ser un hacha / Essere in gamba | needs_review | 1 |
 | 0255 | Creerse la última Coca-Cola del desierto / Avere la puzza sotto il naso | needs_review | 1 |
@@ -296,7 +283,6 @@ reviewers judge that — just whether the citation holds.
 | 0259 | Puede ser / Può darsi | needs_review | 1 |
 | 0260 | ¿En serio? / Sul serio | needs_review | 1 |
 | 0261 | No oír ni el vuelo de una mosca / Sentire volare una mosca | needs_review | 1 |
-| 0262 | Sacar las castañas del fuego / Togliere le castagne dal fuoco | needs_review | 1 |
 | 0263 | Ir volando / Essere di corsa | needs_review | 1 |
 | 0264 | Tomar una bocanada de aire / Prendere una boccata d'aria | needs_review | 1 |
 | 0265 | Ver el vaso medio lleno / Vedere il bicchiere mezzo pieno | needs_review | 1 |
@@ -311,7 +297,6 @@ reviewers judge that — just whether the citation holds.
 | 0275 | Ser un pedazo de pan / Essere un pezzo di pane | needs_review | 1 |
 | 0276 | Hablar con el corazón en la mano / Avere il cuore in mano | needs_review | 1 |
 | 0277 | El tiempo lo cura todo / Il tempo guarisce tutte le ferite | needs_review | 1 |
-| 0278 | Encomendar las ovejas al lobo / Dare le pecore in custodia al lupo | needs_review | 1 |
 | 0279 | Ver la luz al final del túnel / Vedere la luce in fondo al tunnel | needs_review | 1 |
 | 0280 | Ídem / Idem | needs_review | 1 |
 | 0281 | Tener mariposas en el estómago / Avere le farfalle nello stomaco | needs_review | 1 |
@@ -329,7 +314,6 @@ reviewers judge that — just whether the citation holds.
 | 0293 | Que sea lo que Dios quiera / Che Dio ce la mandi buona | needs_review | 1 |
 | 0294 | Por si sirve de algo / Per quel che vale | needs_review | 1 |
 | 0295 | Meter la cuchara / Metterci il becco | needs_review | 1 |
-| 0296 | Quien espera, desespera / La pentola guardata non bolle mai | needs_review | 0 |
 | 0297 | Para variar / Tanto per cambiare | needs_review | 1 |
 | 0298 | Ciudad natal / Città natale | needs_review | 1 |
 | 0299 | El hábito no hace al monje / L'abito non fa il monaco | needs_review | 1 |
@@ -339,15 +323,13 @@ reviewers judge that — just whether the citation holds.
 | 0303 | Quien siembra vientos recoge tempestades / Chi semina vento raccoglie tempesta | needs_review | 1 |
 | 0304 | Querer es poder / Volere è potere | needs_review | 1 |
 | 0305 | Descubrir el agua tibia / Scoprire l'acqua calda | needs_review | 1 |
-| 0306 | De la mano / Mano nella mano | needs_review | 1 |
 | 0307 | Paso a paso / Passo dopo passo | needs_review | 1 |
 | 0308 | Tarde o temprano / Prima o poi | needs_review | 1 |
-| 0309 | Vísteme despacio que tengo prisa / La gatta frettolosa fece i gattini ciechi | needs_review | 1 |
+| 0309 | Vísteme despacio que tengo prisa / La gatta frettolosa fa i gattini ciechi | needs_review | 1 |
 | 0310 | No entender ni papa / Non capirci un tubo | needs_review | 0 |
 | 0311 | Ser un agarrado / Avere il braccino corto | needs_review | 1 |
 | 0312 | Los Reyes Magos / La Befana | needs_review | 1 |
 | 0313 | Pedir posada / La novena di Natale | needs_review | 1 |
-| 0314 | La cabalgata de Reyes / Il corteo dei Magi | needs_review | 1 |
 | 0315 | De la noche a la mañana / Dall'oggi al domani | needs_review | 1 |
 | 0316 | Un día sí y otro no / Un giorno sì e uno no | needs_review | 1 |
 | 0317 | Lo que faltaba / Ci mancava solo questa | needs_review | 1 |
@@ -359,7 +341,6 @@ reviewers judge that — just whether the citation holds.
 | 0323 | Echar chispas / Avere un diavolo per capello | needs_review | 1 |
 | 0324 | Decirle a alguien cuatro verdades / Dirne quattro a qualcuno | needs_review | 1 |
 | 0325 | Te extraño / Mi manchi | needs_review | 1 |
-| 0326 | El maratón Guadalupe-Reyes / Dall'Immacolata all'Epifania | needs_review | 1 |
 | 0327 | El aguinaldo / La tredicesima | needs_review | 1 |
 | 0328 | ¡Inocente palomita! / Pesce d'aprile! | needs_review | 1 |
 | 0329 | Las doce uvas / Le lenticchie di Capodanno | needs_review | 1 |

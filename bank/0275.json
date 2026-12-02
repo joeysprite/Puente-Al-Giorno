@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 6. RESOLVES A COLLISION FLAGGED BY REGISTRY.md: 'ser un pedazo de pan' was mapped to TWO Italian partners — 'essere un pezzo di pane' (CANDIDATES.md Risk 5) and 'buono come il pane' (Freebies 5). This entry takes pezzo di pane as the anchor because pezzo/pedazo are the same word and the same figure, and folds 'buono come il pane' into the bridge as the Italian-only simile variant rather than banking it separately. That closes both rows with one entry. If the multiple-pairings policy is ever switched on, 'buono come il pane' could be split out as its own entry against the same Spanish side. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. IT REVIEWER: are the metaphor and simile forms genuinely both current, and does either dominate? The bridge and both interference notes rest on both being live."
   },
   "createdOn": "2026-08-01",

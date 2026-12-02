@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01. IT SIDE IS THE BEST-SOURCED HALF OF ANY ENTRY IN TODAY'S BATCH: Treccani's Sinonimi e Contrari under `cambiare` lists 'fam., tanto per cambiare ≈ come al solito, come sempre' — the ironic sense recorded as the dictionary sense, not merely as usage. Zanichelli's Aula di lingue corroborates with the same gloss and an almost identical example (ritardo). SOURCES STILL NOT HUMAN-VERIFIED — read from search snippets, not opened. ES SIDE IS THE WEAKER HALF: 'para variar' is unmistakably real and the ironic use is everyday, especially in MX, but I did not confirm that RAE records the ironic reading under `variar` — it may only give the literal sense, in which case the ES citation needs replacing or the asymmetry needs stating. ES REVIEWER: (1) does RAE or any Mexican dictionary record the ironic sense? (2) Is the dry reading as dominant in MX as I have assumed — the example sentence uses it — or is the sincere reading more common in ordinary speech? THE SHARED AMBIGUITY IS THE ENTRY'S REAL TEACHING POINT and it is unusual: most entries here warn about producing the wrong thing, this one warns about MIS-HEARING, which the carousel format may need to handle differently since there is no wrong output to show."
   },
   "createdOn": "2026-08-01",

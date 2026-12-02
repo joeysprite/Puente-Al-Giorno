@@ -71,9 +71,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-11-24 from CANDIDATES.md row 10. SOURCES NOT HUMAN-VERIFIED; the Italian citation points at Treccani's 'sapere' entry, which carries the 'non so che' sub-sense — IT REVIEWER: if there is a better headword, say which. ES REVIEWER: (a) is 'tener ángel' current in MX, or does it read Peninsular? (b) can it be quantified ('tiene mucho ángel') as I imply, or is that Spain only? IT REVIEWER: (a) is 'un certo non so che' still natural or does it read as mannered? (b) ⚑ I CLAIM IT CAN DESCRIBE OBJECTS AND PLACES AS WELL AS PEOPLE, and my example uses a house — if it is only used of people, the example must change and the ES side may not match, since 'tener ángel' is person-only as far as I know."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"used for people and things\". My flagged claim holds — the house example stands and need not change. Drafted by Claude 2026-11-24 from CANDIDATES.md row 10. SOURCES NOT HUMAN-VERIFIED; the Italian citation points at Treccani's 'sapere' entry, which carries the 'non so che' sub-sense — IT REVIEWER: if there is a better headword, say which. ES REVIEWER: (a) is 'tener ángel' current in MX, or does it read Peninsular? (b) can it be quantified ('tiene mucho ángel') as I imply, or is that Spain only? IT REVIEWER: (a) is 'un certo non so che' still natural or does it read as mannered? (b) ⚑ I CLAIM IT CAN DESCRIBE OBJECTS AND PLACES AS WELL AS PEOPLE, and my example uses a house — if it is only used of people, the example must change and the ES side may not match, since 'tener ángel' is person-only as far as I know."
   },
   "createdOn": "2026-11-24",
   "retiredReason": null

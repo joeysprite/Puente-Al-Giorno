@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 18). CAME IN MARKED 'NO TRAP FOUND — shared classical ancestor, parallel structure'. The second pass found the gemination contrast, and this is the strongest of the six trap-free freebies: coccodrillo/cocodrilo is a real spelling error learners make, and it opens onto a systematic difference between the two languages rather than being a one-off. The cross-language examples in the es_to_it note (oficina/ufficio, común/comune, atacar/attaccare) are mine and unsourced — reviewers should confirm they are apt before they ship, since a wrong example in a note about spelling would be unfortunate. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. NOTE FOR SCHEDULING: if the bank ever wants a themed run on orthography, this entry is the natural anchor for it."
   },
   "createdOn": "2026-08-01",

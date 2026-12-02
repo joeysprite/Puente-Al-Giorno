@@ -74,9 +74,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 14). CAME IN AS 'exact twin incl. the horse — freebie'; the audit flagged asymmetric polysemy and this entry is built on it. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened, and this entry needs them more than most: the whole bridge is the claim that RAE carries a 'crux of a dispute' sense under `caballo` that Treccani does not carry under `cavallo`. VERIFY BOTH DICTIONARY ENTRIES DIRECTLY before approval; if Italian turns out to have the dispute sense too, this is a plain twin and the false_friend tag is wrong. IT REVIEWER: can 'cavallo di battaglia' ever name the contested point in an argument? ES REVIEWER: is the dispute sense current in MX or more Peninsular? Both senses are set pan-regional on the ES side pending your answer."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"not used in arguments, just used to underline the specialty of someone\". The answer is no — narrow the meaning to a signature skill. Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 14). CAME IN AS 'exact twin incl. the horse — freebie'; the audit flagged asymmetric polysemy and this entry is built on it. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened, and this entry needs them more than most: the whole bridge is the claim that RAE carries a 'crux of a dispute' sense under `caballo` that Treccani does not carry under `cavallo`. VERIFY BOTH DICTIONARY ENTRIES DIRECTLY before approval; if Italian turns out to have the dispute sense too, this is a plain twin and the false_friend tag is wrong. IT REVIEWER: can 'cavallo di battaglia' ever name the contested point in an argument? ES REVIEWER: is the dispute sense current in MX or more Peninsular? Both senses are set pan-regional on the ES side pending your answer."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

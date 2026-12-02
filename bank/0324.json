@@ -71,8 +71,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-11-24 from CANDIDATES.md row 11. SOURCES NOT HUMAN-VERIFIED. ⚑ BOTH REVIEWERS: THE BRIDGE RESTS ON ONE CLAIM THAT IS MINE — that the Italian ellipsis (dirne quattro, noun omitted) lands harder than the Spanish naming of 'verdades'. It is a reading, not a fact, and if natives do not feel it the entry needs a different bridge or no entry. IT REVIEWER: confirm the clitic placement in my example ('gliene ha dette quattro') and the agreement on 'dette'. ES REVIEWER: is 'cuatro verdades' current in MX, and is 'decir las cuatro verdades' with the article also heard?"
   },
   "createdOn": "2026-11-24",

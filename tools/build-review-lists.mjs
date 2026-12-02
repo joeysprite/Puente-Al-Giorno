@@ -144,7 +144,13 @@ function fileFor(lang) {
   };
 
   if (FULL) {
-    const un = bank.filter((e) => e.review.status !== "approved" && e.review.status !== "retired");
+    // An entry this language's reviewer has already signed does not go back to
+    // them. Without this the Italian packet re-asked all 91 entries signed on
+    // 2026-12-02, which is the fastest way to lose a reviewer's goodwill.
+    const signed = lang === "es" ? "esReviewer" : "itReviewer";
+    const un = bank
+      .filter((e) => e.review.status !== "approved" && e.review.status !== "retired")
+      .filter((e) => !e.review[signed]);
     const dated = un.filter((e) => DUE_BY[e.id]).sort((a, b) => (DUE_BY[a.id][0] < DUE_BY[b.id][0] ? -1 : 1));
     const rest = un.filter((e) => !DUE_BY[e.id]);
     const asked = rest.filter((e) => e.review.status !== "draft" && questionFor(e, lang));

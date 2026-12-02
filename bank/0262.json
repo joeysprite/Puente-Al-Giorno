@@ -72,12 +72,12 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
+    "status": "retired",
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 4 (CANDIDATES.md Top picks 37). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. FLAGGED AS A FREEBIE IN CANDIDATES ('near-exact twin incl. chestnuts') and the freebie audit's standard applies: is the verb swap (sacar/togliere) plus the possible self-rescue asymmetry enough of a trap to earn an entry, or is this a confidence-builder? I lean earn-it, on the verb alone — but the self-rescue claim is MINE AND UNVERIFIED and it is doing half the work. ES REVIEWER: can 'sacar las castañas del fuego' describe getting YOURSELF out of trouble, or is it always for someone else? IT REVIEWER: same question for togliere. If both are other-directed only, the entry drops to a single-verb contrast and should probably be reclassified with the trap-free freebies."
+    "notes": "RETIRED 2026-12-02: Reviewer 2026-12-02: \"never heard\". Drafted by Claude 2026-08-01, batch 4 (CANDIDATES.md Top picks 37). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. FLAGGED AS A FREEBIE IN CANDIDATES ('near-exact twin incl. chestnuts') and the freebie audit's standard applies: is the verb swap (sacar/togliere) plus the possible self-rescue asymmetry enough of a trap to earn an entry, or is this a confidence-builder? I lean earn-it, on the verb alone — but the self-rescue claim is MINE AND UNVERIFIED and it is doing half the work. ES REVIEWER: can 'sacar las castañas del fuego' describe getting YOURSELF out of trouble, or is it always for someone else? IT REVIEWER: same question for togliere. If both are other-directed only, the entry drops to a single-verb contrast and should probably be reclassified with the trap-free freebies."
   },
   "createdOn": "2026-08-01",
-  "retiredReason": null
+  "retiredReason": "Reviewer 2026-12-02: \"never heard\"."
 }

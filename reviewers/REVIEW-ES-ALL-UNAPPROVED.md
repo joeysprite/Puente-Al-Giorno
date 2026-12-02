@@ -1,8 +1,8 @@
 # Spanish review — every unapproved entry
 
-**111 entries.** LatAm-default audience: anything Peninsular-only must say so.
+**101 entries.** LatAm-default audience: anything Peninsular-only must say so.
 
-Generated 2026-11-28.
+Generated 2026-12-02.
 
 This is the whole backlog, not a sample. It is long on purpose — nothing is
 being held back for a later round.
@@ -27,9 +27,8 @@ Do not edit above the boxes, these files are generated.
 
 ---
 
-## Dated — a slot is running filler until these are approved (8)
+## Dated — a slot is running filler until these are approved (7)
 
-- **0326** needed by **2026-12-12**
 - **0313** needed by **2026-12-16**
 - **0327** needed by **2026-12-18**
 - **0291** needed by **2026-12-19**
@@ -37,18 +36,6 @@ Do not edit above the boxes, these files are generated.
 - **0290** needed by **2026-12-25**
 - **0328** needed by **2026-12-28**
 - **0329** needed by **2026-12-31**
-
-### 0326 — El maratón Guadalupe-Reyes
-
-- **lit.** "the Guadalupe-to-Kings marathon"
-- **meaning:** Mexican colloquial name for the stretch from 12 December (Virgin of Guadalupe) to 6 January (Three Kings): almost four weeks of posadas, parties, and eating, joked about as an endurance event.
-- **example:** Ya empezó el maratón Guadalupe-Reyes y no he parado de comer tamales.
-  — *The Guadalupe-Reyes marathon has started and I haven't stopped eating tamales.*
-- **register:** colloquial · **exam:** avoid_in_exam · **regions:** mx · **status:** needs_review
-- ⚑ **REGION:** A Mexican expression; elsewhere the dates mean little as a pair.
-- ⚑ **QUESTION:** confirm register (colloquial) and that the expression is national, not regional.
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
 ### 0313 — Pedir posada
 
@@ -131,21 +118,9 @@ Do not edit above the boxes, these files are generated.
 
 ---
 
-## With a question for you (56)
+## With a question for you (51)
 
 Each of these has a QUESTION line. They are the entries where your answer changes the outcome.
-
-### 0241 — A enemigo que huye, puente de plata
-
-- **lit.** "to an enemy who flees, a bridge of silver"
-- **meaning:** Let a retreating adversary go — smooth their exit instead of chasing them down.
-- **example:** Renunció él solo, así que no tuvimos que despedirlo: a enemigo que huye, puente de plata.
-  — *He quit on his own, so we never had to fire him — let a retreating enemy go.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es · **status:** needs_review
-- ⚑ **REGION:** Attested in Spain (Siglo de Oro sources onward) and current in Mexico. Wider LatAm currency (ar, co) is plausible but unverified — reviewer to extend or trim the list.
-- ⚑ **QUESTION:** (1) Register — both sides read formal to me, more newspaper column than conversation; if either is closer to `literary` or `dated`, say so, since formality is currently set ok_in_exam on both. (2) ES regions — is it live in AR/CO? (3) Is the plural obligatory in Italian, or does the singular 'ponte d'oro' also circulate?
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
 ### 0242 — Tener madera de
 
@@ -247,29 +222,6 @@ Each of these has a QUESTION line. They are the entries where your answer change
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
-### 0251 — Echar agua al mar
-
-- **lit.** "to throw water into the sea"
-- **meaning:** To do something entirely pointless, adding to what is already abundant.
-- **example:** Explicarle las reglas otra vez es echar agua al mar: hace lo que quiere de todos modos.
-  — *Explaining the rules to him again is pointless — he does as he likes regardless.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es · **status:** needs_review
-- ⚑ **REGION:** Wider LatAm currency plausible but unverified — reviewer to extend or trim.
-- ⚑ **QUESTION:** THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Echar agua al mar' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 11). […]
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
-
-### 0252 — Un viento de mil demonios
-
-- **lit.** "a wind of a thousand demons"
-- **meaning:** A violent, howling wind.
-- **example:** Salimos del refugio con un viento de mil demonios que casi nos tira.
-  — *We left the shelter in a howling wind that nearly knocked us over.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** 'de mil demonios' also attaches to frío, ruido, humor — if the frame is productive in MX the same way, say so and the bridge can lean on the parallel frames rather than on wind alone.
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
-
 ### 0253 — Sea como sea
 
 - **lit.** "be it how it may be"
@@ -346,17 +298,6 @@ Each of these has a QUESTION line. They are the entries where your answer change
   — *Do you think she'll make it? —Maybe, if she leaves now.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
 - ⚑ **QUESTION:** (context: (2) Is the subjunctive after 'può darsi che' obligatory in speech, or is the indicative tolerated?) does MX prefer 'puede ser', 'a lo mejor', or 'quizás' in this slot? If 'puede ser' is markedly less frequent in MX the entry may need a different anchor.
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
-
-### 0262 — Sacar las castañas del fuego
-
-- **lit.** "to take the chestnuts out of the fire"
-- **meaning:** To sort out a difficult situation, typically one someone else created.
-- **example:** Siempre acabo yo sacándole las castañas del fuego a mi hermano.
-  — *I always end up pulling my brother's chestnuts out of the fire.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- ⚑ **QUESTION:** can 'sacar las castañas del fuego' describe getting YOURSELF out of trouble, or is it always for someone else?
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
@@ -629,17 +570,6 @@ Each of these has a QUESTION line. They are the entries where your answer change
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
-### 0314 — La cabalgata de Reyes
-
-- **lit.** "the ride/parade of the Kings"
-- **meaning:** The evening parade of January 5th in which the Three Kings appear in person — on floats, camels, or horseback — throwing sweets to the crowd along the route. It's the emotional peak of the whole season for children, who wake up to their gifts the next morning. First documented in Alcoy in 1866 (celebrated continuously since 1885), it spread across Spain through the early 20th century, reached Mexico in 1975 (Irapuato), and later Czechia and Poland.
-- **example:** Toda la familia salió a ver la cabalgata la noche del 5 de enero.
-  — *The whole family went out to watch the parade on the night of January 5th.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es · **status:** needs_review
-- ⚑ **QUESTION:** confirm regions — cabalgatas are also established in Venezuela (1959) and elsewhere; I kept it to mx/es deliberately narrow rather than guess at the full list.
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
-
 ### 0315 — De la noche a la mañana
 
 - **lit.** "from the night to the morning"
@@ -766,7 +696,7 @@ Each of these has a QUESTION line. They are the entries where your answer change
 
 ---
 
-## No question — just your ear (27)
+## No question — just your ear (24)
 
 Nothing outstanding on these. Four ticks each, or a line if something is off.
 
@@ -871,16 +801,6 @@ Nothing outstanding on these. Four ticks each, or a line if something is off.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
-### 0278 — Encomendar las ovejas al lobo
-
-- **lit.** "to entrust the sheep to the wolf"
-- **meaning:** To put something in the care of the very person likely to destroy it.
-- **example:** Lo pusieron a auditar la cuenta que él mismo abrió: encomendar las ovejas al lobo.
-  — *They had him audit the account he opened himself — putting the fox in charge of the henhouse.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
-
 ### 0279 — Ver la luz al final del túnel
 
 - **lit.** "to see the light at the end of the tunnel"
@@ -951,16 +871,6 @@ Nothing outstanding on these. Four ticks each, or a line if something is off.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
-### 0296 — Quien espera, desespera
-
-- **lit.** "whoever waits, despairs"
-- **meaning:** Waiting for something makes it feel as though it will never arrive.
-- **example:** Deja de mirar el horno cada dos minutos: quien espera, desespera.
-  — *Stop checking the oven every two minutes — a watched pot never boils.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
-
 ### 0298 — Ciudad natal
 
 - **lit.** "natal city"
@@ -1011,16 +921,6 @@ Nothing outstanding on these. Four ticks each, or a line if something is off.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 
-### 0306 — De la mano
-
-- **lit.** "of the hand"
-- **meaning:** Hand in hand; holding hands, literally or figuratively.
-- **example:** Salieron del cine de la mano, sin decir nada.
-  — *They came out of the cinema hand in hand, saying nothing.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
-
 ### 0307 — Paso a paso
 
 - **lit.** "step to step"
@@ -1043,7 +943,7 @@ Nothing outstanding on these. Four ticks each, or a line if something is off.
 
 ---
 
-## Early drafts — lower confidence (20)
+## Early drafts — lower confidence (19)
 
 Still marked draft rather than ready. Judge them as freely as the rest; a "this does not work" here saves more time than anywhere else.
 
@@ -1065,16 +965,6 @@ Still marked draft rather than ready. Judge them as freely as the rest; a "this 
   — *Good grief, so much traffic!*
 - **register:** colloquial · **exam:** neutral · **regions:** es, mx · **status:** draft
 - ⚑ **REGION:** Peninsular-leaning; Mexico deploys the madre-family differently and richly (¡a toda madre!, me vale madre, un desmadre) with register hazards everywhere.
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
-
-### 0094 — Cortarle un traje a uno
-
-- **lit.** "to cut someone a suit"
-- **meaning:** To badmouth someone in their absence; to run them down.
-- **example:** En cuanto salió, le cortaron un traje.
-  — *The moment he left they tore him apart.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** draft
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right
 

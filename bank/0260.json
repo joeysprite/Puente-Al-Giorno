@@ -73,9 +73,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 4 (CANDIDATES.md Top picks 32). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened; confirm both dictionaries carry the locution rather than just the adjective. LOW DIFFICULTY BY DESIGN: this is an A2 preposition contrast, deliberately near the easy end. The bank caps easy-only entries at 33%, but this one carries preposition_differs (a high-value tag), so it counts toward the floor rather than the ceiling — flagging in case that feels like gaming the metric. IT REVIEWER: is bare 'sul serio?' as a standalone question as natural as 'davvero?' or does davvero dominate? If davvero is the default reaction word, the ES anchor may be better paired with davvero and this entry rewritten around the adverbial use instead."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"used as much as davvero\". Davvero does not dominate; the entry is not gaming the easy-only metric. Drafted by Claude 2026-08-01, batch 4 (CANDIDATES.md Top picks 32). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened; confirm both dictionaries carry the locution rather than just the adjective. LOW DIFFICULTY BY DESIGN: this is an A2 preposition contrast, deliberately near the easy end. The bank caps easy-only entries at 33%, but this one carries preposition_differs (a high-value tag), so it counts toward the floor rather than the ceiling — flagging in case that feels like gaming the metric. IT REVIEWER: is bare 'sul serio?' as a standalone question as natural as 'davvero?' or does davvero dominate? If davvero is the default reaction word, the ES anchor may be better paired with davvero and this entry rewritten around the adverbial use instead."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

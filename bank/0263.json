@@ -73,9 +73,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 4 (CANDIDATES.md Top picks 38). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened; RAE should carry 'volando' as an adverbial sense under `volar`, Treccani 'di corsa' under `corsa`. THE ESSERE/VADO DISTINCTION IN THE FIRST INTERFERENCE NOTE IS MINE AND UNVERIFIED — I claim 'sono di corsa' is the state and 'vado di corsa' is narrower. IT REVIEWER, please confirm or correct; if both are freely interchangeable, that note should be cut and the auxiliary_trap tag removed with it. ES REVIEWER: 'tengo prisa' vs MX 'llevo prisa' — is the llevar form the MX default? Named in the second interference note without a source."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "UNANSWERED (reviewer 2026-12-02): \"in your question I don't get what is the other expression\" — my question was unclear and needs re-asking. The auxiliary_trap tag stays unresolved. Drafted by Claude 2026-08-01, batch 4 (CANDIDATES.md Top picks 38). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened; RAE should carry 'volando' as an adverbial sense under `volar`, Treccani 'di corsa' under `corsa`. THE ESSERE/VADO DISTINCTION IN THE FIRST INTERFERENCE NOTE IS MINE AND UNVERIFIED — I claim 'sono di corsa' is the state and 'vado di corsa' is narrower. IT REVIEWER, please confirm or correct; if both are freely interchangeable, that note should be cut and the auxiliary_trap tag removed with it. ES REVIEWER: 'tengo prisa' vs MX 'llevo prisa' — is the llevar form the MX default? Named in the second interference note without a source."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

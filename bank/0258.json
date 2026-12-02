@@ -75,8 +75,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 3 (CANDIDATES.md Top picks 30); revised same day on Joe's direction. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. ES SIDE CHANGED FROM THE CANDIDATE ROW: CANDIDATES.md offered 'qué pena / qué lástima' as alternates; lástima is the anchor because it travels reliably and 'qué pena' does not. REGIONAL CLAIMS DELIBERATELY KEPT NON-SPECIFIC per standing editorial principle (see REVIEW_PROCESS.md): sources do converge on 'qué pena' reading as sorry/excuse me in Colombia and leaning toward embarrassment in Mexico, but pinning one reading to one country overstates what anyone can know — usage varies within countries, by register, by generation and by context. The bridge therefore says the phrase is unreliable across borders WITHOUT mapping reading to country. If a reviewer wants to name specific regional facts they are welcome to, and their name goes on it. ONWARD: 'qué pena' as a pan-Hispanic false friend is arguably a stronger entry than this one — logged for Joe, not decided. ES REVIEWER: does the non-specific framing match your experience, or is it too vague to be useful to a learner?"
   },
   "createdOn": "2026-08-01",

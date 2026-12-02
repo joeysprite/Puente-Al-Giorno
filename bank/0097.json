@@ -74,8 +74,8 @@
   "review": {
     "status": "draft",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Content-vs-extent framing; the Italian la is a small grammar lesson in itself."
   },
   "createdOn": "2026-07-21",

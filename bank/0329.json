@@ -76,8 +76,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-11-15 at Joe's request for an Advent/national-traditions December. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person); dates and customs come from press/heritage sources, not RAE/Treccani. Grape-origin stories (Alicante 1909 surplus vs. 1880s Madrid) are disputed, so the entry avoids them. ES REVIEWER: confirm Mexican usage ('fin de año' vs 'Nochevieja'). IT REVIEWER: confirm cotechino/zampone and the coin symbolism."
   }
 }

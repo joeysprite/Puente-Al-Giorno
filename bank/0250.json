@@ -74,9 +74,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 2 of the Top-picks drafting run (CANDIDATES.md Top picks 8). SOURCES NOT HUMAN-VERIFIED — both URLs follow the standard headword pattern for their dictionaries but were not opened; verifiedOn/verifiedBy null on both sides. Confirm RAE actually carries the simile under `tomate` (it may sit under `rojo` instead) and that Treccani's `peperone` entry includes the phrase. FOR THE ES REVIEWER: is 'rojo como un tomate' the MX default, or does MX prefer 'rojo como un jitomate'? That would be a genuine regional split worth recording. FOR THE IT REVIEWER: is 'rosso come un pomodoro' ever heard, or is peperone categorical? The whole first interference note depends on peperone being the only fixed form."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"I always heard rosso come un peperone\". Peperone is categorical; the first interference note holds. Drafted by Claude 2026-08-01, batch 2 of the Top-picks drafting run (CANDIDATES.md Top picks 8). SOURCES NOT HUMAN-VERIFIED — both URLs follow the standard headword pattern for their dictionaries but were not opened; verifiedOn/verifiedBy null on both sides. Confirm RAE actually carries the simile under `tomate` (it may sit under `rojo` instead) and that Treccani's `peperone` entry includes the phrase. FOR THE ES REVIEWER: is 'rojo como un tomate' the MX default, or does MX prefer 'rojo como un jitomate'? That would be a genuine regional split worth recording. FOR THE IT REVIEWER: is 'rosso come un pomodoro' ever heard, or is peperone categorical? The whole first interference note depends on peperone being the only fixed form."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

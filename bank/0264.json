@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 4 (CANDIDATES.md Top picks 39). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. TYPE SET TO `collocation` rather than `idiom`: both sides are close to literal (you really are taking air), and the figurative stretch is small. If reviewers think the Italian's drift toward 'go outside' is figurative enough, it could be `idiom`. THE DRIFT CLAIM IS UNVERIFIED — I state that Italian's phrase is about the errand more than the breath. IT REVIEWER, confirm; the second half of the bridge and the it_to_es note both rest on it. ES REVIEWER: is 'tomar una bocanada de aire' natural in MX, or is 'tomar aire' / 'salir a tomar el aire' the everyday form with bocanada reading slightly literary? If the latter, the ES anchor may be wrong."
   },
   "createdOn": "2026-08-01",

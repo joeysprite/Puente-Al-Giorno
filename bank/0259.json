@@ -74,9 +74,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 3 (CANDIDATES.md Top picks 31). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened; 'può darsi' should sit under `dare` in Treccani but confirm, and RAE may not carry 'puede ser' as a locution at all, in which case the ES side needs a different citation or a corpus source. IT REVIEWER: (1) is 'può essere' genuinely non-idiomatic as a standalone reply, or just less common? The first interference note depends on it. (2) Is the subjunctive after 'può darsi che' obligatory in speech, or is the indicative tolerated? ES REVIEWER: does MX prefer 'puede ser', 'a lo mejor', or 'quizás' in this slot? If 'puede ser' is markedly less frequent in MX the entry may need a different anchor."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "ANSWERED (reviewer 2026-12-02): \"it can be used as standalone\" and \"after PUÒ DARSI you can put both - congiuntivo and indicativo\". The first interference note overstates: the indicative is tolerated, so soften it. Drafted by Claude 2026-08-01, batch 3 (CANDIDATES.md Top picks 31). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened; 'può darsi' should sit under `dare` in Treccani but confirm, and RAE may not carry 'puede ser' as a locution at all, in which case the ES side needs a different citation or a corpus source. IT REVIEWER: (1) is 'può essere' genuinely non-idiomatic as a standalone reply, or just less common? The first interference note depends on it. (2) Is the subjunctive after 'può darsi che' obligatory in speech, or is the indicative tolerated? ES REVIEWER: does MX prefer 'puede ser', 'a lo mejor', or 'quizás' in this slot? If 'puede ser' is markedly less frequent in MX the entry may need a different anchor."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

@@ -73,8 +73,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "ES REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Descubrir el agua tibia' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-01. THE ONE-WORD TEMPERATURE SPLIT IS THE ENTRY: IT calda (hot) vs ES tibia (lukewarm), everything else parallel. SOURCES ARE WEAK ON THE ES SIDE — the citation is a WordReference thread in which a native contrasts 'inventar la pólvora' (Spain) with 'acabas de inventar el hilo negro' and 'tú descubriste el agua tibia' as the forms used where they are. That is native testimony, not a dictionary. Check whether the AML Diccionario de Mexicanismos or DEM carries 'agua tibia' — the same Mexican-authority gap flagged on 0243 and 0295. IT side should be under Treccani `acqua`; not opened, so confirm. COMPETING ES PARTNER, and Joe should decide: 'descubrir/inventar el hilo negro' is at least as Mexican and possibly more common. I chose agua tibia because it produces a near-twin against the Italian and therefore a real one-word trap, where hilo negro would be a divergent-imagery entry instead. Both are defensible; the hilo negro version is logged in CANDIDATES.md rather than banked, so it is not lost. REGIONAL FRAMING kept deliberately non-specific per the standing principle — the note says the image changes elsewhere without mapping a phrase to a country, even though the source does name Spain. ES REVIEWER: sharpen it if you want, and your id carries it. FIFTH acqua/agua entry in the bank (0072, 0092, 0101, 0102 and this) — saturation check before scheduling."
   },
   "createdOn": "2026-08-01",

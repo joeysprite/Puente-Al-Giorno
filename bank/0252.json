@@ -72,12 +72,12 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
+    "status": "retired",
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 12). SOURCES NOT HUMAN-VERIFIED — both are standard headword URLs, not opened. Both dictionaries should carry the intensifier frame under `demonio` / `diavolo` respectively, but confirm the specific wind collocation is attested rather than just the general pattern. FOR THE IT REVIEWER: is 'un vento del diavolo' actually idiomatic, or is the more natural form 'un vento della malora' / 'un ventaccio'? This is the one thing that would sink the entry. FOR THE ES REVIEWER: 'de mil demonios' also attaches to frío, ruido, humor — if the frame is productive in MX the same way, say so and the bridge can lean on the parallel frames rather than on wind alone."
+    "notes": "RETIRED 2026-12-02: Reviewer 2026-12-02: \"never heard\". My own question named this as the one thing that would sink the entry. Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 12). SOURCES NOT HUMAN-VERIFIED — both are standard headword URLs, not opened. Both dictionaries should carry the intensifier frame under `demonio` / `diavolo` respectively, but confirm the specific wind collocation is attested rather than just the general pattern. FOR THE IT REVIEWER: is 'un vento del diavolo' actually idiomatic, or is the more natural form 'un vento della malora' / 'un ventaccio'? This is the one thing that would sink the entry. FOR THE ES REVIEWER: 'de mil demonios' also attaches to frío, ruido, humor — if the frame is productive in MX the same way, say so and the bridge can lean on the parallel frames rather than on wind alone."
   },
   "createdOn": "2026-08-01",
-  "retiredReason": null
+  "retiredReason": "Reviewer 2026-12-02: \"never heard\". My own question named this as the one thing that would sink the entry."
 }

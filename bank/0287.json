@@ -74,8 +74,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-08-01, batch 8 (CANDIDATES.md Freebies 20). CAME IN MARKED 'NO TRAP FOUND — avere/tener, legate/atadas, parallel throughout'. Second pass found the mano/mani vs mano/manos divergence, a shared irregularity that resolves differently in each language. That is genuine and teachable, but note it is a VOCABULARY point riding inside an idiom rather than an idiom point — the phrase itself really is parallel. Joe may reasonably judge that this makes it a grammar entry in disguise. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. Duplicate check: CANDIDATES.md listed 'Avere le mani legate' twice, once in the second IT-reviewer batch and once in Freebies 20; this entry closes both. REGISTRY.md should stop showing it as multi-mapped after regeneration — confirm."
   },
   "createdOn": "2026-08-01",

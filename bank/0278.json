@@ -71,12 +71,12 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
+    "status": "retired",
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 3). SOURCES WEAK ON BOTH SIDES — ES is a bare refranero root URL, IT is a `lupo` headword that may not carry this specific phrasing. THE ITALIAN FORM IS THE MAIN RISK: 'dare le pecore in custodia al lupo' came from the candidate row and I could not confirm it is the standard Italian phrasing. Italians may more naturally say 'affidare le pecore al lupo' or use a different animal frame entirely. IT REVIEWER, THIS DECIDES THE ENTRY: is the phrase as given idiomatic, and if not, what is? If the Italian side needs replacing, the whole encomendar/dare-in-custodia contrast that the bridge rests on may disappear. FIFTH wolf entry across bank and queue (cf. 0039, 0079, and two queued) — saturation check before scheduling."
+    "notes": "RETIRED 2026-12-02: Reviewer 2026-12-02: \"never heard\". Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 3). SOURCES WEAK ON BOTH SIDES — ES is a bare refranero root URL, IT is a `lupo` headword that may not carry this specific phrasing. THE ITALIAN FORM IS THE MAIN RISK: 'dare le pecore in custodia al lupo' came from the candidate row and I could not confirm it is the standard Italian phrasing. Italians may more naturally say 'affidare le pecore al lupo' or use a different animal frame entirely. IT REVIEWER, THIS DECIDES THE ENTRY: is the phrase as given idiomatic, and if not, what is? If the Italian side needs replacing, the whole encomendar/dare-in-custodia contrast that the bridge rests on may disappear. FIFTH wolf entry across bank and queue (cf. 0039, 0079, and two queued) — saturation check before scheduling."
   },
   "createdOn": "2026-08-01",
-  "retiredReason": null
+  "retiredReason": "Reviewer 2026-12-02: \"never heard\"."
 }

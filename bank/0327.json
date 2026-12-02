@@ -75,8 +75,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
     "notes": "Drafted by Claude 2026-11-15 at Joe's request for an Advent/national-traditions December. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person); dates and customs come from press/heritage sources, not RAE/Treccani. Legal minimum (15 days' wages, by 20 Dec, LFT art. 87) is from press/legal summaries; a 2026 proposal to raise it was pending, so keep the figure out of captions if it changes. ES REVIEWER: confirm the posada candy-bag sense is current MX usage. IT REVIEWER: confirm 'mancia' as the gift/tip contrast."
   }
 }
