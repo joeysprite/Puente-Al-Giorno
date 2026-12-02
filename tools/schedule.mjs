@@ -216,7 +216,13 @@ function placeInWindow(slots, anchor, k) {
 // ─────────────────────────────────────────────────────────── the scheduler
 
 export function buildYear(year, bank, eventsFile, overridesFile, opts = {}) {
-  const WEEKEND = opts.weekend === true;
+  // The product posts six days a week; Sunday mirrors Saturday. That is the
+  // real cadence, so it is the default, and the seven-day behaviour is the one
+  // you have to ask for. Getting this backwards overstated how hard the bank
+  // was working: at 127 entries a 365-slot year shows each card 2.9x, a
+  // 313-slot year 2.5x, and every rotation target computed the old way was
+  // ~52 entries too high.
+  const WEEKEND = opts.weekend !== false;
   const notes = [];
   const schedule = new Map(); // dateIso -> { id, reason }
   const days = daysInYear(year);
@@ -593,6 +599,10 @@ export function check(year, bank, result, EVENTS, OVERRIDES, opts = {}) {
     if (!a || !b || a.id !== b.id) continue;
     const deliberate = (s) => s.reason.startsWith("event:") || s.reason === "pin" || s.reason.startsWith("override");
     if (deliberate(a) && deliberate(b)) continue;
+    // The Sunday mirror is a repeat by design — Saturday's card stays up for
+    // the rest of the weekend. Only the Saturday→Sunday direction is allowed,
+    // so a mirror that somehow landed anywhere else still fails.
+    if (b.reason === "weekend (shares Saturday)" && parse(days[i]).getUTCDay() === 0) continue;
     fails.push(`${b.id} on consecutive days ${days[i - 1]} and ${days[i]} (${a.reason} → ${b.reason})`);
   }
 
@@ -620,12 +630,23 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     return i >= 0 ? args[i + 1] : null;
   };
 
-  const weekend = args.includes("--weekend");
+  // --weekend is accepted and ignored: six-day is the default now. --seven-day
+  // is the opt-out, for modelling what a Sunday card would cost.
+  const weekend = !args.includes("--seven-day");
   const result = buildYear(year, BANK, EVENTS, OVERRIDES, { weekend });
   const titles = new Map(BANK.map((e) => [e.id, `${e.es.text} / ${e.it.text}`]));
 
+  // Slots, not days. A Sunday that mirrors Saturday is not a slot the bank has
+  // to fill, and counting it as one is what inflated every target.
+  const slots = [...result.schedule.values()].filter(
+    (v) => v.reason !== "weekend (shares Saturday)"
+  ).length;
+  const per = result.stats.pool ? (slots / result.stats.pool).toFixed(2) : "—";
+
   console.log(`\n── ${year} ── ${result.stats.approved} approved, ${result.stats.pool} in rotation, ` +
-    `${result.stats.dormant} dormant, ${result.stats.cycles} cycles\n`);
+    `${result.stats.dormant} dormant, ${result.stats.cycles} cycles`);
+  console.log(`   ${slots} posting slots${weekend ? " (6/week, Sunday mirrors Saturday)" : " (7/week)"}` +
+    ` — each rotating card appears ${per}x\n`);
 
   if (args.includes("--check")) {
     if (result.stats.approved === 0) {
