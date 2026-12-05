@@ -1,8 +1,8 @@
-# Saturday — check the citations on the 90 Italian-signed entries
+# Saturday — check the citations on the 95 Italian-signed entries
 
-**176 citations, four sittings, one site open at a time.** Generated 2026-12-03.
+**186 citations, four sittings, one site open at a time.** Generated 2026-12-03.
 
-These 90 entries already passed the Italian reviewer. Once their citations
+These 95 entries already passed the Italian reviewer. Once their citations
 are checked, the **only** thing between each of them and approval is the
 Spanish reviewer. That is the highest-yield work in the queue.
 
@@ -13,14 +13,14 @@ signatures.
 
 | sitting | site | citations |
 |---|---|---|
-| 1 | RAE (DLE) | 80 |
-| 2 | Treccani | 73 |
+| 1 | RAE (DLE) | 85 |
+| 2 | Treccani | 78 |
 | 3 | De Mauro | 17 |
 | 4 | Cervantes | 6 |
 
 
 ---
-## RAE (DLE) — 80
+## RAE (DLE) — 85
 
 1. [ ] <https://dle.rae.es/madre> — **madre** — Good heavens; oh my — surprise, dismay, awe.  *(0068 es)*
 2. [ ] <https://dle.rae.es/lat%C3%ADn> — **latín** — To be shrewd; to be nobody's fool.  *(0097 es)*
@@ -102,9 +102,14 @@ signatures.
 78. [ ] <https://dle.rae.es/aguinaldo> — **aguinaldo** — The year-end bonus Mexican employers must pay by 20 December, by law at least fifteen days' wages. In a posada, 'aguinaldo' is also the small bag of candy and fruit handed to guests.  *(0327 es)*
 79. [ ] <https://dle.rae.es/inocentada> — **inocentada** — What you shout after fooling someone on 28 December, Día de los Santos Inocentes, the Spanish-speaking world's prank day. The full line runs 'inocente palomita, que te dejaste engañar'.  *(0328 es)*
 80. [ ] <https://dle.rae.es/uva> — **uva** — One grape for each stroke of midnight on 31 December, a wish or a month of luck with each. In Spain it's timed to the bells of the Puerta del Sol on television; Mexico keeps the custom too.  *(0329 es)*
+81. [ ] <https://dle.rae.es/posada> — **posada** — To take part in the Mexican Advent ritual las posadas.  *(0313 es)*
+82. [ ] <https://dle.rae.es/pascua> — **pascua** — To be thoroughly cheerful and pleased.  *(0288 es)*
+83. [ ] <https://dle.rae.es/pan> — **pan** — Tediously long — of a thing, an occasion, or a person's height.  *(0289 es)*
+84. [ ] <https://dle.rae.es/vivir> — **vivir** — The cry of the Grito, on the night of 15 September.  *(0070 es)*
+85. [ ] <https://dle.rae.es/chispa> — **chispa** — To be visibly, violently angry.  *(0323 es)*
 
 ---
-## Treccani — 73
+## Treccani — 78
 
 1. [ ] <https://www.treccani.it/vocabolario/gaudio/> — **gaudio** — A trouble shared is a trouble halved — company in misery genuinely comforts.  *(0037 it)*
 2. [ ] <https://www.treccani.it/vocabolario/mamma/> — **mamma** — Good heavens; oh my — surprise, dismay, awe.  *(0068 it)*
@@ -179,6 +184,11 @@ signatures.
 71. [ ] <https://www.treccani.it/enciclopedia/tredicesima_(Dizionario-di-Economia-e-Finanza)/> — **tredicesima** — A thirteenth monthly salary paid to employees in December, on top of the twelve regular ones. It is part of the annual salary, spread across the year by contract, not a discretionary bonus.  *(0327 it)*
 72. [ ] <https://www.treccani.it/vocabolario/pesce/> — **pesce** — What you say after fooling someone on 1 April, Italy's prank day. Children traditionally stick a paper fish on someone's back.  *(0328 it)*
 73. [ ] <https://www.treccani.it/vocabolario/lenticchia/> — **lenticchia** — Lentils eaten at the New Year's Eve dinner, usually with cotechino or zampone, because their coin-like shape is said to bring money in the year ahead.  *(0329 it)*
+74. [ ] <https://www.treccani.it/vocabolario/novena/> — **novena** — Nine days of prayer and song leading up to Christmas (16–24 December).  *(0313 it)*
+75. [ ] <https://www.treccani.it/vocabolario/pasqua/> — **pasqua** — To be thoroughly cheerful and pleased.  *(0288 it)*
+76. [ ] <https://www.treccani.it/vocabolario/quaresima/> — **quaresima** — Tediously long; also of a slow person, or a very tall thin one.  *(0289 it)*
+77. [ ] <https://www.treccani.it/vocabolario/viva/> — **viva** — Patriotic cry, heard on 2 June.  *(0070 it)*
+78. [ ] <https://www.treccani.it/vocabolario/diavolo/> — **diavolo** — To be in a towering rage.  *(0323 it)*
 
 ---
 ## De Mauro — 17
