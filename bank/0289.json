@@ -50,7 +50,7 @@
     ]
   },
   "bridge": {
-    "note": "Two ways of measuring tedium, and each language reached for the deprivation it knew best. Italy counts the forty days of Lent — a stretch of time defined by what you are not allowed to have. Spain counts a single day without bread, which is shorter on the calendar and worse in the imagination. Both then do the same odd thing with the phrase: it stops being about time at all and starts describing people, the slow ones and the tall thin ones alike.",
+    "note": "Two ways of measuring tedium, and each language reached for the deprivation it knew best. Italy counts the forty days of Lent — a stretch of time defined by what you are not allowed to have. Spain counts a single day without bread, which is shorter on the calendar and worse in the imagination. Both then do the same odd thing with the phrase: it stops being about time at all and starts describing people, the slow ones and the tall thin ones alike. The Italian reviewer reports that only grandparents use this.",
     "tags": [
       "shared_metaphor",
       "interference_risk"
@@ -81,9 +81,9 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-08-01, seasonal batch. THE ITALIAN SIDE IS WELL SOURCED: Treccani's `quaresima` entry carries 'lungo come la q.' explicitly, glossed as something long and tiresome, or a slow person, or a very tall thin one — the same three-way extension I have given the Spanish. SOURCES NOT HUMAN-VERIFIED nonetheless — read from a search snippet. THE SPANISH SIDE IS THE WEAK HALF: 'más largo que un día sin pan' is widely known but I did not confirm an RAE citation, and the claim that it extends to describing people the way the Italian does is MINE AND UNVERIFIED. ES REVIEWER, that parallel is half the bridge — does 'más largo que un día sin pan' describe a tall thin person in MX, or only a long event? If only events, the last sentence of the bridge needs cutting. NOTE ON PAIRING CHOICE: Italian's Lent phrase has no Spanish Lent equivalent I could find, so this is a divergent-imagery pairing rather than a calendar twin — which is the honest way to handle Lent, since Cuaresma and Quaresima are cognates that generate no idiom pair of their own."
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-02",
+    "notes": "Drafted by Claude 2026-08-01, seasonal batch. THE ITALIAN SIDE IS WELL SOURCED: Treccani's `quaresima` entry carries 'lungo come la q.' explicitly, glossed as something long and tiresome, or a slow person, or a very tall thin one — the same three-way extension I have given the Spanish. SOURCES NOT HUMAN-VERIFIED nonetheless — read from a search snippet. THE SPANISH SIDE IS THE WEAK HALF: 'más largo que un día sin pan' is widely known but I did not confirm an RAE citation, and the claim that it extends to describing people the way the Italian does is MINE AND UNVERIFIED. ES REVIEWER, that parallel is half the bridge — does 'más largo que un día sin pan' describe a tall thin person in MX, or only a long event? If only events, the last sentence of the bridge needs cutting. NOTE ON PAIRING CHOICE: Italian's Lent phrase has no Spanish Lent equivalent I could find, so this is a divergent-imagery pairing rather than a calendar twin — which is the honest way to handle Lent, since Cuaresma and Quaresima are cognates that generate no idiom pair of their own.\n\nITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-12-05 that currency-only objections ship with a note in the bridge (same rule as the other 26). Signed on that basis."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

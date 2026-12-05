@@ -832,11 +832,11 @@ to verify, never to draft from.
 | 79 | A buon intenditor poche parole | — | **logged** | L109 |
 | 80 | Meglio un uovo oggi che una gallina domani | — | **banked 0052** | — |
 | 81 | La fortuna aiuta gli audaci | la fortuna favorece a los audaces | attested | Both from Virgil's *audentes fortuna iuvat*. IT *aiuta* vs ES *favorece* — a real difference in what fortune does. Duplicated by the book at #88. |
-| 82 | La fortuna è cieca | la suerte es ciega | attested | Confirmed attested 2026-08-30. Banked 0230 already covers the *fortuna/suerte* split, which is the better observation — check saturation. |
+| 82 | La fortuna è cieca, ma la sfiga ci vede bene | la fortuna es ciega / la suerte es ciega | **queued 2026-12-05 (Joe)** | Italian reviewer volunteered the full form 2026-12-02: proverb + the modern comic sequel *ma la sfiga ci vede bene* (bad luck sees fine). Italian sequel attested in running text (also *ci vede benissimo*). Spanish has the proverb in the refranero (*Si la fortuna no fuera ciega…*, *Como la fortuna es ciega y loca…*) but no comic sequel was found. **That asymmetry is the bridge**: Italian added a punchline, Spanish kept the proverb plain. Alternative partner considered: *a perro flaco, todo son pulgas* (misfortune piles on the vulnerable) matches the sequel's sense, but overlaps 0271 *llueve sobre mojado / piove sempre sul bagnato*. Saturation check vs 0230 *por suerte / per fortuna* still applies. Joe confirms drafted candidates with his own research, no second IT pass. |
 | 83 | La fortuna gira | — | form? | ⚑ **My discard was wrong.** *La ruota della fortuna gira* is attested; the book printed a shortened form. Draft the wheel form. |
 | 84 | Ogni medaglia ha il suo rovescio | toda moneda tiene dos caras | attested | IT names only the *reverse*; ES counts *two faces*. Verify equivalence before pairing. |
 | 85 | Il destino fa le carte | — | doubtful? | ⚑ Recheck — luck-chapter discards are unreliable, see header. |
-| 86 | Il caso ci vede benissimo | — | doubtful? | ⚑ Recheck. Note *la fortuna è cieca ma la sfiga ci vede benissimo* is an attested modern comic variant — the book may have mangled it. |
+| 86 | Il caso ci vede benissimo | — | **merged into #82** | The book mangled *la fortuna è cieca ma la sfiga ci vede benissimo*; the real form is queued as #82. |
 | 87 | La fortuna è come il vetro: quando brilla, si rompe | — | doubtful? | ⚑ Recheck. |
 | 88 | La fortuna bacia chi osa | — | doubtful? | Duplicates #81. |
 | 89 | Il fato è beffardo | — | doubtful? | ⚑ Recheck. |
