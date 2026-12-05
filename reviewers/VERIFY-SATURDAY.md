@@ -16,7 +16,7 @@ signatures.
 | 1 | RAE (DLE) | 85 |
 | 2 | Treccani | 78 |
 | 3 | De Mauro | 17 |
-| 4 | Cervantes | 6 |
+| 4 | Cervantes → RAE | 6 |
 
 
 ---
@@ -212,11 +212,17 @@ signatures.
 17. [ ] <https://dizionario.internazionale.it/parola/tubo> — **tubo** — To understand nothing at all of what is being said.  *(0310 it)*
 
 ---
-## Cervantes — 6
+## Cervantes — 6 → check on RAE instead
 
-1. [ ] <https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=58798&Lng=0> — **ficha 58798** — Shared misfortune is a fool's comfort — dismissing the solace of company in misery.  *(0037 es)*
-2. [ ] <https://cvc.cervantes.es/lengua/refranero/> — **el tiempo lo cura todo** — Pain and difficulty fade with time.  *(0277 es)*
-3. [ ] <https://cvc.cervantes.es/lengua/refranero/> — **no hay dos sin tres** — Things that have happened twice tend to happen a third time.  *(0283 es)*
-4. [ ] <https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=58589> — **el hábito no hace al monje** — Outward appearance does not tell you what someone actually is.  *(0299 es)*
-5. [ ] <https://cvc.cervantes.es/lengua/refranero/> — **del dicho al hecho hay mucho trecho** — Saying you will do something is a long way from doing it.  *(0301 es)*
-6. [ ] <https://cvc.cervantes.es/lengua/refranero/> — **quien siembra vientos recoge tempestades** — Actions that stir up trouble come back multiplied.  *(0303 es)*
+The Cervantes refranero links aren't loading, and four of the six only ever
+pointed at its home page. Try these RAE pages instead: look for the saying
+in bold on the page (refranes are listed near the bottom of the entry).
+Tick if it's there with that meaning; write `absent` if not. I'll switch the
+source to whatever you confirm.
+
+1. [ ] <https://dle.rae.es/mal> — **mal de muchos, consuelo de tontos** — Shared misfortune is a fool's comfort.  *(0037 es)*
+2. [ ] <https://dle.rae.es/tiempo> — **el tiempo lo cura todo** — Pain and difficulty fade with time.  *(0277 es)*
+3. [ ] <https://dle.rae.es/dos> — **no hay dos sin tres** — Things that have happened twice tend to happen a third time.  *(0283 es)*
+4. [ ] <https://dle.rae.es/h%C3%A1bito> — **el hábito no hace al monje** — Outward appearance does not tell you what someone actually is.  *(0299 es)*
+5. [ ] <https://dle.rae.es/dicho> — **del dicho al hecho hay mucho trecho** — Saying you will do something is a long way from doing it.  *(0301 es)*
+6. [ ] <https://dle.rae.es/viento> — **quien siembra vientos recoge tempestades** — Actions that stir up trouble come back multiplied.  *(0303 es)*
