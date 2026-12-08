@@ -2639,3 +2639,5 @@ its plan: pair it with the noun *sobremesa*.)
 
 The open question from the "Unmatched" section still stands: does the bank
 ship single-sided cards? The schema assumes two sides.
+
+**Deferred (Joe, 2026-12-08):** revisit single-sided cards after the Spanish reviewer's feedback comes back. Until then these nine stay parked.
