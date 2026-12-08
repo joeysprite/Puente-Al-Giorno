@@ -2591,3 +2591,48 @@ Italian halves are unverified sketches; Joe confirms with his own research.
 | ¡Qué chimba! | *Che figata!* | ⚑ **Saturated.** *Che figata* is already the IT half of two queued rows (*¡Qué padre!*, *Está con madre*). Better as one card on regional "cool" (MX *padre*, CO *chimba*, ES *guay*) than a third *figata* pair. No Colombian reviewer. |
 | ¡Qué oso! | *Che disagio!* | **Already queued** as the ES half of *Che disagio!* (marked very strong). Joe's gloss confirms the sense. |
 | Servir coño | — | ⚑ **Held for register.** Vulgar by Joe's source's own warning, and Spain-only. Joe ruled out the sensitive rows before the December packets; this needs his call before drafting. |
+
+---
+
+## Pairing pass over unpaired rows (2026-12-08)
+
+Swept every table for rows with no partner: **111 rows**. Most fall away:
+roughly 30 are book rows that only point at a queued twin elsewhere ("L603"),
+and about 40 are Consonni-book proverbs whose own notes say the form isn't
+attested, is generic, or is literary. **Recommend dropping those ~40 rather
+than pairing them.** What's left is below.
+
+### Partner found and attested (8)
+
+| Unpaired row | Proposed partner | Why it pairs | Evidence |
+|---|---|---|---|
+| Te conozco bacalao aunque vengas disfrazado | ***Ti conosco, mascherina!*** | Both: "I see through your disguise." ES a salt cod in costume, IT a little mask. AR Spanish also has *te conozco mascarita*. | dailyitalianwords (mascherina); Billiken (mascarita) |
+| Amore vecchio non fa ruggine | ***Donde hubo fuego, cenizas quedan*** | Old love endures. IT: it doesn't rust. ES: the ashes are still there. | UPO Patio Colorado; IT form confirmed 2026-08-30 |
+| L'amore non è bello se non è litigarello | ***Amores reñidos son los más queridos*** | **Both rhyme** (bello/litigarello, reñidos/queridos). The old note said no rhyming ES twin existed; there is one. | lifeder; guiainfantil |
+| Hacer buenas migas con alguien | ***Andare / filare d'amore e d'accordo*** | Get on very well. ES crumbs; IT love and agreement. | WordReference; sublearn |
+| Chi si loda, s'imbroda | ***Alabanza en boca propia es vituperio*** | Self-praise backfires. IT rhymes and is folksy; ES is formal and Latinate. | Diario del Sur; Refranero general |
+| Hai voluto la bicicletta? Pedala! | ***El que por su gusto muere, hasta la muerte le sabe*** (or *sarna con gusto no pica*) | You chose it, so don't complain. *Sarna* is gentler: a chosen burden doesn't itch. | UNAM Decires; speakinglatino |
+| L'amore passa, la fame resta | ***Cuando el hambre entra por la puerta, el amor sale por la ventana*** | Poverty outlasts love. ⚑ The Italian is a Consonni-book row, unverified. | Mexico News Daily |
+| Chi dice sempre la verità non ha amici | ***Diciendo las verdades se pierden amistades*** | Truth-tellers lose friends; ES rhymes. ⚑ Italian is a book row, unverified. | *Como dice el dicho* episode title (MX) |
+
+### Strong from recall, not yet checked (6)
+
+| Unpaired row | Proposed partner |
+|---|---|
+| A pensar male si fa peccato, ma spesso si indovina | ***Piensa mal y acertarás*** — near-twin; IT adds the sin |
+| Senza fatica non si ottiene nulla | ***Quien algo quiere, algo le cuesta*** |
+| A stomaco pieno si ragiona meglio | ***Barriga llena, corazón contento*** — IT thinks better, ES feels better |
+| Dopo il dolce viene l'amaro | ***Poco dura la alegría en casa del pobre*** |
+| Il guadagno facile dura poco | ***Lo que fácil viene, fácil se va*** |
+| Estar hecho polvo | ***Essere cotto*** / *stanco morto* — dust vs cooked |
+
+### Still no partner — candidates for an "absence is the lesson" card
+
+*Natale con i tuoi, Pasqua con chi vuoi* · *Mai una gioia!* · *Mi sale il
+crimine!* · *Non me la sento* · *Ecco* · *Nessuna nuova, buona nuova* · *Non
+tutte le ciambelle riescono col buco* · *Il buon giorno si vede dal mattino* ·
+*Que no te digan, que no te cuenten*. (*A tavola non si invecchia* already has
+its plan: pair it with the noun *sobremesa*.)
+
+The open question from the "Unmatched" section still stands: does the bank
+ship single-sided cards? The schema assumes two sides.
