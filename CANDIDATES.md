@@ -2536,3 +2536,28 @@ as a drafting failure mode distinct from being wrong.
 **91 entries now carry `itReviewer`.** Every one of them still needs the Spanish
 reviewer and `jf`'s source signatures — Stage 2 stands at 1 of 203 citations.
 The Italian gate is no longer the constraint; the other two are.
+
+---
+
+## Joe's Spanish intake (2026-12-07)
+
+Six everyday Spanish expressions. **Five are new; one is already in the bank.**
+All five new ones are **Peninsular**, and two of them use the present perfect
+in the Spanish-from-Spain way (*me ha venido*, *se me ha ido*). That matters
+for review: `native-mx-01` may not use them. **`native-es-02`, the Peninsular
+reviewer, has full rights and has never been used. This batch is the case for
+using them.**
+
+Italian halves are sketches from recall and **unverified by design**. Joe
+confirms drafted candidates with his own research (ruling, 2026-12-05).
+
+| Spanish | Italian sketch (unverified) | Assessment |
+|---|---|---|
+| No me da la vida | *Non ho neanche il tempo di respirare* | ES says *life doesn't stretch far enough for me*; IT says *not even time to breathe*. Both measure busyness against a basic act of living. ⚑ Check whether a shorter IT idiom exists. |
+| Me ha venido de perlas | *Mi è capitato a fagiolo* / *è venuto a pennello* | ⚑ **Strongest of the five.** Pearls vs beans for "exactly when I needed it". *A fagiolo* is timing; *a pennello* is fit. Pick the one that matches *de perlas*. |
+| Se me ha ido el santo al cielo | *Mi è passato di mente* / *ho perso il filo* | ES: the saint flew off to heaven. IT has no image this good. *Perdere il filo* covers losing your train of thought, which is the commoner use of the ES. ⚑ Settle which sense the card teaches. |
+| Tengo un cacao (mental) | *Ho la testa nel pallone* | Cocoa vs a football for a muddled head. Good pair if *testa nel pallone* holds. ⚑ ES almost always *cacao mental*; IT *pallone* also means stress or panic, so check overlap. |
+| Estoy a dos velas | *Sono al verde* | Classic pair, and **both may trace to candles**: *al verde* is often explained by the green-dyed base of auction candles. ⚑ Origin stories are contested on both sides, so do not print either without a source. |
+| Dar en el clavo | — | **Already banked: 0008** *Dar en el clavo / Cogliere nel segno*, approved. ⚑ Joe's gloss "I know exactly what to get you" is a situation, not the meaning. The expression means getting something exactly right ("hit the nail on the head"), for example a gift. |
+
+**Yield: 5 new · 1 already banked · 0 sensitive.**
