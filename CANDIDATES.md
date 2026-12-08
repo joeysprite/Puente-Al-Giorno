@@ -749,80 +749,83 @@ removed on my say-so.** Recheck before discarding, especially in the luck chapte
 each needs a Spanish side researched at Stage 0. ES sketches below are starting points
 to verify, never to draft from.
 
+> **2026-12-08:** Joe dropped this book's unattested, generic and literary rows. 62 rows are marked *dropped*, and 10 famous proverbs are marked *already banked* with their entry number. Rows were marked in place so line references elsewhere ("L603") still resolve.
+
+
 | # | Italian | Spanish / sketch | Confidence | Note |
 |---|---|---|---|---|
 | 1 | Chi va piano, va sano e va lontano | — | **logged** | L603 |
 | 2 | L'erba del vicino è sempre più verde | — | **logged** | L277 |
-| 3 | Il tempo è il miglior maestro | — | doubtful? | Attested Italian is *il tempo è galantuomo* — which this book also carries, at #147. Compare the two. |
+| 3 | Il tempo è il miglior maestro | **dropped 2026-12-08** | doubtful? | Attested Italian is *il tempo è galantuomo* — which this book also carries, at #147. Compare the two. |
 | 4 | Sbagliando si impara | de los errores se aprende | attested | Collides with L599 and L632; check the learning cluster isn't oversubscribed. |
 | 5 | Ogni cosa a suo tempo | cada cosa a su tiempo | attested | Near-exact twin. Thin bridge. |
 | 6 | La fretta è cattiva consigliera | las prisas son malas consejeras | attested | Check whether MX prefers singular *la prisa*. |
-| 7 | Chi semina vento raccoglie tempesta | — | **banked 0303** | — |
-| 8 | L'esperienza è la madre della saggezza | — | form? | Attested form is *madre della **scienza***. Also collides with L161's *la paciencia es la madre de la ciencia* — three proverbs competing for one frame. |
+| 7 | Chi semina vento raccoglie tempesta | **already banked: 0303** | **banked 0303** | — |
+| 8 | L'esperienza è la madre della saggezza | **dropped 2026-12-08** | form? | Attested form is *madre della **scienza***. Also collides with L161's *la paciencia es la madre de la ciencia* — three proverbs competing for one frame. |
 | 9 | Chi cerca trova | el que busca, encuentra | attested | IT can be used menacingly; confirm whether ES carries that. |
 | 10 | Non tutto il male vien per nuocere | no hay mal que por bien no venga | attested | ⚑ Strong divergent pair. IT negates the harm's purpose; ES asserts a good outcome. Duplicated by the book at #118. |
 | 11 | Meglio tardi che mai | — | **logged** | L308 |
 | 12 | Chi ben comincia è a metà dell'opera | obra empezada, medio acabada | attested | IT counts from the start, ES from the finish. Verify ES currency in MX. |
 | 13 | Le apparenze ingannano | las apariencias engañan | attested | Exact twin, freebie. Weakened duplicate at #108. |
 | 14 | La pazienza è la virtù dei forti | — | **logged** | L161 |
-| 15 | Chi ha pazienza vince | — | form? | Attested is *chi la dura la vince*. Patience already has two queued rows. |
+| 15 | Chi ha pazienza vince | **dropped 2026-12-08** | form? | Attested is *chi la dura la vince*. Patience already has two queued rows. |
 | 16 | Il mondo è fatto a scale | — | attested | Full form *…c'è chi scende e c'è chi sale* rhymes. ES *la vida da muchas vueltas* uses a wheel — possible divergence. |
-| 17 | Non si può avere tutto | — | doubtful? | Ordinary sentence. Collides with L567. |
+| 17 | Non si può avere tutto | **dropped 2026-12-08** | doubtful? | Ordinary sentence. Collides with L567. |
 | 18 | Ogni promessa è debito | lo prometido es deuda | attested | Near-exact; IT quantifies with *ogni*. |
-| 19 | Chi troppo pensa poco fa | — | doubtful? | Attested neighbour is *chi troppo vuole nulla stringe* (L211, and #146 below). |
+| 19 | Chi troppo pensa poco fa | **dropped 2026-12-08** | doubtful? | Attested neighbour is *chi troppo vuole nulla stringe* (L211, and #146 below). |
 | 20 | Il buon giorno si vede dal mattino | — | attested | No obvious ES twin — likely a divergence entry. |
 | 21 | L'amore è cieco | — | **logged** | L115 |
 | 22 | Al cuor non si comanda | al corazón no se le manda | attested | Check the ES clitic; reviewer decides. |
 | 23 | Lontano dagli occhi, lontano dal cuore | ojos que no ven, corazón que no siente | attested | ⚑ **Top find.** Same two organs, opposite verdict. IT mourns the distance; ES is quietly relieved by it — often said as permission. Real interference risk both ways. |
-| 24 | Chi ama teme | — | attested | Literary and old; confirm current use. |
+| 24 | Chi ama teme | **dropped 2026-12-08** | attested | Literary and old; confirm current use. |
 | 25 | L'amore non è bello se non è litigarello | — | attested | Rhymes (bello/litigarello). No fixed rhyming ES twin found — the asymmetry may be the entry. |
 | 26 | Amore e tosse non si nascondono | el amor y la tos no se pueden ocultar | attested | Verify the ES independently — may be a translation artifact. |
 | 27 | Chi si assomiglia si piglia | Dios los cría y ellos se juntan | attested | ⚑ IT is reflexive and agentless; ES inserts God as the breeder. Agency is the axis. |
-| 28 | Tra moglie e marito non mettere il dito | — | **banked 0058** | — |
+| 28 | Tra moglie e marito non mettere il dito | **already banked: 0058** | **banked 0058** | — |
 | 29 | Amore con amore si paga | amor con amor se paga | attested | Exact twin, freebie. |
-| 30 | (Il) cuore non invecchia | — | attested | Book drops the article. Adjacent to banked 0088/0276 — check saturation. |
+| 30 | (Il) cuore non invecchia | **dropped 2026-12-08** | attested | Book drops the article. Adjacent to banked 0088/0276 — check saturation. |
 | 31 | Il primo amore non si scorda mai | el primer amor nunca se olvida | attested | ⚑ *Scordare* is literally *un-heart*, from *cuore*. That etymology is the entry. |
-| 32 | Matrimonio e melone, non si sa mai come sono | — | form? | Widely attested form is *la moglie e il melone* — about the **wife**. The book's version may be a sanitised rewrite; if the real form is the sexist one, handle as L567. |
+| 32 | Matrimonio e melone, non si sa mai come sono | **dropped 2026-12-08** | form? | Widely attested form is *la moglie e il melone* — about the **wife**. The book's version may be a sanitised rewrite; if the real form is the sexist one, handle as L567. |
 | 33 | L'amore passa, la fame resta | — | doubtful? | — |
-| 34 | Chi troppo ama troppo soffre | — | doubtful? | — |
+| 34 | Chi troppo ama troppo soffre | **dropped 2026-12-08** | doubtful? | — |
 | 35 | Amore vecchio non fa buon brodo | — | **INVERTED** | Attested: *amore vecchio non fa **ruggine***, meaning the opposite — old love endures. Confirmed 2026-08-30. "Buon brodo" appears imported from *gallina vecchia fa buon brodo* (L557). Do not draft the book's form. |
-| 36 | Chi ama davvero perdona | — | doubtful? | — |
-| 37 | L'amore vuole amore | — | doubtful? | — |
-| 38 | Chi ama bene, ama poco | — | doubtful? | Self-contradicting: the book glosses *ama poco* as "loves wisely". It means *loves little*. |
-| 39 | L'amore è come il fuoco | — | doubtful? | Generic simile. |
-| 40 | Chi ama troppo dimentica sé stesso | — | doubtful? | — |
-| 41 | Chi lavora mangia | — | doubtful? | Duplicate of #59. |
+| 36 | Chi ama davvero perdona | **dropped 2026-12-08** | doubtful? | — |
+| 37 | L'amore vuole amore | **dropped 2026-12-08** | doubtful? | — |
+| 38 | Chi ama bene, ama poco | **dropped 2026-12-08** | doubtful? | Self-contradicting: the book glosses *ama poco* as "loves wisely". It means *loves little*. |
+| 39 | L'amore è come il fuoco | **dropped 2026-12-08** | doubtful? | Generic simile. |
+| 40 | Chi ama troppo dimentica sé stesso | **dropped 2026-12-08** | doubtful? | — |
+| 41 | Chi lavora mangia | **dropped 2026-12-08** | doubtful? | Duplicate of #59. |
 | 42 | Il lavoro nobilita l'uomo | el trabajo dignifica | attested | ⚑ Register warning: used ironically in Italian, usually with a joking completion, and sits close to slogans best not evoked. The irony must be in the entry. |
 | 43 | Senza fatica non si ottiene nulla | — | doubtful? | — |
 | 44 | Chi più spende meno spende | — | **logged** | L160 |
-| 45 | Il pane quotidiano non cade dal cielo | — | doubtful? | — |
+| 45 | Il pane quotidiano non cade dal cielo | **dropped 2026-12-08** | doubtful? | — |
 | 46 | Chi ha (un) mestiere non muore di fame | el que tiene oficio no pasa hambre? | attested | Attested with the article in most sources. ES sketch unverified. |
-| 47 | Il lavoro fatto bene si paga due volte | — | doubtful? | — |
-| 48 | Chi non risparmia spreca | — | doubtful? | — |
+| 47 | Il lavoro fatto bene si paga due volte | **dropped 2026-12-08** | doubtful? | — |
+| 48 | Chi non risparmia spreca | **dropped 2026-12-08** | doubtful? | — |
 | 49 | Il guadagno facile dura poco | — | doubtful? | — |
-| 50 | Chi dorme non guadagna | — | **logged** | Variant of banked 0051 (*chi dorme non piglia pesci*). |
+| 50 | Chi dorme non guadagna | **dropped 2026-12-08** | **logged** | Variant of banked 0051 (*chi dorme non piglia pesci*). |
 | 51 | Il bisogno aguzza l'ingegno | la necesidad agudiza el ingenio | attested | Near-exact, cognate for cognate. Thin. |
-| 52 | Chi troppo risparmia nulla gode | — | doubtful? | — |
+| 52 | Chi troppo risparmia nulla gode | **dropped 2026-12-08** | doubtful? | — |
 | 53 | Chi fa da sé fa per tre | — | **logged** | L213 |
-| 54 | A lavoro finito si conta il guadagno | — | doubtful? | — |
-| 55 | Chi vive sperando muore lavorando | — | form? | Attested is *chi di speranza vive, disperato muore*. The colloquial completion of *chi vive sperando…* is vulgar, not *lavorando* — book's form looks bowdlerised. |
-| 56 | Il lavoro non manca mai | — | doubtful? | — |
+| 54 | A lavoro finito si conta il guadagno | **dropped 2026-12-08** | doubtful? | — |
+| 55 | Chi vive sperando muore lavorando | **dropped 2026-12-08** | form? | Attested is *chi di speranza vive, disperato muore*. The colloquial completion of *chi vive sperando…* is vulgar, not *lavorando* — book's form looks bowdlerised. |
+| 56 | Il lavoro non manca mai | **dropped 2026-12-08** | doubtful? | — |
 | 57 | Chi ha fretta perde tempo | vísteme despacio que tengo prisa | form? | ⚑ Weak form. Draft *la gatta frettolosa fa i gattini ciechi* instead — the hurried cat's kittens are born blind. Against the Spanish, that's a strong entry: IT shows the damage, ES the paradox. |
-| 58 | Il lavoro duro forma il carattere | — | doubtful? | — |
+| 58 | Il lavoro duro forma il carattere | **dropped 2026-12-08** | doubtful? | — |
 | 59 | Chi non lavora non mangia | el que no trabaja no come | attested | ⚑ Politically loaded both sides — biblical, later a state slogan in more than one regime, and in Italy the setup for a famous song lyric. Confirm neutral current use. |
-| 60 | Il mestiere fa l'uomo | — | doubtful? | — |
+| 60 | Il mestiere fa l'uomo | **dropped 2026-12-08** | doubtful? | — |
 | 61 | L'appetito vien mangiando | — | **logged** | L114 |
 | 62 | A tavola non si invecchia | — | attested | ⚑ No ES twin — Spanish put this value into a noun instead, *sobremesa*. A proverb against a word is a good card. Contradicted by the book at #71. |
-| 63 | Buon vino fa buon sangue | — | attested | Register risk: reads as endorsing drinking. |
+| 63 | Buon vino fa buon sangue | **dropped 2026-12-08** | attested | Register risk: reads as endorsing drinking. |
 | 64 | A stomaco pieno si ragiona meglio | — | doubtful? | — |
-| 65 | Dove c'è gusto, non c'è perdenza | — | attested | Colloquial. *Perdenza* is rare enough to need glossing. |
-| 66 | In vino veritas | — | **logged** | L626 (as *la verità è nel vino*). ⚑ The book prints the **Latin** as the Italian entry. |
-| 67 | A bocca asciutta non si canta | — | form? | Usually *a gola asciutta*. |
-| 68 | Chi mangia solo si strozza | — | form? | Attested is *chi mangia solo, crepa solo* — dies alone, not chokes. The softening removes the point. |
-| 69 | Buono come il pane | — | **logged** | Closed by banked 0275 (*essere un pezzo di pane*). |
+| 65 | Dove c'è gusto, non c'è perdenza | **dropped 2026-12-08** | attested | Colloquial. *Perdenza* is rare enough to need glossing. |
+| 66 | In vino veritas | **dropped 2026-12-08** | **logged** | L626 (as *la verità è nel vino*). ⚑ The book prints the **Latin** as the Italian entry. |
+| 67 | A bocca asciutta non si canta | **dropped 2026-12-08** | form? | Usually *a gola asciutta*. |
+| 68 | Chi mangia solo si strozza | **dropped 2026-12-08** | form? | Attested is *chi mangia solo, crepa solo* — dies alone, not chokes. The softening removes the point. |
+| 69 | Buono come il pane | **dropped 2026-12-08** | **logged** | Closed by banked 0275 (*essere un pezzo di pane*). |
 | 70 | Il troppo stroppia | lo poco agrada y lo mucho enfada | attested | Both sides rhyme internally — check whether that's real or coincidence. Printed twice by the book (see #114). |
-| 71 | A tavola si invecchia bene | — | doubtful? | Contradicts #62, which is the attested one. |
-| 72 | Chi beve solo acqua ha qualcosa da nascondere | — | attested | A joke saying; register flag. |
+| 71 | A tavola si invecchia bene | **dropped 2026-12-08** | doubtful? | Contradicts #62, which is the attested one. |
+| 72 | Chi beve solo acqua ha qualcosa da nascondere | **dropped 2026-12-08** | attested | A joke saying; register flag. |
 | 73 | Non tutte le ciambelle riescono col buco | — | **logged** | L339 |
 | 74 | Buon vino non ha bisogno di frasca | el buen paño en el arca se vende | attested | Both say quality needs no advertising via a dead commercial custom — the *frasca* was the branch hung out to signal a wine seller. |
 | 75 | Chi ha pane non ha denti | — | **logged** | L595 (fuller chiastic form). |
@@ -830,58 +833,58 @@ to verify, never to draft from.
 | 77 | Dopo il dolce viene l'amaro | — | doubtful? | — |
 | 78 | Non si vive di solo pane | no solo de pan vive el hombre | attested | Both Matthew 4:4 — shared ancestor. ES keeps *el hombre*, IT drops it; that asymmetry is the entry. |
 | 79 | A buon intenditor poche parole | — | **logged** | L109 |
-| 80 | Meglio un uovo oggi che una gallina domani | — | **banked 0052** | — |
+| 80 | Meglio un uovo oggi che una gallina domani | **already banked: 0052** | **banked 0052** | — |
 | 81 | La fortuna aiuta gli audaci | la fortuna favorece a los audaces | attested | Both from Virgil's *audentes fortuna iuvat*. IT *aiuta* vs ES *favorece* — a real difference in what fortune does. Duplicated by the book at #88. |
 | 82 | La fortuna è cieca, ma la sfiga ci vede bene | la fortuna es ciega / la suerte es ciega | **queued 2026-12-05 (Joe)** | Italian reviewer volunteered the full form 2026-12-02: proverb + the modern comic sequel *ma la sfiga ci vede bene* (bad luck sees fine). Italian sequel attested in running text (also *ci vede benissimo*). Spanish has the proverb in the refranero (*Si la fortuna no fuera ciega…*, *Como la fortuna es ciega y loca…*) but no comic sequel was found. **That asymmetry is the bridge**: Italian added a punchline, Spanish kept the proverb plain. Alternative partner considered: *a perro flaco, todo son pulgas* (misfortune piles on the vulnerable) matches the sequel's sense, but overlaps 0271 *llueve sobre mojado / piove sempre sul bagnato*. Saturation check vs 0230 *por suerte / per fortuna* still applies. Joe confirms drafted candidates with his own research, no second IT pass. |
 | 83 | La fortuna gira | — | form? | ⚑ **My discard was wrong.** *La ruota della fortuna gira* is attested; the book printed a shortened form. Draft the wheel form. |
 | 84 | Ogni medaglia ha il suo rovescio | toda moneda tiene dos caras | attested | IT names only the *reverse*; ES counts *two faces*. Verify equivalence before pairing. |
-| 85 | Il destino fa le carte | — | doubtful? | ⚑ Recheck — luck-chapter discards are unreliable, see header. |
-| 86 | Il caso ci vede benissimo | — | **merged into #82** | The book mangled *la fortuna è cieca ma la sfiga ci vede benissimo*; the real form is queued as #82. |
-| 87 | La fortuna è come il vetro: quando brilla, si rompe | — | doubtful? | ⚑ Recheck. |
-| 88 | La fortuna bacia chi osa | — | doubtful? | Duplicates #81. |
-| 89 | Il fato è beffardo | — | doubtful? | ⚑ Recheck. |
-| 90 | La sorte è capricciosa | — | doubtful? | ⚑ Recheck. |
-| 91 | Il destino è scritto | — | doubtful? | ⚑ Recheck. |
-| 92 | Il caso governa metà della vita | — | doubtful? | ⚑ Recheck. |
-| 93 | La fortuna va e viene | — | doubtful? | ⚑ Recheck — *buona fortuna non dura* is attested and adjacent. |
+| 85 | Il destino fa le carte | **dropped 2026-12-08** | doubtful? | ⚑ Recheck — luck-chapter discards are unreliable, see header. |
+| 86 | Il caso ci vede benissimo | **dropped 2026-12-08** | **merged into #82** | The book mangled *la fortuna è cieca ma la sfiga ci vede benissimo*; the real form is queued as #82. |
+| 87 | La fortuna è come il vetro: quando brilla, si rompe | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 88 | La fortuna bacia chi osa | **dropped 2026-12-08** | doubtful? | Duplicates #81. |
+| 89 | Il fato è beffardo | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 90 | La sorte è capricciosa | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 91 | Il destino è scritto | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 92 | Il caso governa metà della vita | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 93 | La fortuna va e viene | **dropped 2026-12-08** | doubtful? | ⚑ Recheck — *buona fortuna non dura* is attested and adjacent. |
 | 94 | La fortuna va aiutata | a la suerte hay que ayudarla | attested | Likely the IT half of *aiutati che il ciel t'aiuta*, which is better attested — draft that instead. |
-| 95 | Il destino sa essere ironico | — | doubtful? | ⚑ Recheck. |
-| 96 | Non tutto è scritto | — | doubtful? | ⚑ Recheck. |
-| 97 | La fortuna arriva quando meno te l'aspetti | — | doubtful? | ⚑ Recheck. |
-| 98 | Il caso fa scherzi strani | — | doubtful? | ⚑ Recheck. |
-| 99 | La fortuna è donna | — | attested | ⚑ Machiavelli, *Il Principe* ch. 25 — a literary quotation, not folk, and its original context is about mastering fortune by force. Decide how to handle before shipping. |
-| 100 | La fortuna non guarda in faccia nessuno | — | attested | Verify. |
+| 95 | Il destino sa essere ironico | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 96 | Non tutto è scritto | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 97 | La fortuna arriva quando meno te l'aspetti | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 98 | Il caso fa scherzi strani | **dropped 2026-12-08** | doubtful? | ⚑ Recheck. |
+| 99 | La fortuna è donna | **dropped 2026-12-08** | attested | ⚑ Machiavelli, *Il Principe* ch. 25 — a literary quotation, not folk, and its original context is about mastering fortune by force. Decide how to handle before shipping. |
+| 100 | La fortuna non guarda in faccia nessuno | **dropped 2026-12-08** | attested | Verify. |
 | 101 | Ognuno tira l'acqua al suo mulino | cada quien arrima el ascua a su sardina | attested | ⚑ **Top find.** Same accusation of self-interest, each language using its own domestic scene: IT diverts the millstream, ES drags the ember under its own sardine. Neither guessable from the other. Confirm ES currency in MX. |
-| 102 | L'abito non fa il monaco | — | **banked 0299** | ⚑ And the book's description falls into the exact trap 0299 teaches. |
-| 103 | Dalle parole si conoscono gli stolti, dai fatti i saggi | — | form? | Reads assembled; overlaps #110. Attested neighbour is *dai frutti si conosce l'albero*. Pick one of the three. |
+| 102 | L'abito non fa il monaco | **already banked: 0299** | **banked 0299** | ⚑ And the book's description falls into the exact trap 0299 teaches. |
+| 103 | Dalle parole si conoscono gli stolti, dai fatti i saggi | **dropped 2026-12-08** | form? | Reads assembled; overlaps #110. Attested neighbour is *dai frutti si conosce l'albero*. Pick one of the three. |
 | 104 | Chi nasce tondo non muore quadrato | genio y figura hasta la sepultura | attested | ⚑ Very strong. IT makes geometry of it — born round, won't die square. ES rhymes character with the grave. Same claim, shape against rhyme. Adjacent to #143. |
 | 105 | L'invidia è una brutta bestia | la envidia es mala consejera | attested | IT makes envy an ugly animal, ES a bad advisor. Verify the IT is fixed. |
 | 106 | L'orgoglio precede la caduta | quien mucho sube, más alto cae | form? | ⚑ Proverbs 16:18 in English dress. The Italian proverb is *la superbia va a cavallo e torna a piedi* — pride rides out and walks home. **Draft that instead**; it pairs far better. |
-| 107 | La pazienza ha un limite | — | doubtful? | — |
-| 108 | L'apparenza inganna spesso | — | doubtful? | Weakened duplicate of #13. |
-| 109 | Chi parla troppo, poco conclude | — | doubtful? | — |
+| 107 | La pazienza ha un limite | **dropped 2026-12-08** | doubtful? | — |
+| 108 | L'apparenza inganna spesso | **dropped 2026-12-08** | doubtful? | Weakened duplicate of #13. |
+| 109 | Chi parla troppo, poco conclude | **dropped 2026-12-08** | doubtful? | — |
 | 110 | Dai fatti si conosce l'uomo | obras son amores y no buenas razones | attested | ⚑ If both hold, good: ES is pointed — deeds are love, *not fine words* — and names the rival explicitly. Verify the IT form. |
-| 111 | Non tutti sono uguali | — | doubtful? | — |
-| 112 | Le persone cambiano poco | — | doubtful? | — |
+| 111 | Non tutti sono uguali | **dropped 2026-12-08** | doubtful? | — |
+| 112 | Le persone cambiano poco | **dropped 2026-12-08** | doubtful? | — |
 | 113 | Chi si loda, s'imbroda | — | attested | Rhymes (loda/imbroda). ES has no fixed rhyming twin — the asymmetry is the entry, same shape as #25. |
-| 114 | Il troppo stroppia | — | **duplicate** | Verbatim repeat of #70. |
+| 114 | Il troppo stroppia | **dropped 2026-12-08** | **duplicate** | Verbatim repeat of #70. |
 | 115 | Chi ha orecchie per intendere, intenda | el que tenga oídos para oír, que oiga | attested | Biblical, shared ancestor. ES doubles the ear verb; IT doesn't. |
 | 116 | Il silenzio è d'oro | en boca cerrada no entran moscas | attested | ⚑ Strong divergence. IT values silence abstractly (half of *la parola è d'argento…*); ES gives a concrete, comic reason: flies. Decide half-form vs full form. |
 | 117 | Chi ha la coscienza pulita dorme tranquillo | quien nada debe, nada teme | attested | ES shifts from conscience to debt — possible divergence. |
-| 118 | Non tutti i mali vengono per nuocere | — | **duplicate** | Repeat of #10. |
-| 119 | Chi non sa, parla | — | doubtful? | — |
+| 118 | Non tutti i mali vengono per nuocere | **already banked: 0062** | **duplicate** | Repeat of #10. |
+| 119 | Chi non sa, parla | **dropped 2026-12-08** | doubtful? | — |
 | 120 | L'abitudine è una seconda natura | la costumbre es otra naturaleza | attested | Both from Cicero's *consuetudo altera natura*. Thin unless register differs. |
 | 121 | Ride bene chi ride ultimo | — | **logged** | L260 |
 | 122 | Chi tace, acconsente | quien calla, otorga | attested | ⚑ **Top find.** Near-exact twin with one real difference: ES *otorga* is a legal verb — to grant, to bestow, used of wills and deeds. Spanish makes silence a formal act; Italian just calls it consent. |
 | 123 | Chi è senza peccato scagli la prima pietra | el que esté libre de pecado que tire la primera piedra | attested | John 8:7, shared ancestor. *Tirar* vs *scagliare* (hurl — more violent). |
 | 124 | Chi fa il furbo resta fregato | — | attested | *Furbo* is culturally loaded enough to deserve an entry of its own. Register check: *fregato* sits near the edge. |
-| 125 | Chi ha paura di sbagliare non fa nulla | — | doubtful? | — |
+| 125 | Chi ha paura di sbagliare non fa nulla | **dropped 2026-12-08** | doubtful? | — |
 | 126 | Chi guarda il dito perde la luna | — | form? | Usual Italian is *quando il saggio indica la luna, lo stolto guarda il dito* — longer, better attested, has the sage in it. |
-| 127 | Chi è troppo buono, viene fregato | — | doubtful? | Duplicates #124's frame. |
-| 128 | Chi non risica, non rosica | — | **banked 0054** | — |
-| 129 | Chi crede a tutti, resta deluso | — | doubtful? | — |
-| 130 | Chi promette troppo, mantiene poco | — | doubtful? | — |
-| 131 | Chi cerca scuse, trova scuse | — | doubtful? | — |
+| 127 | Chi è troppo buono, viene fregato | **dropped 2026-12-08** | doubtful? | Duplicates #124's frame. |
+| 128 | Chi non risica, non rosica | **already banked: 0054** | **banked 0054** | — |
+| 129 | Chi crede a tutti, resta deluso | **dropped 2026-12-08** | doubtful? | — |
+| 130 | Chi promette troppo, mantiene poco | **dropped 2026-12-08** | doubtful? | — |
+| 131 | Chi cerca scuse, trova scuse | **dropped 2026-12-08** | doubtful? | — |
 | 132 | Chi dice sempre la verità non ha amici | — | doubtful? | — |
 | 133 | Tanto rumore per nulla | — | form? | ⚑ This is the Italian **title of Shakespeare's *Much Ado About Nothing***. It is used idiomatically, but any entry must say where it comes from. |
 | 134 | Il bue che dice cornuto all'asino | el burro hablando de orejas | attested | ⚑ **Top find.** Funnier than the English pot and kettle: the ox calls the donkey horned, when the ox has horns; the donkey talks about ears. Both accuse the accuser using the accuser's own anatomy. Check *dijo la sartén al cazo* as the ES alternative. |
@@ -890,16 +893,16 @@ to verify, never to draft from.
 | 137 | Due pesi e due misure | — | **logged** | L320 |
 | 138 | Mettere i puntini sulle i | poner los puntos sobre las íes | attested | Near-exact — both dot the same letter; ES pluralises it. ⚑ Ignore the book's description, which is wrong. |
 | 139 | Chi va con lo zoppo impara a zoppicare | — | **logged** | L632. ⚑ Register flag already standing. The book prints this one with "(CORRETTO)" in the heading. |
-| 140 | Guardare il pelo nell'uovo | — | **banked 0022** | ⚑ Banked with the correct verb, *cercare*. The book's *guardare* is wrong. |
+| 140 | Guardare il pelo nell'uovo | **already banked: 0022** | **banked 0022** | ⚑ Banked with the correct verb, *cercare*. The book's *guardare* is wrong. |
 | 141 | Chi è causa del suo mal, pianga sé stesso | — | attested | Old and formal. ES sketches found so far are colloquial and mismatched — may end up unpaired. |
 | 142 | Meglio solo che male accompagnato | más vale solo que mal acompañado | attested | Exact twin, freebie. Both use the *meglio/más vale* comparative frame. |
-| 143 | Il lupo perde il pelo ma non il vizio | — | **banked 0302** | Adjacent to #104 — same lesson, check saturation. |
-| 144 | Tra il dire e il fare c'è di mezzo il mare | — | **banked 0301** | — |
-| 145 | Non è tutto oro quel che luccica | — | **banked 0300** | — |
+| 143 | Il lupo perde il pelo ma non il vizio | **already banked: 0302** | **banked 0302** | Adjacent to #104 — same lesson, check saturation. |
+| 144 | Tra il dire e il fare c'è di mezzo il mare | **already banked: 0301** | **banked 0301** | — |
+| 145 | Non è tutto oro quel che luccica | **already banked: 0300** | **banked 0300** | — |
 | 146 | Chi troppo vuole, nulla stringe | — | **logged** | L211 |
 | 147 | Il tempo è galantuomo | el tiempo pone a cada uno en su lugar | attested | ⚑ Italian personifies time as a *gentleman* — courteous, fair, unhurried. Spanish has no equivalent personification. Also the real proverb the book invented a rival for at #3. |
 | 148 | A pensar male si fa peccato, ma spesso si indovina | — | attested | ⚑ **My earlier note was wrong.** Not a modern Andreotti coinage. It belongs to Pius XI, reached Andreotti in 1939 via Cardinal Marchetti Selvaggiani, and Carlo Gozzi cites it as already proverbial in *La Zobeide* (18th c.). Still a good candidate — no ES twin known — but the provenance line has to be right. |
-| 149 | I nodi vengono sempre al pettine | — | **logged** | L659. ⚑ The book's English reverses it: knots reaching the comb is a reckoning arriving, not a resolution. |
+| 149 | I nodi vengono sempre al pettine | **dropped 2026-12-08** | **logged** | L659. ⚑ The book's English reverses it: knots reaching the comb is a reckoning arriving, not a resolution. |
 | 150 | La verità viene sempre a galla | la verdad siempre sale a flote | attested | Adjacent to #149 — decide which truth-surfaces proverb to run. |
 
 **Tally: 29 already in bank or queue · 3 duplicates or inversions · 12 needing a corrected
@@ -2599,8 +2602,8 @@ Italian halves are unverified sketches; Joe confirms with his own research.
 Swept every table for rows with no partner: **111 rows**. Most fall away:
 roughly 30 are book rows that only point at a queued twin elsewhere ("L603"),
 and about 40 are Consonni-book proverbs whose own notes say the form isn't
-attested, is generic, or is literary. **Recommend dropping those ~40 rather
-than pairing them.** What's left is below.
+attested, is generic, or is literary. **Dropped 2026-12-08 (Joe):** 62 rows marked
+*dropped* and 10 marked *already banked*, in place in the Consonni section. What's left is below.
 
 ### Partner found and attested (8)
 
