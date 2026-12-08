@@ -2561,3 +2561,33 @@ confirms drafted candidates with his own research (ruling, 2026-12-05).
 | Dar en el clavo | — | **Already banked: 0008** *Dar en el clavo / Cogliere nel segno*, approved. ⚑ Joe's gloss "I know exactly what to get you" is a situation, not the meaning. The expression means getting something exactly right ("hit the nail on the head"), for example a gift. |
 
 **Yield: 5 new · 1 already banked · 0 sensitive.**
+
+---
+
+## Joe's slang intake (2026-12-08)
+
+Nine current, informal expressions. **Six new · one already queued · one
+saturated family · one held for register.**
+
+This batch has the opposite currency problem to the Italian return. The
+reviewer flagged 26 expressions as real but *no longer* spoken; these are
+spoken *now* and may not last. Each card wants a "current slang" note in the
+bridge, in the same form as the "only grandparents" notes.
+
+**Regions matter more than usual.** *Salseo* and *servir coño* are Spain;
+*qué oso* is Mexico and much of Latin America; *chimba* is Colombia, and **no
+reviewer covers Colombian Spanish**.
+
+Italian halves are unverified sketches; Joe confirms with his own research.
+
+| Spanish | Italian sketch (unverified) | Assessment |
+|---|---|---|
+| Me dejó en visto | *Mi ha lasciato in visualizzato* | ⚑ **Strongest of the batch.** Near-exact parallel: both name the app's read receipt (*visto* / *visualizzato*). Modern, universal, clean card. |
+| Un casi algo | *Una frequentazione*? / *una situationship* | ES coined its own phrase (*an almost-something*); IT may just borrow the English. ⚑ If IT has no native term, the asymmetry is the bridge. |
+| Buenas / malas vibras | *Buone / cattive vibrazioni* / *good vibes* | ⚑ Check which IT actually says. If IT uses English *vibes* while ES translated it, that's the card. |
+| Muy random | *Molto random* | Both borrowed the same English word with the same shifted sense ("weird, out of nowhere", not "statistically random"). A twin, but an instructive one. |
+| Heavy | *Pesante* | ⚑ **Possible false friend.** ES borrowed English *heavy* (intense, wild); IT uses native *pesante*, which leans toward *tedious, annoying*. Verify before pairing. |
+| Salseo | *Gossip* / *pettegolezzi* | ES (Spain) turned *salsa* into drama; IT borrows English *gossip*. ⚑ Look for a native IT slang term. |
+| ¡Qué chimba! | *Che figata!* | ⚑ **Saturated.** *Che figata* is already the IT half of two queued rows (*¡Qué padre!*, *Está con madre*). Better as one card on regional "cool" (MX *padre*, CO *chimba*, ES *guay*) than a third *figata* pair. No Colombian reviewer. |
+| ¡Qué oso! | *Che disagio!* | **Already queued** as the ES half of *Che disagio!* (marked very strong). Joe's gloss confirms the sense. |
+| Servir coño | — | ⚑ **Held for register.** Vulgar by Joe's source's own warning, and Spain-only. Joe ruled out the sensitive rows on 2026-12-05; this needs his call before drafting. |
