@@ -2590,4 +2590,4 @@ Italian halves are unverified sketches; Joe confirms with his own research.
 | Salseo | *Gossip* / *pettegolezzi* | ES (Spain) turned *salsa* into drama; IT borrows English *gossip*. ⚑ Look for a native IT slang term. |
 | ¡Qué chimba! | *Che figata!* | ⚑ **Saturated.** *Che figata* is already the IT half of two queued rows (*¡Qué padre!*, *Está con madre*). Better as one card on regional "cool" (MX *padre*, CO *chimba*, ES *guay*) than a third *figata* pair. No Colombian reviewer. |
 | ¡Qué oso! | *Che disagio!* | **Already queued** as the ES half of *Che disagio!* (marked very strong). Joe's gloss confirms the sense. |
-| Servir coño | — | ⚑ **Held for register.** Vulgar by Joe's source's own warning, and Spain-only. Joe ruled out the sensitive rows on 2026-12-05; this needs his call before drafting. |
+| Servir coño | — | ⚑ **Held for register.** Vulgar by Joe's source's own warning, and Spain-only. Joe ruled out the sensitive rows before the December packets; this needs his call before drafting. |
