@@ -2627,7 +2627,7 @@ attested, is generic, or is literary. **Dropped 2026-12-08 (Joe):** 62 rows mark
 | A stomaco pieno si ragiona meglio | ***Barriga llena, corazón contento*** — IT thinks better, ES feels better |
 | Dopo il dolce viene l'amaro | ***Poco dura la alegría en casa del pobre*** |
 | Il guadagno facile dura poco | ***Lo que fácil viene, fácil se va*** |
-| Estar hecho polvo | ***Essere cotto*** / *stanco morto* — dust vs cooked |
+| Estar hecho polvo | ***Stanco morto*** / *distrutto* — ⚑ not *essere cotto*: Joe's 2026-12-09 intake shows its main current sense is *having a crush*, so it can't anchor an exhaustion card |
 
 ### Still no partner — candidates for an "absence is the lesson" card
 
@@ -2658,3 +2658,22 @@ research.
 | La calma è la virtù dei forti | *La paciencia es la madre de la ciencia* | **Variant of queued L161** *La pazienza è la virtù dei forti*. ⚑ The Italian reviewer marked the *pazienza* form "correct but not so common". If *calma* is the more current form, it should replace *pazienza* on that row. |
 | A buon intenditor, poche parole | *A buen entendedor, pocas palabras (bastan)* | **Already queued** (#23 / L109). Near-exact twin. |
 | Meglio soli che male accompagnati | *Más vale solo que mal acompañado* | **Already queued** (#142), as the singular *meglio solo…*. Joe's form is the plural; settle which one the card uses. |
+
+---
+
+## Joe's dating intake (2026-12-09)
+
+Five Italian dating expressions. **Four already queued · one new.**
+
+| Italian | Spanish sketch (unverified) | Assessment |
+|---|---|---|
+| Fare il filo | *Tirar los tejos* | **Already queued** with *tirar los tejos* (Peninsular): Spanish throws discs, Italian spins a thread. Joe's gloss (slow, patient flirting) confirms the sense. MX would be *echar los perros*. |
+| Essere cotto (di qualcuno) | *Estar colado por alguien* / *estar clavado* | **Overlaps queued #54** *avere una cotta* ↔ *estar clavado / flechado*. Same root (*cotto / cotta*), so one card, not two: *cotto* is the state, *cotta* the crush itself. ⚑ Withdrawn as the partner for *estar hecho polvo* (see the pairing pass). |
+| Dare buca | *Dar plantón* / *dejar plantado* | **Already queued** as the partner of #6 *darle perro a uno* (dog vs hole). Same family as *piantare in asso* and *tirare il pacco*: three Italian ways to stand someone up, so decide which one anchors. |
+| Due di picche | *Dar calabazas* | **Already queued** (#5 *llevarse calabazas* ↔ *prendere un due di picche*): pumpkins vs the two of spades. One of the strongest pairs on the list. |
+| Mollare | *Cortar (con alguien)* / *botar* (LatAm) | **New.** IT *let go*, ES *cut*. Weaker as a card: both sides are plain verbs, and ES varies by region (*cortar* everywhere, *botar* LatAm, *dejar* neutral). |
+
+**Worth noting:** dating is now one of the deepest clusters on the list
+(*fare il filo*, *cotta*, *buca*, *due di picche*, *mollare*, plus *un casi
+algo* and *me dejó en visto* from 2026-12-08). That's enough for a themed week
+around Valentine's Day.
