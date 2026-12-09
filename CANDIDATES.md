@@ -2641,3 +2641,20 @@ The open question from the "Unmatched" section still stands: does the bank
 ship single-sided cards? The schema assumes two sides.
 
 **Deferred (Joe, 2026-12-08):** revisit single-sided cards after the Spanish reviewer's feedback comes back. Until then these nine stay parked.
+
+---
+
+## Joe's Italian proverb intake (2026-12-09)
+
+Six Italian proverbs. **Three new · two already queued · one variant of a
+queued row.** Spanish halves are unverified sketches; Joe confirms with his own
+research.
+
+| Italian | Spanish sketch (unverified) | Assessment |
+|---|---|---|
+| Chi la fa, l'aspetti | ***Donde las dan, las toman*** / *el que la hace, la paga* | ⚑ **Strongest of the batch.** *Donde las dan, las toman* matches the "expect it back" shape; *la paga* is closer to "gets punished". Pick one. |
+| Fidarsi è bene, non fidarsi è meglio | *Piensa mal y acertarás* | ⚑ **Collision.** The 2026-12-08 pairing pass proposed *piensa mal y acertarás* for *A pensar male si fa peccato…*. One Spanish anchor, two Italian candidates: decide once. |
+| Parli molto, dici poco | *Quien mucho habla, mucho yerra*? | ⚑ May be a plain sentence rather than a fixed expression, the failure mode the Italian reviewer flagged for 0306 and 0326. Verify before drafting. *Mucho ruido y pocas nueces* is already banked (0059). |
+| La calma è la virtù dei forti | *La paciencia es la madre de la ciencia* | **Variant of queued L161** *La pazienza è la virtù dei forti*. ⚑ The Italian reviewer marked the *pazienza* form "correct but not so common". If *calma* is the more current form, it should replace *pazienza* on that row. |
+| A buon intenditor, poche parole | *A buen entendedor, pocas palabras (bastan)* | **Already queued** (#23 / L109). Near-exact twin. |
+| Meglio soli che male accompagnati | *Más vale solo que mal acompañado* | **Already queued** (#142), as the singular *meglio solo…*. Joe's form is the plural; settle which one the card uses. |
