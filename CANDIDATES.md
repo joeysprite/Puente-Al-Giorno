@@ -2677,3 +2677,30 @@ Five Italian dating expressions. **Four already queued · one new.**
 (*fare il filo*, *cotta*, *buca*, *due di picche*, *mollare*, plus *un casi
 algo* and *me dejó en visto* from 2026-12-08). That's enough for a themed week
 around Valentine's Day.
+
+---
+
+## Joe's "ways to say no" intake (2026-12-12)
+
+Ten Italian refusals with Joe's Spanish glosses. **Nine distinct** (*neanche
+per sogno* appears twice) · **4 new · 3 already queued or banked · 2 weak.**
+
+This is a **refusal ladder**, the same shape as the 2026-11-24 register
+ladders: from the polite non-answer (*vediamo*) to the rude send-off (*va' a
+quel paese*). It can run as a themed week or as a single ladder card.
+
+Joe's Spanish column is a gloss, not a partner list: three of the ten are word-
+for-word translations rather than what a Spanish speaker says. Corrections
+noted below.
+
+| Italian | Joe's gloss | Proposed Spanish | Assessment |
+|---|---|---|---|
+| Neanche per sogno | Ni en tus sueños | ***¡Ni en sueños!*** / *¡ni lo sueñes!* | **New.** Near twin: both refuse "not even in a dream". Clean card. |
+| Non se ne parla | Ni hablar | ***¡Ni hablar!*** | **New, and the better home for *ni hablar*.** Both refuse by declining to *talk about it*. ⚑ Queued *Non esiste proprio!* (L1561) was sketched with *ni hablar*; move that row to *ni de broma*. |
+| Scordatelo | Olvídatelo | ***¡Olvídalo!*** / *¡ni lo pienses!* | **New.** ⚑ *Olvídatelo* is the literal mirror; *olvídalo* (or *olvídate*) is the usual form. Near twin. |
+| Col cavolo | Ni de broma | ***¡Ni de broma!*** / Spain *¡ni de coña!* | **New, and a good one.** Italian refuses with a **cabbage**, a polite stand-in for a ruder word; Spanish refuses "not even as a joke". ⚑ *Ni de coña* is the Spain equivalent but vulgar. |
+| Vediamo | Vemos | ***Ya veremos*** | ⚑ **Gloss correction:** *vemos* is "we see"; the Spanish is *ya veremos*. The card is that **both often mean no**: the polite non-answer. Worth drafting with that as the bridge. |
+| Manco morta | Ni muerto | *¡Ni muerta!* | **Already queued** (L1558 *Manco morto/a!* ↔ *¡ni muerto!*). |
+| Ma anche no | Para nada | *¡Pues no!* / MX *nel* | **Already queued** (L1176). ⚑ *Para nada* is banked as 0217 (↔ *per niente*), and it is neutral; *ma anche no* is sarcastic. Keep the queued pairing. |
+| Ma va' a quel paese | Pero vete al diablo | *¡Vete al diablo!* / *mandar al quinto pino* | **Already in the bank as a draft: 0105** *Mandar al quinto pino / Mandare a quel paese*. ⚑ *Vete al diablo* is a fair second Spanish form for the bridge. |
+| Magari un'altra volta | Tal vez después | *Otro día será* / *otra vez será* | **Weak.** A polite deferral in plain words on both sides. Better as a rung on the ladder than a card of its own. |
