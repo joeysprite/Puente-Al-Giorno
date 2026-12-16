@@ -50,14 +50,14 @@
     ]
   },
   "bridge": {
-    "note": "Same worsening, two very different registers of misery. Spanish sends you on the Gospel journey of Christ's trial — shuttled from Herod to Pilate, from one authority to the next, nobody taking responsibility: a bureaucratic hell with a biblical face. Italian drops you from the frying pan into the coals — pure kitchen physics, hot to hotter. English keeps the Italian pan but swaps embers for fire. Scripture versus stove for the identical predicament.",
+    "note": "Both languages own both pictures, and that is the lesson. Each has the Gospel route, shuttled from Herod to Pilate, and each has the kitchen, out of the frying pan into the coals. What differs is the job the Gospel picture does. Spanish de Herodes a Pilatos covers things going from bad to worse as well as being passed from one office to the next. In Italian, da Erode a Pilato is the runaround: sent from desk to desk with nobody taking your case. For things getting worse, Italian goes to the kitchen: dalla padella nella brace.",
     "tags": [
       "shared_metaphor",
       "interference_risk"
     ],
     "interference": {
-      "es_to_it": "The Italian is culinary, not biblical — dalla padella nella brace. 'Da Erode a Pilato' would only be understood as the literal Passion route.",
-      "it_to_es": "'De la sartén a las brasas' is understood but is not the fixed Spanish idiom, which walks the Passion: de Herodes a Pilato. Register differs as well — the Spanish is biblical and slightly literary, the Italian everyday and colloquial."
+      "es_to_it": "Italian has mandare da Erode a Pilato too, but it means being sent from office to office with nobody resolving your case. If things are going from bad to worse, use dalla padella nella brace.",
+      "it_to_es": "Spanish has the kitchen as well: salir de la sartén y caer en las brasas means the same thing. De Herodes a Pilatos also covers it, and adds the sense of being passed from one office to another."
     }
   },
   "pin": null,
@@ -76,7 +76,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-07-26",
-    "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Scripture-vs-stove; note this is a THIRD 'bad to worse' entry (0099 estacada is unrelated; salir de Guatemala queued). Kept for the biblical/culinary contrast. | 2026-07-26: bridge reviewed and approved by Joe. Traps accepted as written. Entry remains draft — sources still unverified, which is a separate gate. | 2026-07-26: interference direction sharpened by Joe (bridge review). | 2026-07-26: APPROVED — sources confirmed by jf against source-checklist.md. Bridge was already reviewed and approved; this closes the second gate."
+    "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Scripture-vs-stove; note this is a THIRD 'bad to worse' entry (0099 estacada is unrelated; salir de Guatemala queued). Kept for the biblical/culinary contrast. | 2026-07-26: bridge reviewed and approved by Joe. Traps accepted as written. Entry remains draft — sources still unverified, which is a separate gate. | 2026-07-26: interference direction sharpened by Joe (bridge review). | 2026-07-26: APPROVED — sources confirmed by jf against source-checklist.md. Bridge was already reviewed and approved; this closes the second gate.\n\nCORRECTED 2026-12-16 (Joe): both traps were wrong. Italian has mandare da Erode a Pilato (Treccani: sent from office to office, nobody resolving the case), and Spanish has salir de la sartén y caer en las brasas, same bad-to-worse meaning. Bridge rewritten: the old 'scripture versus stove' framing rested on the same false claim. Bridge and traps are editorial, so no reviewer signature is affected."
   },
   "createdOn": "2026-07-21",
   "retiredReason": null

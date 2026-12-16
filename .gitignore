@@ -3,3 +3,4 @@
 # diff and would add ~800KB to history on every rebuild.
 reviewers/*.pdf
 reviewers/*.html
+node_modules/
