@@ -523,12 +523,12 @@
       "reason": "December slate"
     },
     "2026-12-16": {
-      "id": "0313",
-      "reason": "December slate — 0313 approved 2026-12-16 (was fallback 0225)"
+      "id": "0225",
+      "reason": "December slate — fallback 0225 ran today (posted before the Spanish review landed)"
     },
     "2026-12-17": {
-      "id": "0216",
-      "reason": "December slate"
+      "id": "0313",
+      "reason": "December slate — 0313 moved here from 12-16 at Joe's request; 0216 returns to rotation"
     },
     "2026-12-18": {
       "id": "0327",
