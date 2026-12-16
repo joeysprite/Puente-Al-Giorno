@@ -3,7 +3,7 @@
   "type": "marker",
   "es": {
     "text": "Ojalá",
-    "literal": "God willing (from Arabic law šaʾa llāh)",
+    "literal": "God willing (from Arabic law sha'a llah)",
     "meaning": "I hope so; if only — a wish particle that pulls the subjunctive.",
     "example": "Ojalá venga mañana.",
     "exampleTranslation": "I hope she comes tomorrow.",
@@ -74,7 +74,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-07-26",
-    "notes": "Submitted by Joe 2026-07-14. Etymology pair (Arabic vs Greek) is a card-front gift. Exclamative 'Magari!' = 'I wish!' worth a reviewer check as third sense. | 2026-07-26: bridge reviewed and approved by Joe. Traps accepted as written. Entry remains draft — sources still unverified, which is a separate gate. | 2026-07-26: APPROVED — sources confirmed by jf against source-checklist.md. Bridge was already reviewed and approved; this closes the second gate."
+    "notes": "Submitted by Joe 2026-07-14. Etymology pair (Arabic vs Greek) is a card-front gift. Exclamative 'Magari!' = 'I wish!' worth a reviewer check as third sense. | 2026-07-26: bridge reviewed and approved by Joe. Traps accepted as written. Entry remains draft — sources still unverified, which is a separate gate. | 2026-07-26: APPROVED — sources confirmed by jf against source-checklist.md. Bridge was already reviewed and approved; this closes the second gate. | 2026-12-16 (Joe): es.literal — Arabic transliteration romanised (caron, half-ring and macron are not in the card fonts). Etymology unchanged."
   },
   "createdOn": "2026-07-14",
   "retiredReason": null,
