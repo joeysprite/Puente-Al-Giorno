@@ -27,6 +27,8 @@ Several "not something we say" rows are standard Spain idioms: *estar negro* (7)
 
 ## For Joe
 
+**Ruling (Joe, 2026-12-16): trust the reviewer.** 131 stands as not said; 20 drops *dar lata*.
+
 - **131 *ser agua pasada*** marked "not something we say", with the note *estar harto de la situación*, which is a different meaning. Possibly a mis-tick.
 - **20**: keep *sacar de quicio*, drop *dar lata* (reviewer: not the same intensity).
 - **53, 93, 110** left blank: 53 had no Spanish (expected); 93 was the Italian *farsene un baffo* in the Spanish file (same split error as the IT file); 110 has only the note *pico de cera / chitón*.
