@@ -56,7 +56,7 @@
     ],
     "interference": {
       "es_to_it": "Italian courage is in the liver: avere fegato, no article. 'Avere le branchie' is just fish anatomy.",
-      "it_to_es": "'Tener hígado' means nothing here: Spanish courage has gills, tener agallas, always plural."
+      "it_to_es": "Spanish courage has gills: tener agallas, always plural. Spanish also uses hígados (plural) for nerve, as in tener hígados, but agallas is the everyday word."
     }
   },
   "pin": null,
@@ -75,7 +75,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 from candidate row 106 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 106 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.\n\nSELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification."
   },
   "createdOn": "2026-12-16",
   "retiredReason": null

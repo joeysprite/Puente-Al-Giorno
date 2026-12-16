@@ -50,12 +50,12 @@
     ]
   },
   "bridge": {
-    "note": "Both blame a foot for a bad day. Spanish names it: the left one, izquierdo. Italian just calls it the wrong one, sbagliato, without saying which. English moves the blame to the bed.",
+    "note": "Both languages blame a foot for a bad day. Spanish names it: the left one, izquierdo. Italian usually just calls it the wrong one, sbagliato, without saying which. English moves the blame to the bed.",
     "tags": [
       "interference_risk"
     ],
     "interference": {
-      "es_to_it": "Italian says the wrong foot, sbagliato: 'col piede sinistro' sounds literal.",
+      "es_to_it": "Italian usually says the wrong foot, col piede sbagliato; col piede sinistro is also heard. Either way, the bad start is the foot, as in Spanish.",
       "it_to_es": "Spanish names the foot, el pie izquierdo. 'Con el pie equivocado' is understood but isn't the idiom."
     }
   },
@@ -75,7 +75,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 from candidate row 105 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. Example uses camión (bus), the Mexican word."
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 105 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. Example uses camión (bus), the Mexican word.\n\nSELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification."
   },
   "createdOn": "2026-12-16",
   "retiredReason": null

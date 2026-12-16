@@ -50,13 +50,13 @@
     ]
   },
   "bridge": {
-    "note": "Both reach for painting to describe a perfect fit. Spanish uses the finished result, pintado, as though the clothes had been painted onto you. Italian uses the tool, a pennello, as though done with a brush. The grammar follows the image: Spanish quedar plus a participle, Italian stare a plus a noun.",
+    "note": "Both reach for painting to describe a perfect fit. Spanish uses the finished result, pintado, as though the clothes had been painted onto you; Italian can say the same, dipinto addosso, but everyday Italian uses the tool instead, a pennello, as though done with a brush. The grammar follows the image: Spanish quedar plus a participle, Italian stare a plus a noun.",
     "tags": [
       "shared_metaphor",
       "preposition_differs"
     ],
     "interference": {
-      "es_to_it": "Stare a pennello, with a: 'ti sta dipinto' is not Italian.",
+      "es_to_it": "Stare a pennello, with a. Italian also has ti sta dipinto addosso for a perfect fit, so the painted image exists on both sides; a pennello is the everyday form.",
       "it_to_es": "Quedar and the participle, te queda pintado: 'te está a pincel' means nothing."
     }
   },
@@ -75,7 +75,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 from candidate row 76 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 76 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.\n\nSELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification."
   },
   "createdOn": "2026-12-16",
   "retiredReason": null
