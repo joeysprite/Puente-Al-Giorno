@@ -5,7 +5,7 @@
   "es": {
     "text": "Pedir posada",
     "literal": "to ask for lodging",
-    "meaning": "To take part in the Mexican Advent ritual las posadas (16–24 December): each night a procession reenacts Mary and Joseph's search for shelter, going door to door and singing a call-and-response litany asking to be let in, until one house finally opens and the night's celebration begins.",
+    "meaning": "To take part in the Mexican Advent ritual las posadas (16–24 December).",
     "example": "Cada noche del 16 al 24 de diciembre, los vecinos salen a pedir posada por la calle.",
     "exampleTranslation": "Every night from the 16th to the 24th of December, the neighbors go out into the street to reenact the search for shelter.",
     "register": "standard",
@@ -27,7 +27,7 @@
   "it": {
     "text": "La novena di Natale",
     "literal": "the Christmas novena",
-    "meaning": "Nine days of prayer and song leading up to Christmas (16–24 December) — the same nine days, marking the nine months Jesus spent in Mary's womb. In its most visible form, especially in the South (Naples, Sicily, Abruzzo), it is carried by travelling zampognari — bagpipers — who play from house to house or in front of nativity scenes; further north it survives mainly as sung prayer inside church. There is no door-to-door 'ask and be turned away' dialogue: the Italian novena is a devotion performed, not a story reenacted.",
+    "meaning": "Nine days of prayer and song leading up to Christmas (16–24 December).",
     "example": "Durante la novena di Natale, gli zampognari suonano davanti al presepe.",
     "exampleTranslation": "During the Christmas novena, the bagpipers play in front of the nativity scene.",
     "register": "standard",
@@ -47,7 +47,7 @@
     ]
   },
   "bridge": {
-    "note": "Same nine days, same reason for nine: Treccani's own encyclopedia entry traces the novena to nine days of prayer 'in memoria dei nove mesi passati da Gesù nel seno di Maria' — in memory of the nine months Jesus spent in Mary's womb — which is exactly the symbolism cited for the Mexican posadas' nine nights, each one standing for a month of the pregnancy. Same root, same math, different plot. Mexico built the nine days into a full participatory street drama: an assigned house each night, a sung dialogue between 'pilgrims' outside and 'innkeepers' inside who refuse them until the last verse, then a party and a piñata once the door opens. Italy kept the nine days as a devotion to be attended, not a scene to be acted out — prayer and music, most visibly zampognari playing outside a presepe, with no reenacted knocking or refusal. Neither is the 'original': the earliest documented posada, per Mexican archdiocesan sources, dates to 1587; the best-known Italian novena instance (Turin) is recorded from 1720 — but Treccani places the general nine-day devotional format back in the medieval period, common to Catholic practice on both sides of the Atlantic, so this is two branches of the same custom rather than one borrowed from the other. Worth saying plainly: in Italy today, 'la novena' is mostly a grandparents' word.",
+    "note": "Same nine days, same reason for nine. Both cultures set aside 16–24 December, and both count it for the nine months Mary carried Jesus: Treccani traces the novena to prayer 'in memoria dei nove mesi passati da Gesù nel seno di Maria'. Both languages have a name for the stretch, too: las posadas in Mexico, la novena in Italy. What differs is how it is kept. Mexico turned the nights into street theatre: 'pilgrims' outside, 'innkeepers' inside refusing them until the last verse, then a party and a piñata once the door opens. Italy kept them as a devotion to attend: prayer and music, most visibly zampognari playing outside a presepe. Worth saying plainly: in Italy today, 'la novena' is mostly a grandparents' word.",
     "tags": [
       "interference_risk"
     ],

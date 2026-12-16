@@ -14,7 +14,7 @@
   "es": {
     "text": "Las doce uvas",
     "literal": "the twelve grapes",
-    "meaning": "One grape for each stroke of midnight on 31 December, a wish or a month of luck with each. In Spain it's timed to the bells of the Puerta del Sol on television; Mexico keeps the custom too.",
+    "meaning": "One grape for each stroke of midnight on 31 December.",
     "example": "Este año sí logré comerme las doce uvas a tiempo.",
     "exampleTranslation": "This year I actually managed to eat all twelve grapes in time.",
     "register": "standard",
@@ -37,7 +37,7 @@
   "it": {
     "text": "Le lenticchie di Capodanno",
     "literal": "New Year's lentils",
-    "meaning": "Lentils eaten at the New Year's Eve dinner, usually with cotechino or zampone, because their coin-like shape is said to bring money in the year ahead.",
+    "meaning": "Lentils eaten at the New Year's Eve dinner (31 December).",
     "example": "A mezzanotte non possono mancare le lenticchie con il cotechino.",
     "exampleTranslation": "At midnight you can't skip lentils with cotechino.",
     "register": "standard",
@@ -62,8 +62,8 @@
       "interference_risk"
     ],
     "interference": {
-      "es_to_it": "A Spanish speaker who asks for grapes at midnight in Italy may get them, since the custom has spread, but the dish that's expected is lentils with cotechino.",
-      "it_to_es": "An Italian who calls the night 'San Silvestre' will be understood but sounds foreign; the everyday words are 'Nochevieja' or, in Mexico, 'fin de año'."
+      "es_to_it": "At an Italian New Year's Eve dinner the lentils come as a dish, usually with cotechino or zampone, and they are about money: the small round seeds stand for coins in the year ahead. Grapes may turn up, since the custom has spread, but the lentils are what's expected.",
+      "it_to_es": "At a Spanish New Year's Eve the grapes are a race, not a dish: one per chime, timed to the bells of the Puerta del Sol on television, with a wish for each. Mexico keeps the custom too."
     }
   },
   "themes": [
