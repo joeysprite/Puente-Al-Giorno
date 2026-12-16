@@ -1,0 +1,83 @@
+{
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "createdOn": "2026-12-16",
+  "retiredReason": null,
+  "id": "0352",
+  "type": "proverb",
+  "cue": "Which love do you never forget?",
+  "es": {
+    "text": "El primer amor nunca se olvida",
+    "literal": "the first love is never forgotten",
+    "meaning": "You never forget your first love.",
+    "example": "Han pasado veinte años, pero el primer amor nunca se olvida.",
+    "exampleTranslation": "Twenty years have passed, but you never forget your first love.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/olvidar",
+        "headword": "olvidar",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Il primo amore non si scorda mai",
+    "literal": "the first love is never forgotten",
+    "meaning": "You never forget your first love.",
+    "example": "Sono passati vent'anni, ma il primo amore non si scorda mai.",
+    "exampleTranslation": "Twenty years have passed, but you never forget your first love.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/ricordare/",
+        "headword": "ricordare",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Word for word the same proverb, with one hidden difference inside the verb. Italian ricordare, to remember, comes from Latin cor, the heart, because the heart was thought to hold memory, and scordare is traditionally read as its opposite: to let something leave the heart. So the Italian proverb quietly says first love never leaves your heart. Spanish forgets with olvidar, which has no heart in it at all, even though Spanish recordar shares the same heart root as the Italian.",
+    "tags": [
+      "cognate_pair",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian has two verbs for forgetting, dimenticare and scordare, and the proverb uses scordare. 'Il primo amore non si dimentica mai' is understood, but it isn't the fixed form.",
+      "it_to_es": "Spanish keeps olvidar here. There is no heart-verb for forgetting to reach for, so the image stays in the Italian."
+    }
+  },
+  "themes": [
+    "love",
+    "memory",
+    "relationships"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": null,
+    "itReviewer": null,
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Etymology: Treccani traces ricordare to cor cordis; Accademia della Crusca notes scordare's own history is more complex, so the bridge says 'traditionally read as', not a flat claim. IT REVIEWER: confirm 'non si scorda mai' is the usual form over 'non si dimentica mai'."
+  }
+}

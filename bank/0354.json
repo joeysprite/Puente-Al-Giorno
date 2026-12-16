@@ -1,0 +1,86 @@
+{
+  "pin": null,
+  "pinWindow": {
+    "from": "02-13",
+    "to": "02-14"
+  },
+  "season": null,
+  "events": [],
+  "createdOn": "2026-12-16",
+  "retiredReason": null,
+  "id": "0354",
+  "type": "idiom",
+  "cue": "What do you call the person you're meant to be with?",
+  "es": {
+    "text": "Mi media naranja",
+    "literal": "my half orange",
+    "meaning": "My soulmate, the person who completes me; also, jokingly, one's spouse.",
+    "example": "Después de tantos años, sigo pensando que es mi media naranja.",
+    "exampleTranslation": "After so many years, I still think they're my other half.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/naranja",
+        "headword": "naranja",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "La mia anima gemella",
+    "literal": "my twin soul",
+    "meaning": "My soulmate, the person I'm meant to be with.",
+    "example": "Dopo tanti anni, penso ancora che sia la mia anima gemella.",
+    "exampleTranslation": "After so many years, I still think they're my soulmate.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "De Mauro",
+        "url": "https://dizionario.internazionale.it/parola/anima-gemella",
+        "headword": "anima gemella",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Two pictures of the perfect partner. Spanish cuts a fruit in half: your media naranja is the other half of you, a piece that fits because it is different, an image usually traced back to Plato's split humans looking for their missing half. Italian doubles a soul instead: your anima gemella is your twin, someone who matches because they are alike. Spanish says completion; Italian says resemblance.",
+    "tags": [
+      "interference_risk",
+      "register_differs"
+    ],
+    "interference": {
+      "es_to_it": "'La mia mezza arancia' means nothing in Italian. And media naranja's joking sense, 'my spouse', doesn't carry over to anima gemella; for that Italian says 'la mia dolce metà'.",
+      "it_to_es": "Spanish has alma gemela too, and it's understood, but the everyday, affectionate phrase is media naranja, and it can simply mean 'my husband' or 'my wife', with a smile."
+    }
+  },
+  "themes": [
+    "love",
+    "food",
+    "relationships"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": null,
+    "itReviewer": null,
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Joe calls this pairing well known and wants it treated as an easy approval. RAE DLE lists media naranja with both senses (perfect match; jokingly, spouse). Plato attribution is common lore, so the bridge says 'usually traced'. IT REVIEWER: confirm 'la mia dolce metà' for the joking spouse sense."
+  }
+}

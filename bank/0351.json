@@ -1,0 +1,83 @@
+{
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "createdOn": "2026-12-16",
+  "retiredReason": null,
+  "id": "0351",
+  "type": "idiom",
+  "cue": "What do you call falling for someone the moment you see them?",
+  "es": {
+    "text": "Un flechazo",
+    "literal": "an arrow-strike",
+    "meaning": "Love at first sight: falling for someone instantly.",
+    "example": "Lo nuestro fue un flechazo: nos conocimos en una boda y no nos separamos más.",
+    "exampleTranslation": "Ours was love at first sight: we met at a wedding and never parted.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/flechazo",
+        "headword": "flechazo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Un colpo di fulmine",
+    "literal": "a lightning strike",
+    "meaning": "Love at first sight: falling for someone instantly.",
+    "example": "Il nostro è stato un colpo di fulmine: ci siamo conosciuti a un matrimonio e non ci siamo più lasciati.",
+    "exampleTranslation": "Ours was love at first sight: we met at a wedding and never parted.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "De Mauro",
+        "url": "https://dizionario.internazionale.it/parola/colpo-di-fulmine",
+        "headword": "colpo di fulmine",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both languages say love at first sight hits you, but they disagree about what hits. Spanish sends an arrow, Cupid's weapon, aimed and personal. Italian sends a bolt of lightning, borrowed from the French coup de foudre: sudden, from above, and nobody's aim at all. One is a shot from a small archer; the other is weather.",
+    "tags": [
+      "shared_metaphor",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Translating the arrow into Italian goes nowhere: 'un colpo di freccia' isn't said. The image Italians reach for is lightning.",
+      "it_to_es": "Translating the lightning into Spanish ('un golpe de rayo') isn't idiomatic. Spanish shoots an arrow: un flechazo."
+    }
+  },
+  "themes": [
+    "love",
+    "weather",
+    "relationships"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": null,
+    "itReviewer": null,
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'."
+  }
+}

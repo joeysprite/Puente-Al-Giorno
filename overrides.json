@@ -609,6 +609,362 @@
     "2027-01-10": {
       "id": "0210",
       "reason": "Holiday slate (Joe, 2026-12-16)"
+    },
+    "2027-01-11": {
+      "id": "0037",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-12": {
+      "id": "0068",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-13": {
+      "id": "0097",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-14": {
+      "id": "0104",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-15": {
+      "id": "0201",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-16": {
+      "id": "0203",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-17": {
+      "id": "0203",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-18": {
+      "id": "0206",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-19": {
+      "id": "0208",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-20": {
+      "id": "0211",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-21": {
+      "id": "0214",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-22": {
+      "id": "0222",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-23": {
+      "id": "0226",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-24": {
+      "id": "0226",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-25": {
+      "id": "0227",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-26": {
+      "id": "0228",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-27": {
+      "id": "0229",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-28": {
+      "id": "0230",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-29": {
+      "id": "0231",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-30": {
+      "id": "0232",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-01-31": {
+      "id": "0232",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-01": {
+      "id": "0281",
+      "reason": "Valentine's run (Joe, 2026-12-16)"
+    },
+    "2027-02-02": {
+      "id": "0233",
+      "reason": "Valentine's run — fallback, swap to 0351 once approved"
+    },
+    "2027-02-03": {
+      "id": "0321",
+      "reason": "Valentine's run (Joe, 2026-12-16)"
+    },
+    "2027-02-04": {
+      "id": "0235",
+      "reason": "Valentine's run — fallback, swap to 0343 once approved"
+    },
+    "2027-02-05": {
+      "id": "0236",
+      "reason": "Valentine's run — fallback, swap to 0352 once approved"
+    },
+    "2027-02-06": {
+      "id": "0237",
+      "reason": "Valentine's run — fallback, swap to 0332 once approved"
+    },
+    "2027-02-07": {
+      "id": "0237",
+      "reason": "Valentine's run — fallback, swap to 0332 once approved"
+    },
+    "2027-02-08": {
+      "id": "0238",
+      "reason": "Valentine's run — fallback, swap to 0276 once approved"
+    },
+    "2027-02-09": {
+      "id": "0239",
+      "reason": "Valentine's run — fallback, swap to 0353 once approved"
+    },
+    "2027-02-10": {
+      "id": "0325",
+      "reason": "Valentine's run (Joe, 2026-12-16)"
+    },
+    "2027-02-12": {
+      "id": "0240",
+      "reason": "Valentine's run — fallback, swap to 0350 once approved"
+    },
+    "2027-02-13": {
+      "id": "0242",
+      "reason": "Valentine's run — fallback, swap to 0354 once approved"
+    },
+    "2027-02-14": {
+      "id": "0242",
+      "reason": "Valentine's run — fallback, swap to 0354 once approved"
+    },
+    "2027-02-15": {
+      "id": "0243",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-16": {
+      "id": "0244",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-17": {
+      "id": "0246",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-18": {
+      "id": "0247",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-19": {
+      "id": "0249",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-20": {
+      "id": "0250",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-21": {
+      "id": "0250",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-22": {
+      "id": "0255",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-23": {
+      "id": "0256",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-24": {
+      "id": "0257",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-25": {
+      "id": "0258",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-26": {
+      "id": "0259",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-27": {
+      "id": "0260",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-02-28": {
+      "id": "0260",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-01": {
+      "id": "0263",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-02": {
+      "id": "0264",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-03": {
+      "id": "0265",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-04": {
+      "id": "0266",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-05": {
+      "id": "0270",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-06": {
+      "id": "0271",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-07": {
+      "id": "0271",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-08": {
+      "id": "0272",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-09": {
+      "id": "0277",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-10": {
+      "id": "0279",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-11": {
+      "id": "0282",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-12": {
+      "id": "0283",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-13": {
+      "id": "0284",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-14": {
+      "id": "0284",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-15": {
+      "id": "0286",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-16": {
+      "id": "0287",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-17": {
+      "id": "0293",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-18": {
+      "id": "0294",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-19": {
+      "id": "0295",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-20": {
+      "id": "0297",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-21": {
+      "id": "0297",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-22": {
+      "id": "0298",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-23": {
+      "id": "0299",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-24": {
+      "id": "0300",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-25": {
+      "id": "0301",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-26": {
+      "id": "0302",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-27": {
+      "id": "0304",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-29": {
+      "id": "0305",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-30": {
+      "id": "0308",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-03-31": {
+      "id": "0309",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-01": {
+      "id": "0310",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-02": {
+      "id": "0311",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-03": {
+      "id": "0315",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-04": {
+      "id": "0315",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-05": {
+      "id": "0316",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-06": {
+      "id": "0317",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-07": {
+      "id": "0318",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-08": {
+      "id": "0322",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-09": {
+      "id": "0323",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-10": {
+      "id": "0324",
+      "reason": "2027 slate — approved, never posted"
+    },
+    "2027-04-11": {
+      "id": "0324",
+      "reason": "2027 slate — approved, never posted"
     }
   }
 }

@@ -1,0 +1,84 @@
+{
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "createdOn": "2026-12-16",
+  "retiredReason": null,
+  "id": "0353",
+  "type": "marker",
+  "cue": "What do you call your partner in a text?",
+  "es": {
+    "text": "Amor",
+    "literal": "love",
+    "meaning": "A pet name for a partner: 'love', 'darling'.",
+    "example": "Ya voy saliendo, amor.",
+    "exampleTranslation": "I'm heading out now, love.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/amor",
+        "headword": "amor",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Amo",
+    "literal": "(clipped from amore) love",
+    "meaning": "A pet name for a partner or close friend, cut short from amore; common in texts and speech.",
+    "example": "Sto uscendo adesso, amo.",
+    "exampleTranslation": "I'm heading out now, love.",
+    "register": "slang",
+    "formality": "avoid_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/amore/",
+        "headword": "amore",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both call a partner 'love', but Italian clips the word and Spanish keeps it whole, and the clipped Italian form collides with real Spanish words. Italian amo, short for amore, is everywhere in texts: 'ok amo', 'ciao amo'. In Spanish, amo is two other things: a noun meaning master or owner, and the verb 'I love'. Spanish calls a partner amor, or mi amor, in full.",
+    "tags": [
+      "false_friend",
+      "register_differs"
+    ],
+    "interference": {
+      "es_to_it": "A Spanish speaker reading 'ok amo' in an Italian text may see 'OK, master' or 'I love'. It is neither: it's a pet name, like 'ok babe'. Note too that standard Italian amo, as a noun, is a fishhook.",
+      "it_to_es": "An Italian who calls a Spanish-speaking partner 'amo' is, to Spanish ears, calling them 'master'. Use amor, or mi amor."
+    }
+  },
+  "themes": [
+    "love",
+    "register",
+    "false_friends",
+    "relationships"
+  ],
+  "cefr": "B1",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": null,
+    "itReviewer": null,
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). The clipped vocative 'amo' is unlikely to be lemmatised; per the 2026-11-28 decision, the IT reviewer's attestation can serve as the source authority. Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14). IT REVIEWER: confirm 'amo' between partners and friends, and the register. ES REVIEWER: confirm 'amo' reads as master/owner."
+  }
+}
