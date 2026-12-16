@@ -50,14 +50,14 @@
     ]
   },
   "bridge": {
-    "note": "Both languages own both pictures, and that is the lesson. Each has the Gospel route, shuttled from Herod to Pilate, and each has the kitchen, out of the frying pan into the coals. What differs is the job the Gospel picture does. Spanish de Herodes a Pilatos covers things going from bad to worse as well as being passed from one office to the next. In Italian, da Erode a Pilato is the runaround: sent from desk to desk with nobody taking your case. For things getting worse, Italian goes to the kitchen: dalla padella nella brace.",
+    "note": "Both languages own both pictures, and that is the lesson. Each has the Gospel route, shuttled from Herod to Pilate, and each has the kitchen, out of the frying pan into the coals. What differs is the job the Gospel picture does. Spanish de Herodes a Pilato covers things going from bad to worse as well as being passed from one office to the next. In Italian, da Erode a Pilato is the runaround: sent from desk to desk with nobody taking your case. For things getting worse, Italian goes to the kitchen: dalla padella nella brace.",
     "tags": [
       "shared_metaphor",
       "interference_risk"
     ],
     "interference": {
       "es_to_it": "Italian has mandare da Erode a Pilato too, but it means being sent from office to office with nobody resolving your case. If things are going from bad to worse, use dalla padella nella brace.",
-      "it_to_es": "Spanish has the kitchen as well: salir de la sartén y caer en las brasas means the same thing. De Herodes a Pilatos also covers it, and adds the sense of being passed from one office to another."
+      "it_to_es": "Spanish has the kitchen as well: salir de la sartén y caer en las brasas means the same thing. De Herodes a Pilato also covers it, and adds the sense of being passed from one office to another."
     }
   },
   "pin": null,
