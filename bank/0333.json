@@ -1,0 +1,83 @@
+{
+  "id": "0333",
+  "type": "idiom",
+  "cue": "How do you say someone is consumed with envy?",
+  "es": {
+    "text": "Ponerse verde de envidia",
+    "literal": "to turn green with envy",
+    "meaning": "To be consumed with envy.",
+    "example": "Cuando vio mi coche nuevo se puso verde de envidia.",
+    "exampleTranslation": "When he saw my new car he went green with envy.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Ponerse verde de envidia",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Essere verde d'invidia",
+    "literal": "to be green with envy",
+    "meaning": "To be consumed with envy.",
+    "example": "Quando ha visto la mia macchina nuova era verde d'invidia.",
+    "exampleTranslation": "When he saw my new car he was green with envy.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/verde/",
+        "headword": "verde",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "The same colour in all three languages, English included. The difference is in the verb. Spanish chooses by meaning: ponerse verde is turning green, estar verde is being it. Italian simply is green, essere verde. And the nouns part ways by one letter: Spanish added an n to the Latin, envidia, while Italian kept invidia.",
+    "tags": [
+      "shared_metaphor",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Invidia, with no n, and di elided to d': verde d'invidia.",
+      "it_to_es": "Envidia has an n. Careful with estar verde on its own: without de envidia it means unripe, or inexperienced."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "emotion",
+    "colours",
+    "envy"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 24 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

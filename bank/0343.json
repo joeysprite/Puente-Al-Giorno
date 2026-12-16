@@ -1,0 +1,82 @@
+{
+  "id": "0343",
+  "type": "idiom",
+  "cue": "How do you say something suits you perfectly?",
+  "es": {
+    "text": "Te queda pintado",
+    "literal": "it looks painted on you",
+    "meaning": "It suits you perfectly; it fits as though made for you.",
+    "example": "Ese vestido te queda pintado.",
+    "exampleTranslation": "That dress looks perfect on you.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Te queda pintado",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Ti sta a pennello",
+    "literal": "it sits on you like a paintbrush",
+    "meaning": "It suits you perfectly; it fits as though made for you.",
+    "example": "Quel vestito ti sta a pennello.",
+    "exampleTranslation": "That dress looks perfect on you.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/pennello/",
+        "headword": "pennello",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both reach for painting to describe a perfect fit. Spanish uses the finished result, pintado, as though the clothes had been painted onto you. Italian uses the tool, a pennello, as though done with a brush. The grammar follows the image: Spanish quedar plus a participle, Italian stare a plus a noun.",
+    "tags": [
+      "shared_metaphor",
+      "preposition_differs"
+    ],
+    "interference": {
+      "es_to_it": "Stare a pennello, with a: 'ti sta dipinto' is not Italian.",
+      "it_to_es": "Quedar and the participle, te queda pintado: 'te está a pincel' means nothing."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "clothes",
+    "art"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 76 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

@@ -1,0 +1,81 @@
+{
+  "id": "0341",
+  "type": "proverb",
+  "cue": "How do you say better safe than sorry?",
+  "es": {
+    "text": "Más vale prevenir que lamentar",
+    "literal": "better to prevent than to regret",
+    "meaning": "Better to take precautions than to deal with the consequences.",
+    "example": "Llévate el paraguas: más vale prevenir que lamentar.",
+    "exampleTranslation": "Take the umbrella: better safe than sorry.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Más vale prevenir que lamentar",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Prevenire è meglio che curare",
+    "literal": "preventing is better than curing",
+    "meaning": "Better to take precautions than to deal with the consequences.",
+    "example": "Prendi l'ombrello: prevenire è meglio che curare.",
+    "exampleTranslation": "Take the umbrella: better safe than sorry.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Prevenire è meglio che curare",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both start by preventing; they end in different rooms. The everyday Spanish ends in regret, lamentar, the feeling after something goes wrong. The Italian ends at the doctor's, curare, the treatment afterwards. Spanish has the medical version too, más vale prevenir que curar, but in daily speech it is the regret that people reach for.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian ends with curare and uses è meglio: 'più vale prevenire' is not the saying.",
+      "it_to_es": "Más vale prevenir que curar exists in Spanish too, mostly about health; the everyday saying ends with lamentar."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "caution",
+    "health"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 52 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

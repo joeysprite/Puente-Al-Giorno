@@ -1,0 +1,82 @@
+{
+  "id": "0338",
+  "type": "collocation",
+  "cue": "How do you say whatever happens?",
+  "es": {
+    "text": "Pase lo que pase",
+    "literal": "happen what may happen",
+    "meaning": "Whatever happens; come what may.",
+    "example": "Pase lo que pase, te llamo esta noche.",
+    "exampleTranslation": "Whatever happens, I'll call you tonight.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/pasar",
+        "headword": "pasar",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Qualunque cosa succeda",
+    "literal": "whatever thing happens",
+    "meaning": "Whatever happens; come what may.",
+    "example": "Qualunque cosa succeda, ti chiamo stasera.",
+    "exampleTranslation": "Whatever happens, I'll call you tonight.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/qualunque/",
+        "headword": "qualunque",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Spanish doubles the verb; Italian names the thing. Pase lo que pase repeats pasar around a relative, the frame Spanish uses for most of its 'whatever' phrases. Italian reaches instead for qualunque cosa, 'whatever thing', and one subjunctive. The trap is the verb: pasar means 'to happen' in Spanish, but Italian passare does not.",
+    "tags": [
+      "false_friend",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "'Passi quel che passi' is not Italian, because passare doesn't mean 'to happen'. Use qualunque cosa succeda, or accada.",
+      "it_to_es": "Spanish doesn't say 'cualquier cosa suceda': it needs the doubled verb, pase lo que pase."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "determination",
+    "subjunctive"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 48 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

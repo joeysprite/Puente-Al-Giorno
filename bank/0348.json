@@ -1,0 +1,82 @@
+{
+  "id": "0348",
+  "type": "idiom",
+  "cue": "How do you say you got up on the wrong side of the bed?",
+  "es": {
+    "text": "Levantarse con el pie izquierdo",
+    "literal": "to get up on the left foot",
+    "meaning": "To start the day badly and stay out of sorts.",
+    "example": "Hoy me levanté con el pie izquierdo: se me quemó el café y perdí el camión.",
+    "exampleTranslation": "I got up on the wrong side of the bed today: I burnt the coffee and missed the bus.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/pie",
+        "headword": "pie",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Alzarsi col piede sbagliato",
+    "literal": "to get up on the wrong foot",
+    "meaning": "To start the day badly and stay out of sorts.",
+    "example": "Oggi mi sono alzato col piede sbagliato: mi si è bruciato il caffè e ho perso l'autobus.",
+    "exampleTranslation": "I got up on the wrong side of the bed today: I burnt the coffee and missed the bus.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Alzarsi col piede sbagliato",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both blame a foot for a bad day. Spanish names it: the left one, izquierdo. Italian just calls it the wrong one, sbagliato, without saying which. English moves the blame to the bed.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian says the wrong foot, sbagliato: 'col piede sinistro' sounds literal.",
+      "it_to_es": "Spanish names the foot, el pie izquierdo. 'Con el pie equivocado' is understood but isn't the idiom."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "luck",
+    "body",
+    "mornings"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 105 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. Example uses camión (bus), the Mexican word."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

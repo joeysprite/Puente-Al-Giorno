@@ -1,0 +1,81 @@
+{
+  "id": "0340",
+  "type": "proverb",
+  "cue": "How do you say take on too much and you do none of it well?",
+  "es": {
+    "text": "El que mucho abarca, poco aprieta",
+    "literal": "he who grasps much squeezes little",
+    "meaning": "Take on too much and you do none of it well.",
+    "example": "Se apuntó a cinco cursos a la vez y no terminó ninguno: el que mucho abarca, poco aprieta.",
+    "exampleTranslation": "He signed up for five courses at once and finished none of them: don't bite off more than you can chew.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "El que mucho abarca, poco aprieta",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Chi troppo vuole, nulla stringe",
+    "literal": "who wants too much grips nothing",
+    "meaning": "Take on too much and you do none of it well.",
+    "example": "Si è iscritto a cinque corsi insieme e non ne ha finito nessuno: chi troppo vuole, nulla stringe.",
+    "exampleTranslation": "He signed up for five courses at once and finished none of them: don't bite off more than you can chew.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Chi troppo vuole, nulla stringe",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both are about hands. Spanish spreads its arms to take in too much, abarcar, and ends up squeezing little. Italian starts from wanting too much and ends up gripping nothing at all. The Spanish loss is partial, poco; the Italian loss is total, nulla. Italian is the harsher of the two.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian frames it as wanting, chi troppo vuole, and ends in nulla, not 'poco'.",
+      "it_to_es": "Spanish ends gentler, poco aprieta, not 'nada'. And it grasps, abarca, rather than wants."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "ambition",
+    "hands"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 51 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

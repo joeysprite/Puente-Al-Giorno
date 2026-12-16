@@ -1,0 +1,81 @@
+{
+  "id": "0347",
+  "type": "idiom",
+  "cue": "How do you say you know a place inside out?",
+  "es": {
+    "text": "Conocer como la palma de la mano",
+    "literal": "to know like the palm of one's hand",
+    "meaning": "To know something intimately.",
+    "example": "Conoce el barrio como la palma de su mano.",
+    "exampleTranslation": "She knows the neighbourhood like the back of her hand.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/palma",
+        "headword": "palma",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Conoscere come le proprie tasche",
+    "literal": "to know like one's own pockets",
+    "meaning": "To know something intimately.",
+    "example": "Conosce il quartiere come le sue tasche.",
+    "exampleTranslation": "She knows the neighbourhood like the back of her hand.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/tasca/",
+        "headword": "tasca",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Everyone knows something intimately, but each language picks a different part of the body or the outfit. Spanish knows the palm of the hand, English the back of it, and Italian the inside of its own pockets. Spanish and English point at the same hand from opposite sides.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian knows its pockets: come le proprie tasche, or come le mie tasche. Not the palm.",
+      "it_to_es": "Spanish knows the palm: como la palma de la mano. 'Como sus bolsillos' isn't said."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "body",
+    "knowledge"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 104 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

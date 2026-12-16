@@ -1,0 +1,81 @@
+{
+  "id": "0335",
+  "type": "idiom",
+  "cue": "How do you say you got yourself muddled?",
+  "es": {
+    "text": "Hacerse un lío",
+    "literal": "to make oneself a bundle",
+    "meaning": "To get muddled; to tie oneself in knots.",
+    "example": "Me hice un lío con las fechas y llegué un día antes.",
+    "exampleTranslation": "I got the dates muddled and turned up a day early.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": "In Mexico, hacerse bolas is at least as common (MX reviewer).",
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/l%C3%ADo",
+        "headword": "lío",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Fare un pasticcio",
+    "literal": "to make a pie",
+    "meaning": "To make a mess of something, usually through confusion.",
+    "example": "Ho fatto un pasticcio con le date e sono arrivato un giorno prima.",
+    "exampleTranslation": "I made a mess of the dates and turned up a day early.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/pasticcio/",
+        "headword": "pasticcio",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Spanish ties itself into a bundle; Italian bakes a pie. Lío is a bundle tied with string, and by extension any tangle. Pasticcio is a baked dish of mixed ingredients, and by extension any muddle. The grammar puts the mess in different places: Spanish keeps it inside the speaker with a reflexive, hacerse un lío, while Italian sets it out on the table as something you have made, fare un pasticcio. In Mexico the everyday form is hacerse bolas, getting balled up.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "No reflexive: fare un pasticcio, not 'farsi un pasticcio'. If you mean muddled in your head, Italian says confondersi.",
+      "it_to_es": "'Hacer un pastel' is not the idiom: say hacerse un lío, or hacerse bolas in Mexico. Careful with lío elsewhere: tener un lío con alguien means having an affair."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "confusion",
+    "food"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 36 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. MX reviewer, candidate row 36: 'También usamos hacerse bolas'."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

@@ -1,0 +1,81 @@
+{
+  "id": "0342",
+  "type": "proverb",
+  "cue": "How do you say he who laughs last laughs best?",
+  "es": {
+    "text": "El que ríe último, ríe mejor",
+    "literal": "he who laughs last laughs best",
+    "meaning": "The final outcome is what counts, not the early advantage.",
+    "example": "Se burlaron de su idea y ahora es la que más vende: el que ríe último, ríe mejor.",
+    "exampleTranslation": "They laughed at her idea and now it's the best-seller: he who laughs last laughs best.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "El que ríe último, ríe mejor",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Ride bene chi ride ultimo",
+    "literal": "laughs well who laughs last",
+    "meaning": "The final outcome is what counts, not the early advantage.",
+    "example": "Hanno riso della sua idea e ora è quella che vende di più: ride bene chi ride ultimo.",
+    "exampleTranslation": "They laughed at her idea and now it's the best-seller: he who laughs last laughs best.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Ride bene chi ride ultimo",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "The same joke told in the opposite order. Spanish starts with the person, el que ríe último, and saves the verdict for the end. Italian opens with the verdict, ride bene, and reveals who at the end. And Italian laughs 'well', bene, where Spanish laughs 'better', mejor.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Verb first, ride bene chi ride ultimo, and bene, not 'meglio'.",
+      "it_to_es": "The person comes first, el que ríe último, and the verdict is mejor."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "humor",
+    "revenge"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 74 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

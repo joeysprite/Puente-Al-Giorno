@@ -1,0 +1,82 @@
+{
+  "id": "0345",
+  "type": "proverb",
+  "cue": "How do you say the grass is always greener?",
+  "es": {
+    "text": "La hierba del vecino siempre es más verde",
+    "literal": "the neighbour's grass is always greener",
+    "meaning": "Other people's situations always look better than your own.",
+    "example": "Siempre quiere el trabajo de su hermano: la hierba del vecino siempre es más verde.",
+    "exampleTranslation": "He always wants his brother's job: the grass is always greener.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": "In Mexico and much of Latin America the grass is pasto: el pasto del vecino siempre es más verde.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "La hierba del vecino siempre es más verde",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "L'erba del vicino è sempre più verde",
+    "literal": "the neighbour's grass is always greener",
+    "meaning": "Other people's situations always look better than your own.",
+    "example": "Vuole sempre il lavoro di suo fratello: l'erba del vicino è sempre più verde.",
+    "exampleTranslation": "He always wants his brother's job: the grass is always greener.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "L'erba del vicino è sempre più verde",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "A twin, with one regional twist on the Spanish side. Italian has one word for grass, erba. Spanish has two, and which one you hear depends on where you are: hierba in Spain, pasto in Mexico and much of Latin America. The neighbour, the green and the envy are the same everywhere.",
+    "tags": [
+      "cognate_pair",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Erba, no h, and sempre before più: è sempre più verde.",
+      "it_to_es": "In Mexico say el pasto del vecino. Hierba is understood, but pasto is the everyday word."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "envy",
+    "nature"
+  ],
+  "cefr": "A2",
+  "difficulty": 1,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 85 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

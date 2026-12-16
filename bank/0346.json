@@ -1,0 +1,82 @@
+{
+  "id": "0346",
+  "type": "idiom",
+  "cue": "How do you say you worked extremely hard for something?",
+  "es": {
+    "text": "Sudar la gota gorda",
+    "literal": "to sweat the fat drop",
+    "meaning": "To work extremely hard for something.",
+    "example": "Sudamos la gota gorda para terminar la mudanza en un día.",
+    "exampleTranslation": "We sweated buckets to finish the move in a day.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/gota",
+        "headword": "gota",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Sudare sette camicie",
+    "literal": "to sweat seven shirts",
+    "meaning": "To work extremely hard for something.",
+    "example": "Abbiamo sudato sette camicie per finire il trasloco in un giorno.",
+    "exampleTranslation": "We sweated buckets to finish the move in a day.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/camicia/",
+        "headword": "camicia",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both sweat, and both use sudar as a transitive verb with an object. They measure the effort differently. Spanish holds up one single drop, but a fat one, la gota gorda. Italian counts the shirts you've soaked through, seven of them. Spanish describes the size of the drop; Italian counts the laundry.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "'Sudare la goccia grassa' is not Italian: Italian counts shirts, sudare sette camicie.",
+      "it_to_es": "'Sudar siete camisas' is not Spanish: it's one drop, la gota, and it's gorda."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "work",
+    "effort",
+    "numbers"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 103 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

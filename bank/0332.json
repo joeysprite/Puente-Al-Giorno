@@ -1,0 +1,82 @@
+{
+  "id": "0332",
+  "type": "proverb",
+  "cue": "How do you say love blinds people to faults?",
+  "es": {
+    "text": "El amor es ciego",
+    "literal": "love is blind",
+    "meaning": "Love blinds people to a person's faults.",
+    "example": "Todos ven que le miente menos ella: el amor es ciego.",
+    "exampleTranslation": "Everyone can see he lies to her except her: love is blind.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "El amor es ciego",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "L'amore è cieco",
+    "literal": "love is blind",
+    "meaning": "Love blinds people to a person's faults.",
+    "example": "Tutti vedono che le mente tranne lei: l'amore è cieco.",
+    "exampleTranslation": "Everyone can see he lies to her except her: love is blind.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "L'amore è cieco",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "A true twin, word for word, and both share it with English. What to notice is how quietly the two adjectives differ: Spanish ciego, Italian cieco, the same Latin word, one with the ie that Spanish loves and one with the plain e that Italian keeps. It is a pattern worth knowing: tiempo and tempo, piedra and pietra, cierto and certo.",
+    "tags": [
+      "cognate_pair",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Cieco, not 'ciego': no ie in Italian. The ci is the ch sound, so it sounds like 'CHEH-ko'.",
+      "it_to_es": "Ciego, with the diphthong. The c is soft before i: an s sound in Latin America, a th sound in much of Spain."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "love",
+    "body"
+  ],
+  "cefr": "A2",
+  "difficulty": 1,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 13 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

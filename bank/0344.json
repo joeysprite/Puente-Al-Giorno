@@ -1,0 +1,82 @@
+{
+  "id": "0344",
+  "type": "idiom",
+  "cue": "How do you say someone is an important person?",
+  "es": {
+    "text": "Un pez gordo",
+    "literal": "a fat fish",
+    "meaning": "An important or powerful person.",
+    "example": "Su tío es un pez gordo del gobierno.",
+    "exampleTranslation": "His uncle is a big shot in the government.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/pez",
+        "headword": "pez",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Un pezzo grosso",
+    "literal": "a big piece",
+    "meaning": "An important or powerful person.",
+    "example": "Suo zio è un pezzo grosso del governo.",
+    "exampleTranslation": "His uncle is a big shot in the government.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/pezzo/",
+        "headword": "pezzo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "They sound like a twin and are not. Spanish pez is a fish; Italian pezzo is a piece. So the Spanish big shot is a fat fish and the Italian one is a big piece, two images that happen to rhyme across the languages. The adjectives are false friends as well: Italian grosso means big, while Spanish grueso means thick, and Spanish gordo means fat.",
+    "tags": [
+      "false_friend",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Pezzo is a piece, not a fish (that's pesce), and grosso, not 'gordo'.",
+      "it_to_es": "Pez is a fish: 'un pedazo grande' is not the idiom. Italian grosso is Spanish grande, not grueso."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "power",
+    "animals"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 77 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

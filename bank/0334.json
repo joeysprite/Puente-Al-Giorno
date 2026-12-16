@@ -1,0 +1,81 @@
+{
+  "id": "0334",
+  "type": "idiom",
+  "cue": "How do you say someone is in a precarious position?",
+  "es": {
+    "text": "Bailar en la cuerda floja",
+    "literal": "to dance on the slack rope",
+    "meaning": "To be in a precarious position where one slip ruins everything.",
+    "example": "Con dos trabajos y sin ahorros, vive bailando en la cuerda floja.",
+    "exampleTranslation": "With two jobs and no savings, he lives on a knife-edge.",
+    "register": "standard",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/cuerda",
+        "headword": "cuerda",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Camminare sul filo del rasoio",
+    "literal": "to walk on the razor's edge",
+    "meaning": "To be in a precarious position where one slip ruins everything.",
+    "example": "Con due lavori e niente risparmi, cammina sul filo del rasoio.",
+    "exampleTranslation": "With two jobs and no savings, he lives on a knife-edge.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/rasoio/",
+        "headword": "rasoio",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Spanish is at the circus; Italian is at the barber's. The Spanish performer dances on a rope that has gone slack, where the danger is falling. The Italian walks along the edge of a razor, where the danger is the cut. Same lesson, one slip and it is over, told with two very different kinds of fear.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "'Ballare sulla corda floscia' means nothing in Italian. The image is the blade: sul filo del rasoio.",
+      "it_to_es": "Spanish also says estar en el filo de la navaja, but the everyday picture is the slack rope. 'El filo de la cuchilla' is not the idiom."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "risk",
+    "danger"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 33 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

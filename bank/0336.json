@@ -1,0 +1,81 @@
+{
+  "id": "0336",
+  "type": "idiom",
+  "cue": "How do you say you're utterly exhausted?",
+  "es": {
+    "text": "Estar muerto de cansancio",
+    "literal": "to be dead from tiredness",
+    "meaning": "To be utterly exhausted.",
+    "example": "Llegué a casa muerto de cansancio y me dormí en el sofá.",
+    "exampleTranslation": "I got home dead tired and fell asleep on the sofa.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/muerto",
+        "headword": "muerto",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Essere stanco morto",
+    "literal": "to be tired dead",
+    "meaning": "To be utterly exhausted.",
+    "example": "Sono arrivato a casa stanco morto e mi sono addormentato sul divano.",
+    "exampleTranslation": "I got home dead tired and fell asleep on the sofa.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/stanco/",
+        "headword": "stanco",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both languages die of tiredness, but they put it together differently. Spanish needs a preposition and a noun: muerto de cansancio, dead from tiredness, the same frame as muerto de hambre or muerto de risa. Italian just sets two adjectives side by side, stanco morto, the way it also says ubriaco fradicio or pieno zeppo, and both words agree: stanca morta, stanchi morti.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Morto di stanchezza exists, but the everyday form is two adjectives, stanco morto, and both agree with the speaker.",
+      "it_to_es": "'Cansado muerto' is not Spanish: it needs de and the noun, muerto de cansancio. Or just estoy muerto."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "body",
+    "tiredness"
+  ],
+  "cefr": "A2",
+  "difficulty": 1,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 44 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

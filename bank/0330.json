@@ -1,0 +1,83 @@
+{
+  "id": "0330",
+  "type": "idiom",
+  "cue": "How do you say someone went pale with shock?",
+  "es": {
+    "text": "Ponerse blanco",
+    "literal": "to turn white",
+    "meaning": "To go pale from shock, fright or bad news.",
+    "example": "Cuando vio la cuenta se puso blanco.",
+    "exampleTranslation": "When he saw the bill he went white.",
+    "register": "standard",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Ponerse blanco",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Sbiancare",
+    "literal": "to whiten",
+    "meaning": "To go pale from shock, fright or bad news.",
+    "example": "Quando ha visto il conto è sbiancato.",
+    "exampleTranslation": "When he saw the bill he went white.",
+    "register": "standard",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/sbiancare/",
+        "headword": "sbiancare",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both languages drain the colour from the face, but they build the change differently. Spanish needs two words, the verb of sudden change ponerse plus the colour, and Mexican speakers often name the cause as well: se puso blanco del susto. Italian packs the whole change into one verb made from the colour itself, sbiancare, the same way it says arrossire for going red.",
+    "tags": [
+      "interference_risk",
+      "auxiliary_trap"
+    ],
+    "interference": {
+      "es_to_it": "Don't translate ponerse: 'mettersi bianco' is not Italian. Use sbiancare, and with essere in the past: è sbiancato, not ha sbiancato.",
+      "it_to_es": "Spanish has no one-word verb for this. Blanquear means to whiten or bleach something, not to go pale: say ponerse blanco, or quedarse blanco for a frozen, speechless shock."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "body",
+    "emotion",
+    "fear"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 1 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. MX reviewer, candidate row 4 note: 'Decimos ponerse blanco del susto'."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

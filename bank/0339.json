@@ -1,0 +1,81 @@
+{
+  "id": "0339",
+  "type": "proverb",
+  "cue": "How do you say what you don't know can't hurt you?",
+  "es": {
+    "text": "Ojos que no ven, corazón que no siente",
+    "literal": "eyes that don't see, heart that doesn't feel",
+    "meaning": "What you don't know about can't hurt you.",
+    "example": "No le cuentes lo de la fiesta: ojos que no ven, corazón que no siente.",
+    "exampleTranslation": "Don't tell him about the party: what he doesn't know won't hurt him.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Ojos que no ven, corazón que no siente",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Occhio non vede, cuore non duole",
+    "literal": "eye doesn't see, heart doesn't ache",
+    "meaning": "What you don't know about can't hurt you.",
+    "example": "Non dirgli della festa: occhio non vede, cuore non duole.",
+    "exampleTranslation": "Don't tell him about the party: what he doesn't know won't hurt him.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Occhio non vede, cuore non duole",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "The same eye and the same heart, built two ways. Spanish gives two eyes and two relative clauses: ojos que no ven, corazón que no siente. Italian strips it to the bone, one eye and two bare statements: occhio non vede, cuore non duole. And the hearts suffer differently. The Spanish one doesn't feel; the Italian one doesn't ache.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Singular, and no 'che': occhio non vede, cuore non duole. Dolere, not sentire.",
+      "it_to_es": "Plural eyes and the relative que: ojos que no ven, corazón que no siente."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "body",
+    "honesty"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 50 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

@@ -1,0 +1,82 @@
+{
+  "id": "0349",
+  "type": "idiom",
+  "cue": "How do you say someone has nerve or courage?",
+  "es": {
+    "text": "Tener agallas",
+    "literal": "to have gills",
+    "meaning": "To have nerve or courage.",
+    "example": "Hay que tener agallas para renunciar sin tener otro trabajo.",
+    "exampleTranslation": "It takes guts to quit without another job lined up.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/agalla",
+        "headword": "agalla",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Avere fegato",
+    "literal": "to have liver",
+    "meaning": "To have nerve or courage.",
+    "example": "Ci vuole fegato per licenziarsi senza un altro lavoro.",
+    "exampleTranslation": "It takes guts to quit without another job lined up.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/fegato/",
+        "headword": "fegato",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Courage lives in a different organ in each language. Spanish gives it gills, agallas, a fish's breathing apparatus. Italian puts it in the liver, fegato. English sends it to the guts. Three languages, three organs, one meaning.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian courage is in the liver: avere fegato, no article. 'Avere le branchie' is just fish anatomy.",
+      "it_to_es": "'Tener hígado' means nothing here: Spanish courage has gills, tener agallas, always plural."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "courage",
+    "body",
+    "animals"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 106 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}

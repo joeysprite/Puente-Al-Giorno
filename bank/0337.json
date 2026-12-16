@@ -1,0 +1,82 @@
+{
+  "id": "0337",
+  "type": "collocation",
+  "cue": "How do you say whatever it takes?",
+  "es": {
+    "text": "Cueste lo que cueste",
+    "literal": "cost what it may cost",
+    "meaning": "Whatever it takes; at any price.",
+    "example": "Vamos a terminar el proyecto a tiempo, cueste lo que cueste.",
+    "exampleTranslation": "We're going to finish the project on time, whatever it takes.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/costar",
+        "headword": "costar",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Costi quel che costi",
+    "literal": "cost what it may cost",
+    "meaning": "Whatever it takes; at any price.",
+    "example": "Finiremo il progetto in tempo, costi quel che costi.",
+    "exampleTranslation": "We'll finish the project on time, whatever it takes.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/costare/",
+        "headword": "costare",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "The same doubled subjunctive in both: the verb, a relative, the verb again. It is a frame both languages use for 'whatever happens' and 'whoever comes'. The pieces differ only slightly: Spanish lo que, Italian quel che, and the Spanish verb picks up its ue in the stressed syllable.",
+    "tags": [
+      "cognate_pair",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Quel che (or quello che), not 'lo che', and costi both times.",
+      "it_to_es": "Lo que, not 'el que', and cueste, with the ue diphthong, both times."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "determination",
+    "subjunctive"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 46 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+  },
+  "createdOn": "2026-12-16",
+  "retiredReason": null
+}
