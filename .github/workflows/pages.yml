@@ -1,0 +1,25 @@
+name: Deploy landing/ to GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths: ['landing/**']
+  # Commits pushed by the daily bot (GITHUB_TOKEN) don't trigger push events,
+  # so redeploy whenever the daily rebuild finishes.
+  workflow_run:
+    workflows: ['Rebuild landing page daily']
+    types: [completed]
+  workflow_dispatch: {}
+permissions: {contents: read, pages: write, id-token: write}
+concurrency: {group: pages, cancel-in-progress: true}
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment: {name: github-pages, url: '${{ steps.deployment.outputs.page_url }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: landing}
+      - id: deployment
+        uses: actions/deploy-pages@v4
