@@ -577,6 +577,38 @@
     "2026-12-30": {
       "id": "0224",
       "reason": "December slate"
+    },
+    "2027-01-02": {
+      "id": "0059",
+      "reason": "Holiday slate (Joe, 2026-12-16)"
+    },
+    "2027-01-03": {
+      "id": "0059",
+      "reason": "Holiday slate (Joe, 2026-12-16)"
+    },
+    "2027-01-04": {
+      "id": "0216",
+      "reason": "Holiday slate (Joe, 2026-12-16)"
+    },
+    "2027-01-05": {
+      "id": "0106",
+      "reason": "Holiday slate (Joe, 2026-12-16)"
+    },
+    "2027-01-07": {
+      "id": "0303",
+      "reason": "Holiday slate (Joe, 2026-12-16)"
+    },
+    "2027-01-08": {
+      "id": "0019",
+      "reason": "Holiday slate (Joe, 2026-12-16)"
+    },
+    "2027-01-09": {
+      "id": "0210",
+      "reason": "Holiday slate (Joe, 2026-12-16)"
+    },
+    "2027-01-10": {
+      "id": "0210",
+      "reason": "Holiday slate (Joe, 2026-12-16)"
     }
   }
 }
