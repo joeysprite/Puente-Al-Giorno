@@ -72,10 +72,10 @@
   "cefr": "B1",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
+    "reviewedOn": "2026-12-16",
     "notes": "Drafted by Claude 2026-08-15 at Joe's suggestion (pair pedir posada with an appropriate Italian entry, if one exists). SOURCES NOT HUMAN-VERIFIED — RAE 'posada' and Treccani 'novena' read via search, not opened by a person. WHY THIS PAIRING AND NOT A LITERAL TRANSLATION: there is no Italian ritual matching the Mexican posada's door-to-door theater — I looked specifically for one (novena traditions, zampognari, presepe vivente) before settling on 'la novena di Natale' as the honest match: same nine days, same Mary's-nine-months symbolism per Treccani's own encyclopedia entry, same devotional root, but no reenacted dialogue on the Italian side. If Joe or a reviewer would rather NOT ship this pairing precisely because the traditions diverge this much, that's a legitimate call — flagging rather than deciding it myself. ES REVIEWER: confirm whether to widen regions beyond Mexico (Guatemala has posadas too, in smaller form) or keep the regionNote as the honest hedge. IT REVIEWER: confirm register — 'novena' may read slightly more formal/devotional than the colloquial energy of 'pedir posada,' and confirm whether zampognari is still the fairest example to lead with or whether it undersells how the tradition is actually experienced today, especially outside the South. PLACEMENT: pinWindow 12-16 to 12-24, same mechanism as 0077 (no year-boundary crossing, so the 0291 bug does not apply here). Because 0292 already holds a hard pin on 12-24 and 0290 on 12-25, the scheduler will place this somewhere in 12-16..12-23 in practice, not necessarily on the 24th — worth knowing, not a defect.\n\nITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-12-05 that currency-only objections ship with a note in the bridge (same rule as the other 26). Signed on that basis."
   },
   "createdOn": "2026-08-15",

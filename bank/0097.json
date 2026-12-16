@@ -72,10 +72,10 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "draft",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
+    "reviewedOn": "2026-12-16",
     "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Content-vs-extent framing; the Italian la is a small grammar lesson in itself."
   },
   "createdOn": "2026-07-21",

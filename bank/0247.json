@@ -72,10 +72,10 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
+    "reviewedOn": "2026-12-16",
     "notes": "ANSWERED (reviewer 2026-12-02): \"informal\". 'Al volo' does carry informality, so the exam tag should not be neutral. Drafted by Claude 2026-08-01, batch 1. SOURCES NOT HUMAN-VERIFIED, and both URLs were constructed from the standard headword pattern rather than opened — check both before verifying. THE ENTRY RESTS ENTIRELY ON THE SCOPE CLAIM and that claim needs the reviewers more than most: my reading is that Spanish 'al vuelo' is overwhelmingly cognitive (coger/captar algo al vuelo = to be quick on the uptake) while Italian 'al volo' is general-purpose. If the Spanish is in fact used freely for physical tasks too, this is a plain freebie with no lesson in it and should be demoted. FOR THE SPANISH REVIEWER: would 'lo hago al vuelo' about a physical errand sound natural to you, or odd? That single question decides whether this entry survives. FOR THE ITALIAN REVIEWER: register set colloquial/neutral on the IT side — does 'al volo' carry any informality, or is it neutral enough for an exam? NOTE ON ENTRY TEXT: the ES side is given as the bare adverbial 'al vuelo' rather than a full verb phrase, since it attaches to several verbs (coger, captar, pillar); confirm that is the right citation form. EXAMPLES ARE ORIGINAL."
   },
   "createdOn": "2026-08-01",

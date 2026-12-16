@@ -69,10 +69,10 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
+    "reviewedOn": "2026-12-16",
     "notes": "Drafted by Claude 2026-11-24 from CANDIDATES.md row 5 (Instagram set). The Italian side is TIER A — it came from the Italian reviewer's own teaching account — which supports its currency but is not a review of this pairing. SOURCES NOT HUMAN-VERIFIED. ES REVIEWER: (a) is 'echar chispas' current in MX? (b) ⚑ I HAVE CLAIMED IT IS ALWAYS VISIBLE ANGER — if it can also describe anger someone is hiding, the bridge's central contrast collapses. IT REVIEWER: (a) confirm the singular 'capello'; (b) confirm 'per' and not another preposition.\n\nITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-12-05 that currency-only objections ship with a note in the bridge (same rule as the other 26). Signed on that basis."
   },
   "createdOn": "2026-11-24",

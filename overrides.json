@@ -523,24 +523,24 @@
       "reason": "December slate"
     },
     "2026-12-16": {
-      "id": "0225",
-      "reason": "Fallback — swap to 0313 once approved"
+      "id": "0313",
+      "reason": "December slate — 0313 approved 2026-12-16 (was fallback 0225)"
     },
     "2026-12-17": {
       "id": "0216",
       "reason": "December slate"
     },
     "2026-12-18": {
-      "id": "0226",
-      "reason": "Fallback — swap to 0327 once approved"
+      "id": "0327",
+      "reason": "December slate — 0327 approved 2026-12-16 (was fallback 0226)"
     },
     "2026-12-19": {
-      "id": "0228",
-      "reason": "Fallback — swap to 0291 once approved"
+      "id": "0291",
+      "reason": "December slate — 0291 approved 2026-12-16 (was fallback 0228)"
     },
     "2026-12-20": {
-      "id": "0228",
-      "reason": "Fallback — swap to 0291 once approved"
+      "id": "0291",
+      "reason": "December slate — 0291 approved 2026-12-16 (was fallback 0228)"
     },
     "2026-12-21": {
       "id": "0217",
@@ -555,12 +555,8 @@
       "reason": "December slate"
     },
     "2026-12-24": {
-      "id": "0229",
-      "reason": "Fallback — swap to 0292 once approved"
-    },
-    "2026-12-25": {
-      "id": "0230",
-      "reason": "Fallback — swap to 0290 once approved"
+      "id": "0292",
+      "reason": "December slate — 0292 approved 2026-12-16; override kept because 0291's pinWindow outranks the pin"
     },
     "2026-12-26": {
       "id": "0220",
@@ -571,8 +567,8 @@
       "reason": "December slate"
     },
     "2026-12-28": {
-      "id": "0231",
-      "reason": "Fallback — swap to 0328 once approved"
+      "id": "0328",
+      "reason": "December slate — 0328 approved 2026-12-16; override kept because 0291's pinWindow outranks the pin"
     },
     "2026-12-29": {
       "id": "0221",
@@ -581,10 +577,6 @@
     "2026-12-30": {
       "id": "0224",
       "reason": "December slate"
-    },
-    "2026-12-31": {
-      "id": "0233",
-      "reason": "Fallback — swap to 0329 once approved"
     }
   }
 }

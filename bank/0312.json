@@ -74,10 +74,10 @@
   "cefr": "B1",
   "difficulty": 2,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
+    "reviewedOn": "2026-12-16",
     "notes": "Drafted by Claude 2026-08-15 at Joe's request, to fill Reyes/Epifania — previously fully dark, no entry anywhere in the bank referenced Reyes Magos, Epifania, or Befana. SOURCES NOT HUMAN-VERIFIED: RAE 'rey' entry (Rey Mago sense) and Treccani 'befana' entry were read via search, not opened and verified by a person. THE PROVERB IN THE BRIDGE ('Epifania tutte le feste porta via') is sourced directly from inside the Treccani 'epifania' dictionary entry, not a secondary source — genuinely proverb-grade and could earn its own entry someday. ES REVIEWER: confirm the capitalization convention and whether MX phrasing diverges from the ES example given. IT REVIEWER: confirm 'la Befana' register — Treccani marks it as the standard popular name, not dialectal, but wants a native check — and confirm whether asking about 'i Re Magi' on Jan 6 genuinely reads as a miss in practice; the interference claim is my inference from the dictionary entries, not attested usage. PLACEMENT: pin (month 1, day 6), matching the convention set by 0100/0290/0292 rather than driving it off the 'reyes' key already sitting unused in events.json — same open question left on those three: Joe may prefer moving this whole greetings batch onto events instead of pins."
   },
   "createdOn": "2026-08-15",

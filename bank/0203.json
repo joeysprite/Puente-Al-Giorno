@@ -70,10 +70,10 @@
   "cefr": "B1",
   "difficulty": 1,
   "review": {
-    "status": "draft",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
+    "reviewedOn": "2026-12-16",
     "notes": "From Joe's Italian teacher's prepositions crash course, 2026-07-16. ES pairing chosen by Claude, unverified — reviewer to confirm."
   },
   "createdOn": "2026-07-16",

@@ -19,11 +19,11 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/t%C3%BAnel",
-        "headword": "túnel",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "Ver la luz al final del túnel",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -71,11 +71,11 @@
   "cefr": "B1",
   "difficulty": 2,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
-    "notes": "VARIANT (reviewer 2026-12-02): they annotated the headword \"O ANCHE ALLA FINE DEL TUNNEL\" — 'alla fine del tunnel' circulates alongside 'in fondo al'. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 22). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened; both are loanword entries and may not carry the figurative locution at all, in which case both sides need recitation. PROVENANCE NOTE THE REVIEWERS SHOULD WEIGH: this is almost certainly a shared modern borrowing rather than parallel native development — both languages took a railway image into political and journalistic use in roughly the same period, and the Italian keeps the English spelling. Same category as 0281 (farfalle nello stomaco). If the bank wants to be straight with subscribers, the bridge should probably say so rather than implying independent invention; I have left that out of the learner-facing note pending Joe's call on how much etymology belongs there. Register is journalistic on both sides rather than folk-proverbial — confirm ok_in_exam is right.\n\njf 2026-12-05: phrase not found on the cited page. Per Joe's rule that a reviewer can be the authority, the Spanish source becomes the Spanish reviewer's attestation: convert to 'Native reviewer' (attestedBy native-mx-01) when their tick comes back."
+    "reviewedOn": "2026-12-16",
+    "notes": "VARIANT (reviewer 2026-12-02): they annotated the headword \"O ANCHE ALLA FINE DEL TUNNEL\" — 'alla fine del tunnel' circulates alongside 'in fondo al'. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 22). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened; both are loanword entries and may not carry the figurative locution at all, in which case both sides need recitation. PROVENANCE NOTE THE REVIEWERS SHOULD WEIGH: this is almost certainly a shared modern borrowing rather than parallel native development — both languages took a railway image into political and journalistic use in roughly the same period, and the Italian keeps the English spelling. Same category as 0281 (farfalle nello stomaco). If the bank wants to be straight with subscribers, the bridge should probably say so rather than implying independent invention; I have left that out of the learner-facing note pending Joe's call on how much etymology belongs there. Register is journalistic on both sides rather than folk-proverbial — confirm ok_in_exam is right.\n\njf 2026-12-05: phrase not found on the cited page. Per Joe's rule that a reviewer can be the authority, the Spanish source becomes the Spanish reviewer's attestation: convert to 'Native reviewer' (attestedBy native-mx-01) when their tick comes back.\n\nES SOURCE REPLACED 2026-12-16: RAE (DLE) <https://dle.rae.es/t%C3%BAnel> did not carry the phrase (jf, 2026-12-05). Replaced by the Spanish reviewer's attestation, per Joe's rule."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

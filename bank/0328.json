@@ -25,11 +25,11 @@
     "regionNote": "The prank day is shared across Spain and Latin America; the 'palomita' rhyme is especially Mexican.",
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/inocentada",
-        "headword": "inocentada",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "¡Inocente palomita!",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -73,10 +73,10 @@
   "cefr": "B1",
   "difficulty": 2,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
-    "notes": "Drafted by Claude 2026-11-15 at Joe's request for an Advent/national-traditions December. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person); dates and customs come from press/heritage sources, not RAE/Treccani. Phrase type set to collocation; may be better as 'formula'. ES REVIEWER: confirm 'inocente palomita' as Mexican-strong and the full rhyme. IT REVIEWER: confirm paper-fish custom is still alive.\n\njf 2026-12-05: phrase not found on the cited page. Per Joe's rule that a reviewer can be the authority, the Spanish source becomes the Spanish reviewer's attestation: convert to 'Native reviewer' (attestedBy native-mx-01) when their tick comes back."
+    "reviewedOn": "2026-12-16",
+    "notes": "Drafted by Claude 2026-11-15 at Joe's request for an Advent/national-traditions December. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person); dates and customs come from press/heritage sources, not RAE/Treccani. Phrase type set to collocation; may be better as 'formula'. ES REVIEWER: confirm 'inocente palomita' as Mexican-strong and the full rhyme. IT REVIEWER: confirm paper-fish custom is still alive.\n\njf 2026-12-05: phrase not found on the cited page. Per Joe's rule that a reviewer can be the authority, the Spanish source becomes the Spanish reviewer's attestation: convert to 'Native reviewer' (attestedBy native-mx-01) when their tick comes back.\n\nES SOURCE REPLACED 2026-12-16: RAE (DLE) <https://dle.rae.es/inocentada> did not carry the phrase (jf, 2026-12-05). Replaced by the Spanish reviewer's attestation, per Joe's rule.\n\nSPANISH REVIEWER 2026-12-16 (native-mx-01): passed; note: \"La frase completa es \"Inocente palomita que te dejaste engañar, sabiendo que en este día nada se puede confiar\"\""
   }
 }

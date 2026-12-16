@@ -19,11 +19,11 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "Cervantes",
-        "url": "https://cvc.cervantes.es/lengua/refranero/",
-        "headword": "el tiempo lo cura todo",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "El tiempo lo cura todo",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-16",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -72,11 +72,11 @@
   "cefr": "B1",
   "difficulty": 2,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
-    "notes": "Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 2). SOURCES ARE WEAK ON BOTH SIDES AND NEED REPLACING: the ES citation is a bare Cervantes refranero root URL, not a ficha (same defect as 0251), and the IT citation is a `tempo` headword that may not carry this proverb at all — Treccani may file it nowhere, since it is closer to a common saying than a lexicalised locution. VERIFY OR RESOURCE BEFORE APPROVAL. THE REDUNDANT-LO CLAIM IS THE ENTRY'S HIGH-VALUE CONTENT and I am fairly confident of it as grammar, but ES REVIEWER should confirm that 'el tiempo cura todo' without the lo genuinely sounds incomplete rather than merely less common. IT REVIEWER: is 'il tempo guarisce tutte le ferite' the standard Italian form, or is it itself a calque of the English 'time heals all wounds'? If it is a recent English import the bridge's framing changes substantially — cf. 0281, where that exact problem is the entry's subject.\n\njf 2026-12-05: phrase not found on the cited page. Per Joe's rule that a reviewer can be the authority, the Spanish source becomes the Spanish reviewer's attestation: convert to 'Native reviewer' (attestedBy native-mx-01) when their tick comes back."
+    "reviewedOn": "2026-12-16",
+    "notes": "Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 2). SOURCES ARE WEAK ON BOTH SIDES AND NEED REPLACING: the ES citation is a bare Cervantes refranero root URL, not a ficha (same defect as 0251), and the IT citation is a `tempo` headword that may not carry this proverb at all — Treccani may file it nowhere, since it is closer to a common saying than a lexicalised locution. VERIFY OR RESOURCE BEFORE APPROVAL. THE REDUNDANT-LO CLAIM IS THE ENTRY'S HIGH-VALUE CONTENT and I am fairly confident of it as grammar, but ES REVIEWER should confirm that 'el tiempo cura todo' without the lo genuinely sounds incomplete rather than merely less common. IT REVIEWER: is 'il tempo guarisce tutte le ferite' the standard Italian form, or is it itself a calque of the English 'time heals all wounds'? If it is a recent English import the bridge's framing changes substantially — cf. 0281, where that exact problem is the entry's subject.\n\njf 2026-12-05: phrase not found on the cited page. Per Joe's rule that a reviewer can be the authority, the Spanish source becomes the Spanish reviewer's attestation: convert to 'Native reviewer' (attestedBy native-mx-01) when their tick comes back.\n\nES SOURCE REPLACED 2026-12-16: Cervantes <https://cvc.cervantes.es/lengua/refranero/> did not carry the phrase (jf, 2026-12-05). Replaced by the Spanish reviewer's attestation, per Joe's rule."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

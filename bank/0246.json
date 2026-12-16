@@ -71,10 +71,10 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
+    "status": "approved",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
+    "reviewedOn": "2026-12-16",
     "notes": "ANSWERED (reviewer 2026-12-02): \"you can use the plural version, and both VOLENTE O NOLENTE and CHE TU VOGLIA O NO are something we say in conversations\". Softens the invariance claim in the first interference note and settles the register question. Drafted by Claude 2026-08-01, batch 1. SOURCES NOT HUMAN-VERIFIED and WEAKER THAN USUAL — flagging honestly: earlier research this session confirmed 'volente o nolente' in Treccani and the Accademia della Crusca, but I did not record the exact URL and the one cited here (treccani.it/vocabolario/nolente/) was constructed from the standard headword pattern, not opened. Same for the RAE `querer` URL on the Spanish side. BOTH NEED CHECKING before verification, and if either 404s, substitute rather than assume. The linguistic claim itself — that nolente is a fossilised Latin present participle surviving only in this phrase — is well attested and is the entry's whole value. FOR THE ITALIAN REVIEWER: (1) does the plural 'volenti o nolenti' occur as an agreeing adjective phrase (e.g. 'volenti o nolenti, siamo qui'), which would soften the invariance claim in the first interference note? (2) Register — does it read slightly formal or bookish next to plainer options like 'che tu voglia o no'? FOR THE SPANISH REVIEWER: is 'quieras o no' the MX-current form, or is 'quieras o no quieras' more usual? EXAMPLES ARE ORIGINAL."
   },
   "createdOn": "2026-08-01",
