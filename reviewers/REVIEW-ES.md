@@ -1782,7 +1782,7 @@ SPANISH REVIEWER 2026-12-16 (native-mx-01): passed; note: "La frase completa es 
 - **example:** Me hice un lío con las fechas y llegué un día antes.
   — *I got the dates muddled and turned up a day early.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/l%C3%ADo (headword: l%C3%ADo) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/l%C3%ADo (headword: lío) — NOT YET OPENED BY A HUMAN
 - ⚑ **REGION:** In Mexico, hacerse bolas is at least as common (MX reviewer).
 - **trap when producing Spanish:** 'Hacer un pastel' is not the idiom: say hacerse un lío, or hacerse bolas in Mexico. Careful with lío elsewhere: tener un lío con alguien means having an affair.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 36 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. MX reviewer, candidate row 36: 'También usamos hacerse bolas'.
