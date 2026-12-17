@@ -2704,3 +2704,16 @@ noted below.
 | Ma anche no | Para nada | *¡Pues no!* / MX *nel* | **Already queued** (L1176). ⚑ *Para nada* is banked as 0217 (↔ *per niente*), and it is neutral; *ma anche no* is sarcastic. Keep the queued pairing. |
 | Ma va' a quel paese | Pero vete al diablo | *¡Vete al diablo!* / *mandar al quinto pino* | **Already in the bank as a draft: 0105** *Mandar al quinto pino / Mandare a quel paese*. ⚑ *Vete al diablo* is a fair second Spanish form for the bridge. |
 | Magari un'altra volta | Tal vez después | *Otro día será* / *otra vez será* | **Weak.** A polite deferral in plain words on both sides. Better as a rung on the ladder than a card of its own. |
+
+---
+
+## Joe's friendship intake (2026-12-17)
+
+Three Italian expressions with Joe's glosses and examples. **One new · two
+already queued.** Spanish halves are unverified sketches; Joe confirms.
+
+| Italian | Spanish sketch (unverified) | Assessment |
+|---|---|---|
+| Essere culo e camicia | ***Ser uña y carne*** | **New.** Both glue two things together that never separate: backside and shirt, fingernail and flesh. ⚑ The MX form *ser uña y mugre* is already banked (0025), paired with *come il cacio sui maccheroni*, which means a perfect match rather than inseparable; *culo e camicia* is arguably the truer partner for 0025. ⚑ Mildly vulgar (*culo*): ships under decision 5, card copy is a per-post call. ⚑ Joe's source gives an origin (long shirts worn without underwear); it is plausible but unsourced, so it stays off the card until a source is found. Joe's example sentence is a good one to use. |
+| Chi trova un amico trova un tesoro | *Quien encuentra un amigo, encuentra un tesoro* | **Already queued and ready to draft** (candidate row 11): MX reviewer passed it; the Italian reviewer passed it as real but "just in movies or books", so it ships with that note. The Sirach echo (Ecclesiasticus 6:14, a faithful friend is a treasure) is a good bridge detail. ⚑ The commoner Spanish form is *quien tiene un amigo tiene un tesoro*; the reviewer approved *encuentra*, so that stands, but *tiene* could be mentioned in the bridge. |
+| Farsi in quattro per qualcuno | ***Desvivirse por alguien*** / *dejarse la piel* | **Already queued** with *dejarse la piel*. Joe's gloss stresses doing it *for someone*, which *desvivirse por alguien* fits better; *dejarse la piel* is extreme effort in general and overlaps 0346 *sudar la gota gorda*. Joe's example (*si è fatta in quattro per aiutarmi*) is a good one. |
