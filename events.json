@@ -179,6 +179,17 @@
         "after": 0
       },
       "note": "First Monday of September; encoded as Sep 7 for 2026. Falls on a different date each year — revisit when rolling the calendar forward."
+    },
+    "friendship_day": {
+      "name": "International Day of Friendship",
+      "recurrence": "annual",
+      "month": 7,
+      "day": 30,
+      "window": {
+        "before": 4,
+        "after": 2
+      },
+      "note": "UN day (resolution 65/275, 2011). Mexico folds friendship into 14 February (Día del Amor y la Amistad); 30 July is the shared international date. Window covers the full week, Mon 26 Jul - Sun 1 Aug in 2027."
     }
   }
 }
