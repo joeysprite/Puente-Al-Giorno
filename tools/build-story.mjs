@@ -69,7 +69,9 @@ const PAD_BAND = STORY ? 150 : 115;
 const BAND_TOP = MAST_Y + PAD_BAND;
 const BAND_BOT = FOOT_Y - FOOT_Z*0.72 - PAD_BAND;
 
-const LABEL_GAP = STORY ? 86 : 70;   // label baseline -> first line baseline
+/* Label baseline -> first line baseline. Scales with the type: a fixed gap
+ * that suits two-line text leaves big single-line type crowding its label. */
+const LABEL_GAP_FOR = z => Math.max(STORY ? 86 : 70, Math.round(z*0.72) + (STORY ? 38 : 30));
 const SEAM_GAP  = STORY ? 72 : 52;   // block -> seam, and seam -> block
 const SEAM_LEN  = STORY ? 96 : 68;
 const LABEL_Z   = STORY ? 27 : 24;
@@ -98,7 +100,8 @@ function layout() {
      * "y de la fe" drops below the baseline and "e della fede" does not, so a
      * flat allowance overstates the Italian block and pushes the whole stack
      * off centre. */
-    const desc = l => /[gjpqy]/.test(l[l.length-1]) ? z*DESC : 0;
+    const desc = l => /[gjpqy\u00a1\u00bf,;]/.test(l[l.length-1]) ? z*DESC : 0;   // ¡ and ¿ drop below the line too
+    const LABEL_GAP = LABEL_GAP_FOR(z);
     const hE = LABEL_GAP + (le.length-1)*lh + desc(le);
     const hI = LABEL_GAP + (li.length-1)*lh + desc(li);
     /* Gaps are measured between INK, not between baselines. A label's caps
@@ -107,11 +110,11 @@ function layout() {
      * — which is what made the seam sit closer to the Italian than to the
      * Spanish. Counting the cap on both labels keeps the two gaps equal. */
     const total = LABEL_CAP + hE + SEAM_GAP + SEAM_LEN + SEAM_GAP + LABEL_CAP + hI;
-    if (total <= BAND_BOT - BAND_TOP) return { z, lh, le, li, hE, hI, total };
+    if (total <= BAND_BOT - BAND_TOP) return { z, lh, le, li, hE, hI, total, LABEL_GAP };
   }
   throw new Error("could not fit the text");
 }
-const { z, lh, le, li, hE, hI, total } = layout();
+const { z, lh, le, li, hE, hI, total, LABEL_GAP } = layout();
 
 /* Centre the whole stack in the band rather than hanging it from the top, so
  * the air above and below the pair matches. */
