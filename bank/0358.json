@@ -1,0 +1,89 @@
+{
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [
+    {
+      "key": "friendship_day",
+      "requiresEvent": false,
+      "note": "Today is the International Day of Friendship."
+    }
+  ],
+  "createdOn": "2026-12-17",
+  "retiredReason": null,
+  "id": "0358",
+  "type": "proverb",
+  "cue": "Is it better to be alone or in bad company?",
+  "es": {
+    "text": "Más vale solo que mal acompañado",
+    "literal": "alone is worth more than badly accompanied",
+    "meaning": "Better to be alone than in bad company.",
+    "example": "Prefiero ir sola al concierto. Más vale sola que mal acompañada.",
+    "exampleTranslation": "I'd rather go to the concert alone. Better alone than in bad company.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/acompa%C3%B1ado",
+        "headword": "acompañado",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Meglio soli che male accompagnati",
+    "literal": "better alone than badly accompanied",
+    "meaning": "Better to be alone than in bad company.",
+    "example": "Preferisco andare da sola al concerto. Meglio soli che male accompagnati.",
+    "exampleTranslation": "I'd rather go to the concert alone. Better alone than in bad company.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/accompagnato/",
+        "headword": "accompagnato",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Exact twins, with two small grammatical splits. Spanish weighs it, más vale, 'is worth more', where Italian simply says meglio, 'better'. And Spanish speaks to one person, solo, while the usual Italian form is plural, soli, as if speaking to everyone at once. In both, the adjective bends to whoever is speaking: sola, acompañada; sola, accompagnata.",
+    "tags": [
+      "cognate_pair",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "A Spanish speaker will say 'meglio solo che male accompagnato'. It's understood, but the usual proverb is plural: meglio soli che male accompagnati.",
+      "it_to_es": "An Italian will say 'mejor solos que mal acompañados'. It's understood, but the fixed Spanish form is singular and starts with más vale."
+    }
+  },
+  "themes": [
+    "friendship",
+    "solitude",
+    "proverbs"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": null,
+    "itReviewer": null,
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged IT as 'meglio solo che male accompagnato'; I drafted the plural 'meglio soli che male accompagnati' as the more common form. IT REVIEWER: confirm which form is usual. Example sentences use a female speaker (sola/acompañada) to show agreement; the cards' headwords keep the citation forms."
+  }
+}

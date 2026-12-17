@@ -1,0 +1,88 @@
+{
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [
+    {
+      "key": "friendship_day",
+      "requiresEvent": false,
+      "note": "Today is the International Day of Friendship."
+    }
+  ],
+  "createdOn": "2026-12-17",
+  "retiredReason": null,
+  "id": "0357",
+  "type": "proverb",
+  "cue": "What is a true friend worth?",
+  "es": {
+    "text": "Quien tiene un amigo, tiene un tesoro",
+    "literal": "whoever has a friend has a treasure",
+    "meaning": "A true friend is worth a fortune.",
+    "example": "Me ayudó a mudarme a las seis de la mañana. Quien tiene un amigo, tiene un tesoro.",
+    "exampleTranslation": "He helped me move at six in the morning. A true friend is worth a fortune.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/amigo",
+        "headword": "amigo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Chi trova un amico trova un tesoro",
+    "literal": "whoever finds a friend finds a treasure",
+    "meaning": "A true friend is worth a fortune.",
+    "example": "Mi ha aiutato a traslocare alle sei del mattino. Chi trova un amico trova un tesoro.",
+    "exampleTranslation": "He helped me move at six in the morning. A true friend is worth a fortune.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/amico/",
+        "headword": "amico",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Same treasure, two verbs, and the verb is the difference. Spanish says whoever has a friend has a treasure: the value is in keeping. Italian says whoever finds a friend finds a treasure: the luck is in the finding. Both descend from the same biblical line, the faithful friend as a treasure in the Book of Sirach, and each language held on to a different half of it.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "A Spanish speaker will say 'chi ha un amico ha un tesoro'. It's understood, but the fixed Italian form finds: chi trova un amico trova un tesoro.",
+      "it_to_es": "'Quien encuentra un amigo, encuentra un tesoro' is a word-for-word calque. It's understood, but the everyday Spanish form has: quien tiene un amigo, tiene un tesoro."
+    }
+  },
+  "themes": [
+    "friendship",
+    "value",
+    "proverbs"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": null,
+    "itReviewer": null,
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged the ES side as 'quien encuentra un amigo'; I drafted 'quien tiene un amigo, tiene un tesoro' as the more common Spanish form, and the bridge rests on that tener/trovare split. ES REVIEWER: confirm which form is usual in your variety. Sirach 6:14 attribution is common lore; the bridge does not quote it."
+  }
+}

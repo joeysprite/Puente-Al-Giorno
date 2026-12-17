@@ -1,0 +1,89 @@
+{
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [
+    {
+      "key": "friendship_day",
+      "requiresEvent": false,
+      "note": "Today is the International Day of Friendship."
+    }
+  ],
+  "createdOn": "2026-12-17",
+  "retiredReason": null,
+  "id": "0355",
+  "type": "proverb",
+  "cue": "What does the company you keep say about you?",
+  "es": {
+    "text": "Dime con quién andas y te diré quién eres",
+    "literal": "tell me who you walk with and I'll tell you who you are",
+    "meaning": "You are judged by the company you keep.",
+    "example": "No me gustan sus amigos. Dime con quién andas y te diré quién eres.",
+    "exampleTranslation": "I don't like his friends. You're known by the company you keep.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/andar",
+        "headword": "andar",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Dimmi con chi vai e ti dirò chi sei",
+    "literal": "tell me who you go with and I'll tell you who you are",
+    "meaning": "You are judged by the company you keep.",
+    "example": "Non mi piacciono i suoi amici. Dimmi con chi vai e ti dirò chi sei.",
+    "exampleTranslation": "I don't like his friends. You're known by the company you keep.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/andare/",
+        "headword": "andare",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Word for word the same warning, built on a verb of moving: Spanish andar, to walk around, and Italian andare, to go. Both verbs carry the same hidden second meaning. Outside the proverb, andar con alguien in Spanish and andare con qualcuno in Italian can both mean going out with someone, so the proverb quietly covers friends and partners alike.",
+    "tags": [
+      "cognate_pair",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Spanish walks (andas) and Italian goes (vai). 'Dimmi con chi cammini' is a word-for-word calque and isn't the proverb.",
+      "it_to_es": "Italian goes (vai) and Spanish walks (andas). 'Dime con quién vas' is understood but isn't the fixed form."
+    }
+  },
+  "themes": [
+    "friendship",
+    "character",
+    "proverbs"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": null,
+    "itReviewer": null,
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. BOTH REVIEWERS: confirm that andar con / andare con can mean dating in your variety, since the bridge rests on it."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [
+    {
+      "key": "friendship_day",
+      "requiresEvent": false,
+      "note": "Today is the International Day of Friendship."
+    }
+  ],
+  "createdOn": "2026-12-17",
+  "retiredReason": null,
+  "id": "0356",
+  "type": "marker",
+  "cue": "What do you call your best mate?",
+  "es": {
+    "text": "Carnal",
+    "literal": "of the flesh",
+    "meaning": "Mexican slang for a close friend, a brother in all but blood; also used to address him.",
+    "example": "¿Qué onda, carnal? Hace mucho que no te veía.",
+    "exampleTranslation": "What's up, bro? Haven't seen you in ages.",
+    "register": "slang",
+    "formality": "avoid_in_exam",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/carnal",
+        "headword": "carnal",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Fra",
+    "literal": "(clipped from fratello) brother",
+    "meaning": "Slang for a close friend, cut short from fratello, brother; mostly used to address him.",
+    "example": "Come va, fra? Non ti vedo da secoli.",
+    "exampleTranslation": "What's up, bro? Haven't seen you in ages.",
+    "register": "slang",
+    "formality": "avoid_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/fratello/",
+        "headword": "fratello",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both languages make a friend into a brother. Mexican Spanish reaches for blood: carnal means 'of the flesh', as in a brother by birth. Italian cuts the family word down: fratello becomes fra. And both have separately borrowed English 'bro' for the same job. One card, three parallel moves: kinship turned into friendship, a word worn down by use, and the same English import.",
+    "tags": [
+      "interference_risk",
+      "register_differs"
+    ],
+    "interference": {
+      "es_to_it": "Italian carnale exists but means bodily or sensual, as in desiderio carnale; it is not a word for a friend. And fra on its own is also the Italian preposition 'between', so context does the work.",
+      "it_to_es": "Outside Mexico, carnal is mostly heard as the adjective 'carnal', bodily, and as a name for a friend it marks you as speaking Mexican slang. Fra means nothing in Spanish."
+    }
+  },
+  "themes": [
+    "friendship",
+    "slang",
+    "family",
+    "register"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": null,
+    "itReviewer": null,
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. 'Fra' as a vocative is unlikely to be lemmatised; per the 2026-11-28 decision the IT reviewer's attestation can serve as the source. ES REVIEWER: confirm carnal is current MX usage. IT REVIEWER: confirm fra, and its register (youth/regional?)."
+  }
+}
