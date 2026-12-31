@@ -41,9 +41,9 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "Native reviewer",
-        "headword": "Attaccare il cappello",
-        "attestedBy": "native-it-03",
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/cappello/",
+        "headword": "cappello",
         "verifiedOn": "2026-12-30",
         "verifiedBy": "jf"
       }
@@ -76,7 +76,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-12-30",
-    "notes": "Drafted by Claude 2026-12-30 from candidate row 92 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/cappello/). APPROVED 2026-12-30 by Joe."
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 92 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/cappello/). APPROVED 2026-12-30 by Joe. 2026-12-30: correction, Joe did open the Treccani link (T5); IT source restored as Treccani, verified by jf."
   },
   "createdOn": "2026-12-30",
   "retiredReason": null
