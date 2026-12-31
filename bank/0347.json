@@ -19,11 +19,11 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/palma",
-        "headword": "palma",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "Conocer como la palma de la mano",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -74,7 +74,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 from candidate row 104 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/."
+    "notes": "Drafted by Claude 2026-12-16 from candidate row 104 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.\n\nES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es/palma>. Replaced by native-mx-01's approval of candidate row 104 (returned 2026-12-15), per Joe's rule."
   },
   "createdOn": "2026-12-16",
   "retiredReason": null
