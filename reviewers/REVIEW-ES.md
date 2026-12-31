@@ -3755,10 +3755,10 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 - **meaning:** I love you — the serious step, said once a relationship is serious.
 - **example:** Después de diez años juntos, todavía te amo.
   — *After ten years together, I still love you.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/amar (headword: amar) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
+- **source to verify:** RAE (DLE) → https://dle.rae.es/amar (headword: amar) ✓ verified
 - **trap when producing Spanish:** An Italian who says te amo early, the way ti amo is said at home, may seem to be moving fast. In Spanish it marks the step into a serious relationship.
-- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). 2026-12-31 jf: Spanish side softened after online check; te amo is the serious step, ordinary between established couples, not reserved for vows.
+- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). 2026-12-31 jf: Spanish side softened after online check; te amo is the serious step, ordinary between established couples, not reserved for vows. | 2026-12-31: APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS. Sources marked verified by jf on the strength of Claude's online check that day (dictionary and usage pages found via search), which Joe accepted. Native reviewers have not seen this entry.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3768,10 +3768,10 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 - **meaning:** Love at first sight: falling for someone instantly.
 - **example:** Fue un flechazo: me sonrió en la fila del café y desde entonces no pienso en otra cosa.
   — *It was love at first sight: they smiled at me in the coffee line and I haven't thought about anything else since.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/flechazo (headword: flechazo) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
+- **source to verify:** RAE (DLE) → https://dle.rae.es/flechazo (headword: flechazo) ✓ verified
 - **trap when producing Spanish:** Translating the lightning into Spanish ('un golpe de rayo') isn't idiomatic. Spanish shoots an arrow: un flechazo.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence. | 2026-12-31: APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS. Sources marked verified by jf on the strength of Claude's online check that day (dictionary and usage pages found via search), which Joe accepted. Native reviewers have not seen this entry.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3781,10 +3781,10 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 - **meaning:** You never forget your first love.
 - **example:** Han pasado veinte años, pero el primer amor nunca se olvida.
   — *Twenty years have passed, but you never forget your first love.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/olvidar (headword: olvidar) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
+- **source to verify:** RAE (DLE) → https://dle.rae.es/olvidar (headword: olvidar) ✓ verified
 - **trap when producing Spanish:** Spanish keeps olvidar here. There is no heart-verb for forgetting to reach for, so the image stays in the Italian.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Etymology: Treccani traces ricordare to cor cordis; Accademia della Crusca notes scordare's own history is more complex, so the bridge says 'traditionally read as', not a flat claim. IT REVIEWER: confirm 'non si scorda mai' is the usual form over 'non si dimentica mai'.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Etymology: Treccani traces ricordare to cor cordis; Accademia della Crusca notes scordare's own history is more complex, so the bridge says 'traditionally read as', not a flat claim. IT REVIEWER: confirm 'non si scorda mai' is the usual form over 'non si dimentica mai'. | 2026-12-31: APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS. Sources marked verified by jf on the strength of Claude's online check that day (dictionary and usage pages found via search), which Joe accepted. Native reviewers have not seen this entry.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

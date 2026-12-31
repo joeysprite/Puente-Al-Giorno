@@ -3466,10 +3466,10 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 - **meaning:** I love you — what partners say to each other.
 - **example:** Dopo dieci anni insieme, ti amo ancora.
   — *After ten years together, I still love you.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/amare/ (headword: amare) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/amare/ (headword: amare) ✓ verified
 - **trap when producing Italian:** A Spanish speaker may hold ti amo back until the relationship feels serious enough. Italian partners say it readily, so that restraint can read as distance.
-- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). 2026-12-31 jf: Spanish side softened after online check; te amo is the serious step, ordinary between established couples, not reserved for vows.
+- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). 2026-12-31 jf: Spanish side softened after online check; te amo is the serious step, ordinary between established couples, not reserved for vows. | 2026-12-31: APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS. Sources marked verified by jf on the strength of Claude's online check that day (dictionary and usage pages found via search), which Joe accepted. Native reviewers have not seen this entry.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3479,10 +3479,10 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 - **meaning:** Love at first sight: falling for someone instantly.
 - **example:** È stato un colpo di fulmine: mi ha sorriso in fila al bar e da allora non penso ad altro.
   — *It was love at first sight: they smiled at me in the coffee line and I haven't thought about anything else since.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** De Mauro → https://dizionario.internazionale.it/parola/colpo-di-fulmine (headword: colpo di fulmine) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** De Mauro → https://dizionario.internazionale.it/parola/colpo-di-fulmine (headword: colpo di fulmine) ✓ verified
 - **trap when producing Italian:** Translating the arrow into Italian goes nowhere: 'un colpo di freccia' isn't said. The image Italians reach for is lightning.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence. | 2026-12-31: APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS. Sources marked verified by jf on the strength of Claude's online check that day (dictionary and usage pages found via search), which Joe accepted. Native reviewers have not seen this entry.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3492,10 +3492,10 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 - **meaning:** You never forget your first love.
 - **example:** Sono passati vent'anni, ma il primo amore non si scorda mai.
   — *Twenty years have passed, but you never forget your first love.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/ricordare/ (headword: ricordare) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/ricordare/ (headword: ricordare) ✓ verified
 - **trap when producing Italian:** Italian has two verbs for forgetting, dimenticare and scordare, and the proverb uses scordare. 'Il primo amore non si dimentica mai' is understood, but it isn't the fixed form.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Etymology: Treccani traces ricordare to cor cordis; Accademia della Crusca notes scordare's own history is more complex, so the bridge says 'traditionally read as', not a flat claim. IT REVIEWER: confirm 'non si scorda mai' is the usual form over 'non si dimentica mai'.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Etymology: Treccani traces ricordare to cor cordis; Accademia della Crusca notes scordare's own history is more complex, so the bridge says 'traditionally read as', not a flat claim. IT REVIEWER: confirm 'non si scorda mai' is the usual form over 'non si dimentica mai'. | 2026-12-31: APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS. Sources marked verified by jf on the strength of Claude's online check that day (dictionary and usage pages found via search), which Joe accepted. Native reviewers have not seen this entry.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

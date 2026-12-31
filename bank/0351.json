@@ -28,8 +28,8 @@
         "authority": "RAE (DLE)",
         "url": "https://dle.rae.es/flechazo",
         "headword": "flechazo",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "verifiedOn": "2026-12-31",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -50,8 +50,8 @@
         "authority": "De Mauro",
         "url": "https://dizionario.internazionale.it/parola/colpo-di-fulmine",
         "headword": "colpo di fulmine",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "verifiedOn": "2026-12-31",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -74,10 +74,10 @@
   "cefr": "B1",
   "difficulty": 2,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence."
+    "status": "approved",
+    "esReviewer": "jf",
+    "itReviewer": "jf",
+    "reviewedOn": "2026-12-31",
+    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence. | 2026-12-31: APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS. Sources marked verified by jf on the strength of Claude's online check that day (dictionary and usage pages found via search), which Joe accepted. Native reviewers have not seen this entry."
   }
 }

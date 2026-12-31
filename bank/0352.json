@@ -28,8 +28,8 @@
         "authority": "RAE (DLE)",
         "url": "https://dle.rae.es/olvidar",
         "headword": "olvidar",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "verifiedOn": "2026-12-31",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -50,8 +50,8 @@
         "authority": "Treccani",
         "url": "https://www.treccani.it/vocabolario/ricordare/",
         "headword": "ricordare",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "verifiedOn": "2026-12-31",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -74,10 +74,10 @@
   "cefr": "B1",
   "difficulty": 2,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Etymology: Treccani traces ricordare to cor cordis; Accademia della Crusca notes scordare's own history is more complex, so the bridge says 'traditionally read as', not a flat claim. IT REVIEWER: confirm 'non si scorda mai' is the usual form over 'non si dimentica mai'."
+    "status": "approved",
+    "esReviewer": "jf",
+    "itReviewer": "jf",
+    "reviewedOn": "2026-12-31",
+    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Etymology: Treccani traces ricordare to cor cordis; Accademia della Crusca notes scordare's own history is more complex, so the bridge says 'traditionally read as', not a flat claim. IT REVIEWER: confirm 'non si scorda mai' is the usual form over 'non si dimentica mai'. | 2026-12-31: APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS. Sources marked verified by jf on the strength of Claude's online check that day (dictionary and usage pages found via search), which Joe accepted. Native reviewers have not seen this entry."
   }
 }
