@@ -50,7 +50,7 @@
     ]
   },
   "bridge": {
-    "note": "A word-for-word twin with one grammar lesson inside it. Spanish uses hay twice, the impersonal 'there is'. Italian needs c'è, which agrees: c'è for one thing, ci sono for several. And the time word differs: Spanish mientras (while), Italian finché (as long as). The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
+    "note": "A word-for-word twin with one grammar lesson inside it. Spanish uses hay twice, the impersonal 'there is'. Italian needs c'è, which agrees: c'è for one thing, ci sono for several. And the time word differs: Spanish mientras (while), Italian finché (as long as).",
     "tags": [
       "cognate_pair",
       "interference_risk"
@@ -75,7 +75,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-12-30",
-    "notes": "Drafted by Claude 2026-12-30 from candidate row 10 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. APPROVED 2026-12-30 by Joe."
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 10 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. APPROVED 2026-12-30 by Joe. | 2026-12-31: removed from the shipping text per Joe (reviewer reports do not belong in a bridge or trap); kept here for the record: The Italian reviewer reports this one is heard more in books and films than in everyday talk."
   },
   "createdOn": "2026-12-30",
   "retiredReason": null

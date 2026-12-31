@@ -50,7 +50,7 @@
     ]
   },
   "bridge": {
-    "note": "Both confusions are jokes about sound. Spanish mixes up two words that rhyme, gimnasia and magnesia. Italian mixes up two that differ by one letter, fischi (whistles) and fiaschi (flasks). The point in both is that the two things only sound alike. The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
+    "note": "Both confusions are jokes about sound. Spanish mixes up two words that rhyme, gimnasia and magnesia. Italian mixes up two that differ by one letter, fischi (whistles) and fiaschi (flasks). The point in both is that the two things only sound alike.",
     "tags": [
       "interference_risk"
     ],
@@ -74,7 +74,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-12-30",
-    "notes": "Drafted by Claude 2026-12-30 from candidate row 101 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/fiasco/). APPROVED 2026-12-30 by Joe. 2026-12-30: correction, Joe did open the Treccani link (T7); IT source restored as Treccani, verified by jf."
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 101 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/fiasco/). APPROVED 2026-12-30 by Joe. 2026-12-30: correction, Joe did open the Treccani link (T7); IT source restored as Treccani, verified by jf. | 2026-12-31: removed from the shipping text per Joe (reviewer reports do not belong in a bridge or trap); kept here for the record: The Italian reviewer reports this one is heard more in books and films than in everyday talk."
   },
   "createdOn": "2026-12-30",
   "retiredReason": null
