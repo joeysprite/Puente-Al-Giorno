@@ -49,14 +49,14 @@
     ]
   },
   "bridge": {
-    "note": "Di sicuro maps cleanly onto Latin American de seguro, while Peninsular Spanish tends to say seguro on its own. This bridge holds firmly on only one side of the Atlantic.",
+    "note": "Di sicuro maps cleanly onto de seguro, which is far more common in Latin America than in Spain; there, seguro on its own or seguramente is the usual pick. A frequency difference, not an error.",
     "tags": [
       "cognate_pair",
       "preposition_differs"
     ],
     "interference": {
       "es_to_it": null,
-      "it_to_es": "Fine in LatAm; in Spain 'de seguro' sounds off — seguro alone or seguramente. Regional, not wrong."
+      "it_to_es": "De seguro is correct everywhere, but in Spain you will more often hear seguro alone or seguramente."
     }
   },
   "pin": null,
@@ -73,7 +73,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-12-16",
-    "notes": "From Joe's Italian teacher's prepositions crash course, 2026-07-16. ES pairing chosen by Claude, unverified — reviewer to confirm. Cue drafted by Claude 2026-07-20 from the entry's meaning and bridge — English situational framing, not a language claim, so it needs editorial taste rather than native review. Override freely. | 2026-07-24: review meta-commentary removed from shipping fields — es.regionNote: stripped review instruction. Factual content preserved; provenance stays in these notes, which are internal. | 2026-12-31: bridge reworded to remove production vocabulary ('freebie', 'banked', 'batch'); no language claim changed. Was: A near-freebie with a regional catch: di sicuro maps cleanly onto LatAm de seguro, while Peninsular Spanish shrugs and says seguro bare. One of the pairs where the bridge holds only on one side of the Atlantic."
+    "notes": "From Joe's Italian teacher's prepositions crash course, 2026-07-16. ES pairing chosen by Claude, unverified — reviewer to confirm. Cue drafted by Claude 2026-07-20 from the entry's meaning and bridge — English situational framing, not a language claim, so it needs editorial taste rather than native review. Override freely. | 2026-07-24: review meta-commentary removed from shipping fields — es.regionNote: stripped review instruction. Factual content preserved; provenance stays in these notes, which are internal. | 2026-12-31: bridge reworded to remove production vocabulary ('freebie', 'banked', 'batch'); no language claim changed. Was: A near-freebie with a regional catch: di sicuro maps cleanly onto LatAm de seguro, while Peninsular Spanish shrugs and says seguro bare. One of the pairs where the bridge holds only on one side of the Atlantic. | 2026-12-31: softened per outside feedback citing RAE guidance (de seguro is more used in America than in Spain, with Spanish examples); was 'sounds off in Spain' / 'holds on only one side of the Atlantic'."
   },
   "createdOn": "2026-07-16",
   "retiredReason": null,

@@ -739,12 +739,12 @@
       "reason": "Valentine's run — fallback, swap to 0350 once approved"
     },
     "2027-02-13": {
-      "id": "0242",
-      "reason": "Valentine's run — fallback, swap to 0354 once approved"
+      "id": "0058",
+      "reason": "Valentine's run — on-theme fallback, swap to 0354 once approved"
     },
     "2027-02-14": {
-      "id": "0242",
-      "reason": "Valentine's run — fallback, swap to 0354 once approved"
+      "id": "0058",
+      "reason": "Valentine's run — on-theme fallback, swap to 0354 once approved"
     },
     "2027-02-15": {
       "id": "0243",
@@ -1265,6 +1265,10 @@
     "2027-06-29": {
       "id": "0246",
       "reason": "2027 slate — moved from Feb 17, too close to 0216 (Jan 4), same 'like it or not' headline"
+    },
+    "2027-06-30": {
+      "id": "0242",
+      "reason": "2027 slate — moved from the Valentine's weekend"
     }
   }
 }
