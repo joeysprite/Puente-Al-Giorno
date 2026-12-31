@@ -19,11 +19,11 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/liebre",
-        "headword": "liebre",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "Dar gato por liebre",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -75,7 +75,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R11) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9)."
   },
   "createdOn": "2026-12-30",
   "retiredReason": null

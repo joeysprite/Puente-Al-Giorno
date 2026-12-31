@@ -1848,7 +1848,7 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **example:** Otra vez dejé las llaves dentro; tengo cerebro de chorlito.
   — *I locked my keys in again: I'm such a scatterbrain.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/chorlito (headword: chorlito) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/chorlito (headword: chorlito) ✓ verified
 - ⚑ **REGION:** Ser un cabeza de chorlito is also common.
 - **trap when producing Spanish:** Spanish uses the plover: cerebro de chorlito, or cabeza de chorlito. And careful: in Spanish, ser un gallina means being a coward.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 96 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
@@ -3629,7 +3629,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Después del examen tenía la moral por los suelos.
   — *After the exam my spirits were at rock bottom.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/moral (headword: moral) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/moral (headword: moral) ✓ verified
 - **trap when producing Spanish:** La moral is feminine in Spanish, and it lands on the floor: por los suelos.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 2 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 2: 'avere il morale a terra' is heard mainly in books and on Netflix; 'sono giù' is the natural form. Drafted with essere giù di morale accordingly.
 
@@ -3655,7 +3655,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Después de cenar vamos a dar una vuelta por la plaza.
   — *After dinner we're going for a stroll around the square.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/vuelta (headword: vuelta) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/vuelta (headword: vuelta) ✓ verified
 - **trap when producing Spanish:** 'Hacer dos pasos' isn't the idiom: Spanish takes a turn, dar una vuelta.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 16 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3668,7 +3668,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Ese ruido constante me saca de quicio.
   — *That constant noise drives me up the wall.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/quicio (headword: quicio) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/quicio (headword: quicio) ✓ verified
 - **trap when producing Spanish:** Spanish takes you off the hinge: sacar de quicio. Me saca de quicio means it drives me mad.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 20 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. MX reviewer, candidate row 20: dar lata is not the same intensity; drafted with sacar de quicio only.
 
@@ -3681,7 +3681,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Todos llegaron tarde, pero el que pagó el pato fue el más nuevo.
   — *They were all late, but the new guy took the fall.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/pato (headword: pato) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/pato (headword: pato) ✓ verified
 - **trap when producing Spanish:** Spanish blame goes to the duck: pagar el pato. Chivo expiatorio also exists in Spanish, in more formal contexts.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 30 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3694,7 +3694,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Después de treinta años de cocina, decidió colgar los guantes.
   — *After thirty years in kitchens, she decided to hang up her apron.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/guante (headword: guante) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/guante (headword: guante) ✓ verified
 - **trap when producing Spanish:** Spanish hangs up gloves or boots: colgar los guantes, colgar las botas.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 92 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3720,7 +3720,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Le pedí el informe y me trajo el presupuesto: confunde la gimnasia con la magnesia.
   — *I asked for the report and he brought the budget: he's got the wrong end of the stick.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/gimnasia (headword: gimnasia) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/gimnasia (headword: gimnasia) ✓ verified
 - **trap when producing Spanish:** Spanish confuses gymnastics with magnesia: confundir la gimnasia con la magnesia.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 101 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3733,7 +3733,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Después de las fiestas estoy en números rojos.
   — *After the holidays I'm in the red.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/n%C3%BAmero (headword: número) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/n%C3%BAmero (headword: número) ✓ verified
 - **trap when producing Spanish:** Spanish is broke in red: estar en números rojos. For simply having no cash, Mexico also says no tener ni un peso.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 107 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3746,7 +3746,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Arregló la llave del baño en un dos por tres.
   — *He fixed the bathroom tap in no time.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/dos (headword: dos) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/dos (headword: dos) ✓ verified
 - **trap when producing Spanish:** Spanish multiplies: en un dos por tres, with un. Without the un, cada dos por tres means 'every five minutes', which is a different expression.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 108 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3759,7 +3759,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Ese dinero extra me vino como anillo al dedo.
   — *That extra money came at exactly the right time.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/anillo (headword: anillo) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/anillo (headword: anillo) ✓ verified
 - **trap when producing Spanish:** Spanish fits it like a ring: venir como anillo al dedo.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 109 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3785,9 +3785,9 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Me vendieron un reloj 'de marca' en el mercado: me dieron gato por liebre.
   — *They sold me a 'designer' watch at the market: I was ripped off.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/liebre (headword: liebre) — NOT YET OPENED BY A HUMAN
+- **source to verify:** Native reviewer → — (headword: Dar gato por liebre) ✓ verified
 - **trap when producing Spanish:** The Spanish needs a cheat: dar gato por liebre. To say you simply got confused, use confundir.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R11) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3798,7 +3798,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** La salsa de la abuela está para chuparse los dedos.
   — *Grandma's sauce is finger-licking good.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/dedo (headword: dedo) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/dedo (headword: dedo) ✓ verified
 - **trap when producing Spanish:** Spanish licks the fingers: para chuparse los dedos, with para.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 116 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3811,7 +3811,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Estoy en ascuas esperando los resultados.
   — *I'm on tenterhooks waiting for the results.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/ascua (headword: ascua) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/ascua (headword: ascua) ✓ verified
 - **trap when producing Spanish:** Spanish sits on embers, with en: estar en ascuas.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 118 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3824,7 +3824,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** No seas gallina y súbete a la montaña rusa.
   — *Don't be a chicken: get on the roller coaster.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/gallina (headword: gallina) — NOT YET OPENED BY A HUMAN
+- **source to verify:** RAE (DLE) → https://dle.rae.es/gallina (headword: gallina) ✓ verified
 - **trap when producing Spanish:** Spanish cowards are hens: ser un gallina, with un even for a man.
 - **notes:** Drafted by Claude 2026-12-30 from candidate row 119 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
 
@@ -3850,9 +3850,9 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** Con este plan vas por buen camino.
   — *With this plan you're on the right track.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/camino (headword: camino) — NOT YET OPENED BY A HUMAN
+- **source to verify:** Native reviewer → — (headword: Ir por buen camino) ✓ verified
 - **trap when producing Spanish:** Spanish moves along the path: ir por buen camino, with por and no article.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 128 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 128 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R15) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3863,9 +3863,9 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **example:** La mudanza fue sobre ruedas.
   — *The move went off without a hitch.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/rueda (headword: rueda) — NOT YET OPENED BY A HUMAN
+- **source to verify:** Native reviewer → — (headword: Ir sobre ruedas) ✓ verified
 - **trap when producing Spanish:** Spanish rolls on wheels: ir sobre ruedas.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 129 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 129 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R16) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

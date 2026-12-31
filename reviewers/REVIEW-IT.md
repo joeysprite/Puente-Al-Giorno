@@ -3740,7 +3740,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/lucciola/ (headword: lucciola) — NOT YET OPENED BY A HUMAN
 - **trap when producing Italian:** The Italian is about your own mistake: prendere lucciole per lanterne. To say someone cheated you, use fregare or imbrogliare.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R11) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3805,7 +3805,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/strada/ (headword: strada) — NOT YET OPENED BY A HUMAN
 - **trap when producing Italian:** Italian stands on the road: essere sulla buona strada, with su.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 128 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 128 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R15) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3818,7 +3818,7 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/liscio/ (headword: liscio) — NOT YET OPENED BY A HUMAN
 - **trap when producing Italian:** Italian is smooth: andare tutto liscio, and in the past è andato tutto liscio, with essere.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 129 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 129 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R16) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
