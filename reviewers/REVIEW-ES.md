@@ -820,13 +820,13 @@ ITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-1
 - **meaning:** Go away and stop bothering me; get lost.
 - **example:** Deja de molestar y ve a ver si ya puso la marrana.
   — *Stop pestering me and go and get lost.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Ve a ver si ya puso la marrana) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'Mandar al quinto pino'.
 - **trap when producing Spanish:** The Mexican form is a command: ve a ver si ya puso la marrana. It's teasing, gentler than the Italian.
 - **notes:** ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Both are the polite face of something vulgar — a register entry about euphemism. ES side is very Peninsular; flagged for MX re-pairing. | 2026-07-24: further review instructions stripped from shipping fields (es.regionNote) — the earlier sweep caught 'reviewer to confirm' but missed other phrasings ('Reviewer to advise', 'Reviewer should pick'). Factual content kept. EDITORIAL FLAG (social): shipping text touches vulgar register. Accurate and stays in the bank — it is the substance of the warning. Whether it appears verbatim in public-facing carousel copy is an editorial call, decided per post.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'Mandar al quinto pino' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ve a ver si ya puso la marrana'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Mandar al quinto pino' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ve a ver si ya puso la marrana'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -988,13 +988,13 @@ ATTESTED 2026-12-16: native-mx-01 marked the expression natural in the 2026-12-1
 - **meaning:** To be overjoyed; floating with happiness.
 - **example:** Desde que le dieron la beca anda en los cuernos de la luna.
   — *Since she got the scholarship she's been over the moon.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Estar en los cuernos de la luna) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'Estar en el séptimo cielo'.
 - **trap when producing Spanish:** The Mexican form sits on the moon's horns: estar en los cuernos de la luna.
 - **notes:** Drafted by Claude 2026-08-01, batch 1 of the Top-picks drafting run. SOURCES NOT HUMAN-VERIFIED — both URLs appeared in search results and were read from the returned snippet, not opened by a person; verifiedOn/verifiedBy null on both sides. RAE's Diccionario del estudiante carries this under `cielo` as a colloquial locution meaning an extremely pleasant place or situation. Treccani's `cielo` entry lists 'essere al settimo cielo' under sense 3, the Ptolemaic/Dantean celestial spheres. FOR THE ITALIAN REVIEWER: is 'nel settimo cielo' ever heard, or is 'al' genuinely the only form? The whole bridge rests on that being fixed. FOR THE SPANISH REVIEWER: RAE marks it coloq. — does that match your ear in MX, or is it more neutral there than the dictionary suggests? Register is currently set colloquial/neutral on ES against standard/ok_in_exam on IT, and that asymmetry is doing work in the second interference note. EXAMPLES ARE ORIGINAL, not taken from either dictionary.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'Estar en el séptimo cielo' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Estar en los cuernos de la luna'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Estar en el séptimo cielo' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Estar en los cuernos de la luna'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1030,13 +1030,13 @@ REDRAFTED 2026-12-30: the Spanish reviewer held 'Estar en el séptimo cielo' (RE
 - **meaning:** To be bursting with joy or excitement.
 - **example:** Cuando supo que iba a ser abuela, no cabía de alegría.
   — *When she found out she was going to be a grandmother, she was bursting with joy.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: No caber de alegría) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'No caber en sí'.
 - **trap when producing Spanish:** The Spanish names the feeling: no caber de alegría, or no caber de orgullo.
 - **notes:** ANSWERED (reviewer 2026-12-02): "yes, 'più' is necessary". Drafted by Claude 2026-08-01, batch 1. SOURCES NOT HUMAN-VERIFIED; both URLs constructed from the standard headword pattern rather than opened — check both. The false-friend claim is the reason this entry exists and it came from real research earlier in the session: 'no caber en el pellejo' is attested (Collins among others) with the meaning of being overweight, e.g. 'esta camisa no te queda bien, no cabes en el pellejo'. FOR THE SPANISH REVIEWER: (1) Is that overweight sense live in MX, or is it Peninsular? If it is not current in Mexico the trap weakens considerably and the entry may not be worth banking. (2) Does 'no caber en sí' need the de + emotion tail to sound complete, or does it stand bare? FOR THE ITALIAN REVIEWER: is the 'più' obligatory? I have written the interference note as though it is. EXAMPLES ARE ORIGINAL.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'No caber en sí' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'No caber de alegría'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'No caber en sí' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'No caber de alegría'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1085,13 +1085,13 @@ REDRAFTED 2026-12-30: the Spanish reviewer held 'No caber en sí' (REVIEW-ES ret
 - **meaning:** To be extremely good at a particular thing.
 - **example:** Mi hija es una bala en matemáticas.
   — *My daughter is brilliant at maths.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Ser una bala en algo) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'Ser un hacha'.
 - **trap when producing Spanish:** The Mexican form needs a target: ser una bala en algo. Una bala alone doesn't say what she's good at.
 - **notes:** ANSWERED (reviewer 2026-12-02): "'Sta in gamba' never heard". Drop the farewell sense and the interference note built on it. Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 18). SOURCES NOT HUMAN-VERIFIED — standard headword URLs, not opened. RAE should carry 'ser un hacha' under `hacha`; Treccani should carry 'in gamba' under `gamba`. SCOPE MISMATCH IS DELIBERATE AND IS THE ENTRY'S POINT, but it is also the entry's weakness: ser un hacha is domain-bound, essere in gamba is person-general, so they are not clean equivalents. If the reviewers judge the gap too wide to call a pairing, the alternates logged in CANDIDATES.md are 'ser un crack' and 'estar espabilado' for the general-competence sense. ES REVIEWER: (1) is 'ser un hacha' current in MX or does it read dated next to 'ser un crack'/'ser una fiera'? A WordReference thread flagged it as traditional. (2) regions set to mx+es only, pending your call. IT REVIEWER: is the farewell use 'sta' in gamba' still live, or generational? It carries the second interference note.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'Ser un hacha' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ser una bala en algo'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Ser un hacha' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ser una bala en algo'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1273,13 +1273,13 @@ ATTESTED 2026-12-16: native-mx-01 marked the expression natural in the 2026-12-1
 - **meaning:** To tread carefully around something or someone sensitive.
 - **example:** Con él hay que andar de puntitas: todo lo toma a mal.
   — *You have to tread carefully with him: he takes everything the wrong way.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Andar de puntitas) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'Andar pisando huevos'.
 - **trap when producing Spanish:** The Mexican form goes on tiptoe, with the diminutive: andar de puntitas.
 - **notes:** ANSWERED (reviewer 2026-12-02): "no, only the meaning you put before". No slowness sense; the meaning stands. Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 4). CAME IN AS 'near twin, eggs both sides' AND MAY NOT BE A PAIR AT ALL — this is the entry most likely in this batch to be dissolved rather than approved. The audit flagged ES=slowness / IT=caution; I have drafted it as a genuine divergence, on the 0028 (frittata) model where near-identical imagery hides a real split. BUT: if the reviewers say the two senses barely overlap, this is not a pairing, it is two expressions that happen to share an image, and it belongs in Risk or dissolved entirely. ES REVIEWER, THIS IS THE DECIDING QUESTION: in MX, does 'andar pisando huevos' mean slow, careful, or both, and which comes first to your ear? I have listed both senses in es.meaning on the assumption of both; if it is slowness only, the entry has no bridge. IT REVIEWER: can 'camminare sulle uova' ever mean slowly? SOURCES NOT HUMAN-VERIFIED and RAE may file this under `huevo` sub-senses or not at all — check.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'Andar pisando huevos' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Andar de puntitas'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Andar pisando huevos' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Andar de puntitas'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1289,13 +1289,13 @@ REDRAFTED 2026-12-30: the Spanish reviewer held 'Andar pisando huevos' (REVIEW-E
 - **meaning:** To touch deliberately on the most painful or awkward point.
 - **example:** Preguntó por el divorcio delante de todos: puso el dedo en la llaga.
   — *He asked about the divorce in front of everyone: he went straight for the sore spot.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Poner el dedo en la llaga) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'Meter el dedo en la llaga'.
 - **trap when producing Spanish:** The Mexican form uses poner and llaga: poner el dedo en la llaga.
 - **notes:** Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 19). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THIS IS A DIFFERENT KIND OF ENTRY AND JOE SHOULD DECIDE WHETHER THE BANK WANTS IT: there is no learner error here. The freebie audit found no form trap, and the bridge instead teaches shared ancestry (John 20) plus a regular pl-/ll- sound correspondence. That makes it a confidence-and-pattern entry rather than a trap entry, in the same family as 0244. Legitimate, arguably valuable — the sound change genuinely predicts other vocabulary — but it should be counted against whatever cap exists on non-trap entries rather than passed off as a normal one. Tagged cognate_pair + shared_metaphor, both EASY tags, so it counts toward the 33% easy-only ceiling. THE MX VARIANT 'poner el dedo en la llaga' is attested and may be the more common form there — ES REVIEWER, if so the es.text should probably change.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'Meter el dedo en la llaga' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Poner el dedo en la llaga'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Meter el dedo en la llaga' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Poner el dedo en la llaga'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1305,13 +1305,13 @@ REDRAFTED 2026-12-30: the Spanish reviewer held 'Meter el dedo en la llaga' (REV
 - **meaning:** To be a thoroughly kind, good-natured person.
 - **example:** Mi papá es un pan de Dios: nunca le ha dicho que no a nadie.
   — *My dad's an absolute sweetheart: he's never said no to anyone.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Ser un pan de Dios) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'Ser un pedazo de pan'.
 - **trap when producing Spanish:** The Mexican form blesses the bread: ser un pan de Dios, or just ser un pan.
 - **notes:** Drafted by Claude 2026-08-01, batch 6. RESOLVES A COLLISION FLAGGED BY REGISTRY.md: 'ser un pedazo de pan' was mapped to TWO Italian partners — 'essere un pezzo di pane' (CANDIDATES.md Risk 5) and 'buono come il pane' (Freebies 5). This entry takes pezzo di pane as the anchor because pezzo/pedazo are the same word and the same figure, and folds 'buono come il pane' into the bridge as the Italian-only simile variant rather than banking it separately. That closes both rows with one entry. If the multiple-pairings policy is ever switched on, 'buono come il pane' could be split out as its own entry against the same Spanish side. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. IT REVIEWER: are the metaphor and simile forms genuinely both current, and does either dominate? The bridge and both interference notes rest on both being live.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'Ser un pedazo de pan' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ser un pan de Dios'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Ser un pedazo de pan' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ser un pan de Dios'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1368,7 +1368,7 @@ ES SOURCE REPLACED 2026-12-16: Cervantes <https://cvc.cervantes.es/lengua/refran
 - **meaning:** To be thoroughly happy and pleased.
 - **example:** Sacó buena calificación y toda la semana ha estado por las nubes.
   — *She got a good grade and she's been over the moon all week.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Estar por las nubes) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'Estar como unas pascuas'.
 - **trap when producing Spanish:** Por las nubes is happy when it's a person, and sky-high when it's prices: los precios están por las nubes.
@@ -1376,7 +1376,7 @@ ES SOURCE REPLACED 2026-12-16: Cervantes <https://cvc.cervantes.es/lengua/refran
 
 ITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-12-05 that currency-only objections ship with a note in the bridge (same rule as the other 26). Signed on that basis.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'Estar como unas pascuas' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Estar por las nubes'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Estar como unas pascuas' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Estar por las nubes'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1665,13 +1665,13 @@ ITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-1
 - **meaning:** To move or run extremely fast.
 - **example:** Le cambiaron la batería y ahora el coche va como un rayo.
   — *They put a new battery in and now the car flies.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Ir como un rayo) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer in place of 'Ir como un tiro'.
 - **trap when producing Spanish:** The Mexican form goes like lightning: ir como un rayo.
 - **notes:** ATTESTATION GIVEN (reviewer 2026-12-02): "used not only for transportation, also for people" — 'andare come un treno' is real and current, and the use extends beyond vehicles. No dictionary lemmatises it; this answer is the source. Recorded against native-it-03 with jf noting receipt. IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Andare come un treno' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-26 from a @learnandloveitalian basic-vs-idiom carousel — TIER A on the Italian side, not on the Spanish or the bridge. SOURCES NOT HUMAN-VERIFIED and the IT citation is Reverso (corpus, not dictionary) — check whether Treccani or De Mauro carries 'andare come un treno' under `treno`, and replace if so. THE TWO SECONDARY SENSES ARE THE RISK AND BOTH ARE MINE: I claim (a) Italian 'va come un treno' said of a person can be a coarse physical compliment, and (b) Spanish 'estar como un tren' means attractive, not fast. If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split. BOTH REVIEWERS: please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at all — the entry may need a different ES anchor for a Mexican audience.
 
-REDRAFTED 2026-12-30: the Spanish reviewer held 'Ir como un tiro' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ir como un rayo'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Ir como un tiro' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ir como un rayo'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

@@ -69,11 +69,11 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
+    "status": "approved",
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": "2026-12-02",
-    "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Both are the polite face of something vulgar — a register entry about euphemism. ES side is very Peninsular; flagged for MX re-pairing. | 2026-07-24: further review instructions stripped from shipping fields (es.regionNote) — the earlier sweep caught 'reviewer to confirm' but missed other phrasings ('Reviewer to advise', 'Reviewer should pick'). Factual content kept. EDITORIAL FLAG (social): shipping text touches vulgar register. Accurate and stays in the bank — it is the substance of the warning. Whether it appears verbatim in public-facing carousel copy is an editorial call, decided per post.\n\nREDRAFTED 2026-12-30: the Spanish reviewer held 'Mandar al quinto pino' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ve a ver si ya puso la marrana'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed."
+    "reviewedOn": "2026-12-30",
+    "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Both are the polite face of something vulgar — a register entry about euphemism. ES side is very Peninsular; flagged for MX re-pairing. | 2026-07-24: further review instructions stripped from shipping fields (es.regionNote) — the earlier sweep caught 'reviewer to confirm' but missed other phrasings ('Reviewer to advise', 'Reviewer should pick'). Factual content kept. EDITORIAL FLAG (social): shipping text touches vulgar register. Accurate and stays in the bank — it is the substance of the warning. Whether it appears verbatim in public-facing carousel copy is an editorial call, decided per post.\n\nREDRAFTED 2026-12-30: the Spanish reviewer held 'Mandar al quinto pino' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ve a ver si ya puso la marrana'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed. APPROVED 2026-12-30 by Joe."
   },
   "createdOn": "2026-07-21",
   "retiredReason": null
