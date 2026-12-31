@@ -1,0 +1,79 @@
+{
+  "id": "0391",
+  "type": "proverb",
+  "cue": "How do you say nobody is irreplaceable?",
+  "es": {
+    "text": "Muera el rey, viva el rey",
+    "literal": "may the king die, long live the king",
+    "meaning": "Nobody is irreplaceable; life simply carries on with someone new.",
+    "example": "Se fue el gerente y al día siguiente ya había otro: muera el rey, viva el rey.",
+    "exampleTranslation": "The manager left and the next day there was a new one: nobody's irreplaceable.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer. In Spain the usual form is a rey muerto, rey puesto.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Muera el rey, viva el rey",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Morto un papa se ne fa un altro",
+    "literal": "a pope dead, another is made",
+    "meaning": "Nobody is irreplaceable; life simply carries on with someone new.",
+    "example": "Il direttore se n'è andato e il giorno dopo ce n'era già un altro: morto un papa se ne fa un altro.",
+    "exampleTranslation": "The manager left and the next day there was a new one: nobody's irreplaceable.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/papa/",
+        "headword": "papa",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Two thrones, one lesson. The Mexican form crowns a new king in the same breath as the old one goes, muera el rey, viva el rey. The Italian replaces a pope: morto un papa, se ne fa un altro, 'one more gets made'. Both cut grandeur down to size.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian replaces the pope, not the king: morto un papa se ne fa un altro.",
+      "it_to_es": "The Mexican saying replaces the king: muera el rey, viva el rey."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "work",
+    "change",
+    "religion"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 89, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

@@ -1,0 +1,78 @@
+{
+  "id": "0394",
+  "type": "idiom",
+  "cue": "How do you say someone has double standards?",
+  "es": {
+    "text": "Medir con diferente vara",
+    "literal": "to measure with a different rod",
+    "meaning": "To apply different standards to different people.",
+    "example": "Mis papás miden con diferente vara a mi hermano y a mí.",
+    "exampleTranslation": "My parents have one rule for my brother and another for me.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Medir con diferente vara",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Avere due pesi e due misure",
+    "literal": "to have two weights and two measures",
+    "meaning": "To apply different standards to different people.",
+    "example": "I miei genitori hanno due pesi e due misure con me e con mio fratello.",
+    "exampleTranslation": "My parents have one rule for my brother and another for me.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/peso/",
+        "headword": "peso",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both accuse the judge of crooked measuring. The Mexican form swaps the measuring rod, the vara, depending on who's being measured. Italian keeps two sets of weights and measures at once, like a market trader with a scale for friends and one for strangers.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian keeps two of each: avere due pesi e due misure, with avere.",
+      "it_to_es": "The Mexican form changes the rod: medir con diferente vara."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "justice",
+    "fairness"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 125, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT form per the reviewer's correction (row 125): AVERE due pesi e due misure."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

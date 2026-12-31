@@ -1,0 +1,79 @@
+{
+  "id": "0380",
+  "type": "idiom",
+  "cue": "How do you say someone is furious?",
+  "es": {
+    "text": "Estar rojo de coraje",
+    "literal": "to be red with anger",
+    "meaning": "To be furious.",
+    "example": "Cuando vio el coche rayado, estaba rojo de coraje.",
+    "exampleTranslation": "When he saw the scratched car, he was furious.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer. In Mexico coraje means anger as well as courage.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Estar rojo de coraje",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Essere nero",
+    "literal": "to be black",
+    "meaning": "To be furious; to be in a black mood.",
+    "example": "Quando ha visto la macchina graffiata, era nero.",
+    "exampleTranslation": "When he saw the scratched car, he was furious.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/nero/",
+        "headword": "nero",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Anger has a colour in both languages, but not the same one. In the Mexican form you go red, rojo, the flush of a face about to blow. In Italian you go black, nero, a dark cloud of a mood. Watch coraje too: in Mexico it means anger as well as courage, and here it is anger.",
+    "tags": [
+      "interference_risk",
+      "false_friend"
+    ],
+    "interference": {
+      "es_to_it": "Italian anger is black: essere nero. Italian coraggio is courage: for anger, use rabbia.",
+      "it_to_es": "In Mexico, coraje can mean anger, so estar rojo de coraje is red with fury, not with bravery."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "anger",
+    "colours"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 7, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

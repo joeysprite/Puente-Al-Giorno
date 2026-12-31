@@ -1,0 +1,78 @@
+{
+  "id": "0379",
+  "type": "idiom",
+  "cue": "How do you say someone always expects the worst?",
+  "es": {
+    "text": "Ver todo gris",
+    "literal": "to see everything grey",
+    "meaning": "To be pessimistic; to expect the worst of everything.",
+    "example": "Desde que perdió el trabajo lo ve todo gris.",
+    "exampleTranslation": "Since he lost his job he expects the worst of everything.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Ver todo gris",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Vedere tutto nero",
+    "literal": "to see everything black",
+    "meaning": "To be pessimistic; to expect the worst of everything.",
+    "example": "Da quando ha perso il lavoro vede tutto nero.",
+    "exampleTranslation": "Since he lost his job he expects the worst of everything.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/nero/",
+        "headword": "nero",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both languages paint pessimism, in different shades. The Mexican form sees everything grey, gris, a dull world with the colour drained out. Italian goes all the way to black, nero. Same verb in both, ver and vedere, with todo and tutto right after it.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian pessimism is black, not grey: vedere tutto nero.",
+      "it_to_es": "The Mexican form is grey: ver todo gris."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "mood",
+    "colours"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 3, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

@@ -1,0 +1,78 @@
+{
+  "id": "0390",
+  "type": "proverb",
+  "cue": "How do you say everyone gets their turn eventually?",
+  "es": {
+    "text": "A cada santo le llega su misa",
+    "literal": "to every saint comes their mass",
+    "meaning": "Everyone gets their turn eventually.",
+    "example": "Hoy ganó él, pero a cada santo le llega su misa.",
+    "exampleTranslation": "He won today, but everyone gets their turn.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "A cada santo le llega su misa",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Verrà anche il tuo momento",
+    "literal": "your moment will come too",
+    "meaning": "Everyone gets their turn eventually.",
+    "example": "Oggi ha vinto lui, ma verrà anche il tuo momento.",
+    "exampleTranslation": "He won today, but your moment will come too.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Verrà anche il tuo momento",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "The Mexican saying puts the promise in the church calendar: each saint has a feast day, and theirs will come, mass and all. The Italian says it plainly and to your face: your moment will come too. One speaks about everyone, the other speaks to you.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "The Italian speaks to you directly: verrà anche il tuo momento, with anche.",
+      "it_to_es": "The Mexican saying speaks about everyone: a cada santo le llega su misa."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "patience",
+    "religion"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 58, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT is a plain phrase, not a dictionary idiom, so it cites the Italian reviewer."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

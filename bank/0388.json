@@ -1,0 +1,79 @@
+{
+  "id": "0388",
+  "type": "idiom",
+  "cue": "How do you say you're starving?",
+  "es": {
+    "text": "Tener hambre de perro",
+    "literal": "to have a dog's hunger",
+    "meaning": "To be ravenously hungry.",
+    "example": "No desayuné y ahora tengo hambre de perro.",
+    "exampleTranslation": "I skipped breakfast and now I'm starving.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Tener hambre de perro",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Avere una fame da lupi",
+    "literal": "to have a hunger of wolves",
+    "meaning": "To be ravenously hungry.",
+    "example": "Ho saltato la colazione e ora ho una fame da lupi.",
+    "exampleTranslation": "I skipped breakfast and now I'm starving.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/lupo/",
+        "headword": "lupo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both borrow an animal's appetite, and they're cousins: the Mexican form has a dog's hunger, de perro, while Italian has a wolf's, da lupi, in the plural, a whole pack of them. Spanish takes no article here; Italian needs una.",
+    "tags": [
+      "shared_metaphor",
+      "preposition_differs"
+    ],
+    "interference": {
+      "es_to_it": "Italian hunger is wolfish and plural: una fame da lupi, with una and da.",
+      "it_to_es": "The Mexican form has the dog: tener hambre de perro, with no article and de."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "food",
+    "animals"
+  ],
+  "cefr": "A2",
+  "difficulty": 1,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 45, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

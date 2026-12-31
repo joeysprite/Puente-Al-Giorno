@@ -1,0 +1,79 @@
+{
+  "id": "0387",
+  "type": "idiom",
+  "cue": "How do you say someone had a narrow escape?",
+  "es": {
+    "text": "Salvarla por un pelito de rana calva",
+    "literal": "to save it by a little hair of a bald frog",
+    "meaning": "To have a very narrow escape.",
+    "example": "El camión frenó justo a tiempo: la salvé por un pelito de rana calva.",
+    "exampleTranslation": "The lorry braked just in time: I escaped by the skin of my teeth.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer. Librarla por un pelito de rana calva is also used.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Salvarla por un pelito de rana calva",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Scamparla bella",
+    "literal": "to escape it nicely",
+    "meaning": "To have a narrow escape; to get off lightly.",
+    "example": "Il camion ha frenato appena in tempo: l'ho scampata bella.",
+    "exampleTranslation": "The lorry braked just in time: I escaped by the skin of my teeth.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/scampare/",
+        "headword": "scampare",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both escapes carry a little la that never says what was escaped: salvarla, scamparla, the danger itself left unnamed. The Mexican form then measures the margin with a joke: a single hair on a bald frog, which is to say almost nothing. Italian just calls it a fine escape, bella.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian keeps the la and agrees with it: l'ho scampata bella.",
+      "it_to_es": "The Mexican form measures the margin: por un pelito de rana calva. Keep the la: la salvé."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "danger",
+    "luck",
+    "animals"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 43, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

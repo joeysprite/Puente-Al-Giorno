@@ -1,0 +1,82 @@
+{
+  "id": "0395",
+  "type": "idiom",
+  "cue": "How do you say you're nowhere near finished?",
+  "es": {
+    "text": "Tener un largo camino por delante",
+    "literal": "to have a long road ahead",
+    "meaning": "To be nowhere near finished; to still have a long way to go.",
+    "example": "Llevamos la mitad del proyecto, pero tenemos un largo camino por delante.",
+    "exampleTranslation": "We're halfway through the project, but there's still a long way to go.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": "Supplied by the Spanish reviewer; used across the Spanish-speaking world.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Tener un largo camino por delante",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Essere in alto mare",
+    "literal": "to be on the high sea",
+    "meaning": "To be nowhere near finished; to still have a long way to go.",
+    "example": "Siamo a metà del progetto, ma siamo ancora in alto mare.",
+    "exampleTranslation": "We're halfway through the project, but we're nowhere near done.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/mare/",
+        "headword": "mare",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Unfinished work is a long journey in both, by land in Spanish and by sea in Italian. The Spanish road stretches out in front of you, un largo camino por delante. The Italian ship is still out on the open sea, in alto mare, no shore in sight.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian is out at sea: essere (ancora) in alto mare.",
+      "it_to_es": "Spanish is on a long road: tener un largo camino por delante."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "work",
+    "progress",
+    "travel"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 130, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

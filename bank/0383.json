@@ -1,0 +1,78 @@
+{
+  "id": "0383",
+  "type": "idiom",
+  "cue": "How do you say someone finally paid up?",
+  "es": {
+    "text": "Aflojar la lana",
+    "literal": "to loosen the wool",
+    "meaning": "To pay up, usually reluctantly.",
+    "example": "Después de mucho insistir, mi hermano aflojó la lana para la cena.",
+    "exampleTranslation": "After a lot of nagging, my brother coughed up for dinner.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer. Lana is everyday Mexican slang for money.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Aflojar la lana",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Sganciare la grana",
+    "literal": "to unhook the dough",
+    "meaning": "To pay up, usually reluctantly.",
+    "example": "Dopo tante insistenze, mio fratello ha sganciato la grana per la cena.",
+    "exampleTranslation": "After a lot of nagging, my brother coughed up for dinner.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/sganciare/",
+        "headword": "sganciare",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both use slang for money, and both make paying sound like prying something loose. In Mexico money is lana, wool, and you have to loosen it, aflojar. In Italian money is grana, and you unhook it, sganciare. Each verb pictures a grip that doesn't want to let go.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian money is grana, and you unhook it: sganciare la grana.",
+      "it_to_es": "Mexican money is lana, and you loosen it: aflojar la lana."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "money",
+    "slang"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 29, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

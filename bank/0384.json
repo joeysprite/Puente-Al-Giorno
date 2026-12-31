@@ -1,0 +1,78 @@
+{
+  "id": "0384",
+  "type": "idiom",
+  "cue": "How do you say someone skipped class?",
+  "es": {
+    "text": "Volarse una clase",
+    "literal": "to fly oneself a class",
+    "meaning": "To skip a class; to play truant.",
+    "example": "Nos volamos la clase de química para ir al cine.",
+    "exampleTranslation": "We skipped chemistry to go to the cinema.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer. In Spain the usual form is fumarse una clase.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Volarse una clase",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Marinare la scuola",
+    "literal": "to marinate school",
+    "meaning": "To skip school; to play truant.",
+    "example": "Abbiamo marinato la scuola per andare al cinema.",
+    "exampleTranslation": "We skipped school to go to the cinema.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": "The Italian reviewer notes that bigiare is the more common word in some areas, their own included.",
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/marinare/",
+        "headword": "marinare",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Skipping class gets a playful verb in both languages. In Mexico you fly off from it, volarse, the reflexive making it your own little escape. In Italian you marinate school, marinare, as though leaving it to soak while you're elsewhere. Italian usually skips the whole school; Mexican Spanish can skip a single class.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "The Italian object is usually the whole school: marinare la scuola. In some areas you'll hear bigiare instead.",
+      "it_to_es": "The Mexican verb is reflexive: me volé la clase, nos volamos la clase."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "school",
+    "youth"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 39, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

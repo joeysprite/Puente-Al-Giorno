@@ -1,0 +1,78 @@
+{
+  "id": "0386",
+  "type": "idiom",
+  "cue": "How do you say someone is clumsy and drops everything?",
+  "es": {
+    "text": "Tener manos de mantequilla",
+    "literal": "to have butter hands",
+    "meaning": "To be clumsy; to keep dropping things.",
+    "example": "Ya rompí otro vaso; tengo manos de mantequilla.",
+    "exampleTranslation": "I've broken another glass: I'm such a butterfingers.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Tener manos de mantequilla",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Avere le mani di pasta frolla",
+    "literal": "to have shortcrust-pastry hands",
+    "meaning": "To be clumsy; to keep dropping things.",
+    "example": "Ho rotto un altro bicchiere: ho le mani di pasta frolla.",
+    "exampleTranslation": "I've broken another glass: I'm such a butterfingers.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/frollo/",
+        "headword": "frollo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Clumsy hands are made of something soft and buttery in both languages, as in English butterfingers. The Mexican form goes straight to the butter, mantequilla. Italian bakes it first into shortcrust pastry, pasta frolla, which crumbles when you grip it. Italian adds the article, le mani; Spanish doesn't.",
+    "tags": [
+      "shared_metaphor"
+    ],
+    "interference": {
+      "es_to_it": "Italian hands are pastry, with the article: avere le mani di pasta frolla.",
+      "it_to_es": "Mexican hands are butter, no article: tener manos de mantequilla."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "body",
+    "food"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 41, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

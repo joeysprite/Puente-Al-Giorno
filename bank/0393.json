@@ -1,0 +1,78 @@
+{
+  "id": "0393",
+  "type": "idiom",
+  "cue": "How do you say someone is deliberately getting in your way?",
+  "es": {
+    "text": "Poner el pie",
+    "literal": "to put the foot",
+    "meaning": "To obstruct someone deliberately; to trip them up.",
+    "example": "Siempre que propongo algo, mi jefe me pone el pie.",
+    "exampleTranslation": "Whenever I suggest something, my boss throws a spanner in the works.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer. Meter el pie is also used.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Poner el pie",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Mettere i bastoni fra le ruote",
+    "literal": "to put the sticks between the wheels",
+    "meaning": "To obstruct someone deliberately.",
+    "example": "Ogni volta che propongo qualcosa, il mio capo mi mette i bastoni fra le ruote.",
+    "exampleTranslation": "Whenever I suggest something, my boss throws a spanner in the works.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/bastone/",
+        "headword": "bastone",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both trip you while you're moving. The Mexican form sticks out a foot, el pie, as you walk past. Italian jams sticks into your wheels, i bastoni fra le ruote, as you roll along. One is a schoolyard trick, the other a cart stopped dead.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian jams the wheels: mettere i bastoni fra le ruote.",
+      "it_to_es": "The Mexican form sticks out a foot: poner el pie, with the victim as indirect object: me pone el pie."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "work",
+    "conflict"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 112, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

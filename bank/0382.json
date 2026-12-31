@@ -1,0 +1,79 @@
+{
+  "id": "0382",
+  "type": "idiom",
+  "cue": "How do you say someone stood you up?",
+  "es": {
+    "text": "Dejar colgado",
+    "literal": "to leave hanging",
+    "meaning": "To stand someone up; to fail to turn up as arranged.",
+    "example": "Quedamos a las ocho y me dejó colgado.",
+    "exampleTranslation": "We'd arranged to meet at eight and he stood me up.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx"
+    ],
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer.",
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Dejar colgado",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Dare buca",
+    "literal": "to give a hole",
+    "meaning": "To stand someone up; to fail to turn up as arranged.",
+    "example": "Ci eravamo dati appuntamento alle otto e mi ha dato buca.",
+    "exampleTranslation": "We'd arranged to meet at eight and he stood me up.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/buca/",
+        "headword": "buca",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both leave you waiting with nothing. The Mexican form leaves you hanging, colgado, like a phone call nobody picks up. Italian gives you a hole, buca: you arrive and there's a gap where the other person should be.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian gives a hole: dare buca, with the person in the indirect object: mi ha dato buca.",
+      "it_to_es": "The Mexican form leaves you hanging: me dejó colgado. Colgado agrees with you: me dejó colgada if you're a woman."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "dating",
+    "friendship",
+    "time"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 21, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}
