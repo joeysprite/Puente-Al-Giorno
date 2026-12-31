@@ -44,8 +44,8 @@
         "authority": "Treccani",
         "url": "https://www.treccani.it/vocabolario/mare/",
         "headword": "mare",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -71,11 +71,11 @@
   "cefr": "B1",
   "difficulty": 2,
   "review": {
-    "status": "needs_review",
+    "status": "approved",
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-30 from candidate row 130, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify."
+    "reviewedOn": "2026-12-30",
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 130, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe."
   },
   "createdOn": "2026-12-30",
   "retiredReason": null

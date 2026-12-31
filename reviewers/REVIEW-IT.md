@@ -1380,11 +1380,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To skip school; to play truant.
 - **example:** Abbiamo marinato la scuola per andare al cinema.
   — *We skipped school to go to the cinema.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/marinare/ (headword: marinare) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/marinare/ (headword: marinare) ✓ verified
 - ⚑ **REGION:** The Italian reviewer notes that bigiare is the more common word in some areas, their own included.
 - **trap when producing Italian:** The Italian object is usually the whole school: marinare la scuola. In some areas you'll hear bigiare instead.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 39, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 39, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3842,10 +3842,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be pessimistic; to expect the worst of everything.
 - **example:** Da quando ha perso il lavoro vede tutto nero.
   — *Since he lost his job he expects the worst of everything.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/nero/ (headword: nero) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/nero/ (headword: nero) ✓ verified
 - **trap when producing Italian:** Italian pessimism is black, not grey: vedere tutto nero.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 3, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 3, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3855,10 +3855,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be furious; to be in a black mood.
 - **example:** Quando ha visto la macchina graffiata, era nero.
   — *When he saw the scratched car, he was furious.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/nero/ (headword: nero) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/nero/ (headword: nero) ✓ verified
 - **trap when producing Italian:** Italian anger is black: essere nero. Italian coraggio is courage: for anger, use rabbia.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 7, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 7, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3868,10 +3868,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To go to bed very early.
 - **example:** Mio nonno va a letto con le galline: alle otto dorme già.
   — *My grandad goes to bed with the chickens: by eight he's asleep.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/gallina/ (headword: gallina) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/gallina/ (headword: gallina) ✓ verified
 - **trap when producing Italian:** Italian goes to bed with the hens: con le galline, plural.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 15, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 15, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3881,10 +3881,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To stand someone up; to fail to turn up as arranged.
 - **example:** Ci eravamo dati appuntamento alle otto e mi ha dato buca.
   — *We'd arranged to meet at eight and he stood me up.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/buca/ (headword: buca) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/buca/ (headword: buca) ✓ verified
 - **trap when producing Italian:** Italian gives a hole: dare buca, with the person in the indirect object: mi ha dato buca.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 21, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 21, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3894,10 +3894,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To pay up, usually reluctantly.
 - **example:** Dopo tante insistenze, mio fratello ha sganciato la grana per la cena.
   — *After a lot of nagging, my brother coughed up for dinner.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/sganciare/ (headword: sganciare) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/sganciare/ (headword: sganciare) ✓ verified
 - **trap when producing Italian:** Italian money is grana, and you unhook it: sganciare la grana.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 29, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 29, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3907,10 +3907,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To laugh helplessly.
 - **example:** Con le sue battute ci siamo sbellicati dalle risa.
   — *His jokes had us in stitches.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/sbellicarsi/ (headword: sbellicarsi) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/sbellicarsi/ (headword: sbellicarsi) ✓ verified
 - **trap when producing Italian:** Italian laughter is plural here: dalle risa, with da.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 40, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 40, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3920,10 +3920,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be clumsy; to keep dropping things.
 - **example:** Ho rotto un altro bicchiere: ho le mani di pasta frolla.
   — *I've broken another glass: I'm such a butterfingers.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/frollo/ (headword: frollo) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/frollo/ (headword: frollo) ✓ verified
 - **trap when producing Italian:** Italian hands are pastry, with the article: avere le mani di pasta frolla.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 41, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 41, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3933,10 +3933,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To have a narrow escape; to get off lightly.
 - **example:** Il camion ha frenato appena in tempo: l'ho scampata bella.
   — *The lorry braked just in time: I escaped by the skin of my teeth.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/scampare/ (headword: scampare) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/scampare/ (headword: scampare) ✓ verified
 - **trap when producing Italian:** Italian keeps the la and agrees with it: l'ho scampata bella.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 43, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 43, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3946,10 +3946,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be ravenously hungry.
 - **example:** Ho saltato la colazione e ora ho una fame da lupi.
   — *I skipped breakfast and now I'm starving.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/lupo/ (headword: lupo) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/lupo/ (headword: lupo) ✓ verified
 - **trap when producing Italian:** Italian hunger is wolfish and plural: una fame da lupi, with una and da.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 45, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 45, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3959,10 +3959,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** It was very easy; no effort at all.
 - **example:** L'esame è stato un gioco da ragazzi.
   — *The exam was a piece of cake.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/gioco/ (headword: gioco) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/gioco/ (headword: gioco) ✓ verified
 - **trap when producing Italian:** Italian easy things are a kids' game: un gioco da ragazzi, with da.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 56, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 56, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3972,10 +3972,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** Everyone gets their turn eventually.
 - **example:** Oggi ha vinto lui, ma verrà anche il tuo momento.
   — *He won today, but your moment will come too.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Verrà anche il tuo momento) ✓ verified
 - **trap when producing Italian:** The Italian speaks to you directly: verrà anche il tuo momento, with anche.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 58, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT is a plain phrase, not a dictionary idiom, so it cites the Italian reviewer.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 58, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT is a plain phrase, not a dictionary idiom, so it cites the Italian reviewer. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3985,10 +3985,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** Nobody is irreplaceable; life simply carries on with someone new.
 - **example:** Il direttore se n'è andato e il giorno dopo ce n'era già un altro: morto un papa se ne fa un altro.
   — *The manager left and the next day there was a new one: nobody's irreplaceable.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/papa/ (headword: papa) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/papa/ (headword: papa) ✓ verified
 - **trap when producing Italian:** Italian replaces the pope, not the king: morto un papa se ne fa un altro.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 89, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 89, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3998,10 +3998,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To have very poor eyesight.
 - **example:** Senza occhiali sono cieco come una talpa.
   — *Without my glasses I'm as blind as a bat.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/talpa/ (headword: talpa) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/talpa/ (headword: talpa) ✓ verified
 - **trap when producing Italian:** Italian compares equals: cieco come una talpa, with come.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 100, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 100, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -4011,10 +4011,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To obstruct someone deliberately.
 - **example:** Ogni volta che propongo qualcosa, il mio capo mi mette i bastoni fra le ruote.
   — *Whenever I suggest something, my boss throws a spanner in the works.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/bastone/ (headword: bastone) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/bastone/ (headword: bastone) ✓ verified
 - **trap when producing Italian:** Italian jams the wheels: mettere i bastoni fra le ruote.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 112, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 112, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -4024,10 +4024,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To apply different standards to different people.
 - **example:** I miei genitori hanno due pesi e due misure con me e con mio fratello.
   — *My parents have one rule for my brother and another for me.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/peso/ (headword: peso) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/peso/ (headword: peso) ✓ verified
 - **trap when producing Italian:** Italian keeps two of each: avere due pesi e due misure, with avere.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 125, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT form per the reviewer's correction (row 125): AVERE due pesi e due misure.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 125, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT form per the reviewer's correction (row 125): AVERE due pesi e due misure. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -4037,10 +4037,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be nowhere near finished; to still have a long way to go.
 - **example:** Siamo a metà del progetto, ma siamo ancora in alto mare.
   — *We're halfway through the project, but we're nowhere near done.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/mare/ (headword: mare) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/mare/ (headword: mare) ✓ verified
 - **trap when producing Italian:** Italian is out at sea: essere (ancora) in alto mare.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 130, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 130, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

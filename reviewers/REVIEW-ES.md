@@ -1861,11 +1861,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To be pessimistic; to expect the worst of everything.
 - **example:** Desde que perdió el trabajo lo ve todo gris.
   — *Since he lost his job he expects the worst of everything.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Ver todo gris) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** The Mexican form is grey: ver todo gris.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 3, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 3, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1875,11 +1875,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To be furious.
 - **example:** Cuando vio el coche rayado, estaba rojo de coraje.
   — *When he saw the scratched car, he was furious.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Estar rojo de coraje) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer. In Mexico coraje means anger as well as courage.
 - **trap when producing Spanish:** In Mexico, coraje can mean anger, so estar rojo de coraje is red with fury, not with bravery.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 7, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 7, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1889,11 +1889,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To go to bed very early.
 - **example:** Mi abuelo se acuesta como gallina, a las ocho ya está dormido.
   — *My grandad goes to bed with the chickens: by eight he's asleep.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Acostarse como gallina) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** The Mexican form is like a hen: como gallina, singular.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 15, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 15, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1903,11 +1903,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To stand someone up; to fail to turn up as arranged.
 - **example:** Quedamos a las ocho y me dejó colgado.
   — *We'd arranged to meet at eight and he stood me up.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Dejar colgado) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** The Mexican form leaves you hanging: me dejó colgado. Colgado agrees with you: me dejó colgada if you're a woman.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 21, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 21, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1917,11 +1917,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To pay up, usually reluctantly.
 - **example:** Después de mucho insistir, mi hermano aflojó la lana para la cena.
   — *After a lot of nagging, my brother coughed up for dinner.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Aflojar la lana) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer. Lana is everyday Mexican slang for money.
 - **trap when producing Spanish:** Mexican money is lana, and you loosen it: aflojar la lana.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 29, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 29, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1931,11 +1931,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To skip a class; to play truant.
 - **example:** Nos volamos la clase de química para ir al cine.
   — *We skipped chemistry to go to the cinema.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Volarse una clase) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer. In Spain the usual form is fumarse una clase.
 - **trap when producing Spanish:** The Mexican verb is reflexive: me volé la clase, nos volamos la clase.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 39, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 39, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1945,11 +1945,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To laugh helplessly.
 - **example:** Con sus chistes nos doblamos de la risa.
   — *His jokes had us in stitches.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Doblarse de la risa) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** Spanish laughter is singular: de la risa, with de.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 40, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 40, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1959,11 +1959,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To be clumsy; to keep dropping things.
 - **example:** Ya rompí otro vaso; tengo manos de mantequilla.
   — *I've broken another glass: I'm such a butterfingers.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Tener manos de mantequilla) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** Mexican hands are butter, no article: tener manos de mantequilla.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 41, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 41, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1973,11 +1973,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To have a very narrow escape.
 - **example:** El camión frenó justo a tiempo: la salvé por un pelito de rana calva.
   — *The lorry braked just in time: I escaped by the skin of my teeth.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Salvarla por un pelito de rana calva) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer. Librarla por un pelito de rana calva is also used.
 - **trap when producing Spanish:** The Mexican form measures the margin: por un pelito de rana calva. Keep the la: la salvé.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 43, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 43, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1987,11 +1987,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To be ravenously hungry.
 - **example:** No desayuné y ahora tengo hambre de perro.
   — *I skipped breakfast and now I'm starving.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Tener hambre de perro) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** The Mexican form has the dog: tener hambre de perro, with no article and de.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 45, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 45, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2001,11 +2001,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** It was very easy; no effort at all.
 - **example:** El examen fue pan comido.
   — *The exam was a piece of cake.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Fue pan comido) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer. Ser pan comido is used across the Spanish-speaking world.
 - **trap when producing Spanish:** Spanish easy things are eaten bread: pan comido, no article.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 56, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 56, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2015,11 +2015,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** Everyone gets their turn eventually.
 - **example:** Hoy ganó él, pero a cada santo le llega su misa.
   — *He won today, but everyone gets their turn.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: A cada santo le llega su misa) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** The Mexican saying speaks about everyone: a cada santo le llega su misa.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 58, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT is a plain phrase, not a dictionary idiom, so it cites the Italian reviewer.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 58, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT is a plain phrase, not a dictionary idiom, so it cites the Italian reviewer. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2029,11 +2029,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** Nobody is irreplaceable; life simply carries on with someone new.
 - **example:** Se fue el gerente y al día siguiente ya había otro: muera el rey, viva el rey.
   — *The manager left and the next day there was a new one: nobody's irreplaceable.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Muera el rey, viva el rey) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer. In Spain the usual form is a rey muerto, rey puesto.
 - **trap when producing Spanish:** The Mexican saying replaces the king: muera el rey, viva el rey.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 89, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 89, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2043,11 +2043,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To have very poor eyesight.
 - **example:** Sin lentes estoy más ciego que un topo.
   — *Without my glasses I'm as blind as a bat.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Estar más ciego que un topo) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** Spanish goes one better: más ciego que un topo, with más ... que.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 100, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 100, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2057,11 +2057,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To obstruct someone deliberately; to trip them up.
 - **example:** Siempre que propongo algo, mi jefe me pone el pie.
   — *Whenever I suggest something, my boss throws a spanner in the works.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Poner el pie) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer. Meter el pie is also used.
 - **trap when producing Spanish:** The Mexican form sticks out a foot: poner el pie, with the victim as indirect object: me pone el pie.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 112, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 112, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2071,11 +2071,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To apply different standards to different people.
 - **example:** Mis papás miden con diferente vara a mi hermano y a mí.
   — *My parents have one rule for my brother and another for me.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Medir con diferente vara) ✓ verified
 - ⚑ **REGION:** The Mexican form, supplied by the Spanish reviewer.
 - **trap when producing Spanish:** The Mexican form changes the rod: medir con diferente vara.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 125, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT form per the reviewer's correction (row 125): AVERE due pesi e due misure.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 125, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. IT form per the reviewer's correction (row 125): AVERE due pesi e due misure. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2085,11 +2085,11 @@ SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by 
 - **meaning:** To be nowhere near finished; to still have a long way to go.
 - **example:** Llevamos la mitad del proyecto, pero tenemos un largo camino por delante.
   — *We're halfway through the project, but there's still a long way to go.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Tener un largo camino por delante) ✓ verified
 - ⚑ **REGION:** Supplied by the Spanish reviewer; used across the Spanish-speaking world.
 - **trap when producing Spanish:** Spanish is on a long road: tener un largo camino por delante.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 130, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 130, batch 3 (Mexican alternatives). The Spanish is the Mexican form native-mx-01 typed under this row on the CANDIDATES-ES return (2026-12-15), so it is cited as their attestation. IT approved by native-it-03 (2026-12-02). Per Joe's rulings those are the language sign-offs. Examples, bridge and traps are Claude's editorial draft. Treccani URL is a headword guess, NOT opened: jf to verify. 2026-12-30: Treccani link verified by jf. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
