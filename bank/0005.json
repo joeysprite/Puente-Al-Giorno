@@ -56,7 +56,7 @@
     ],
     "interference": {
       "es_to_it": "'Uccidere due uccelli con un colpo' is a literal translation, not the idiom. Italian catches two pigeons with one bean: prendere due piccioni con una fava.",
-      "it_to_es": "Two problems at once. Coger is vulgar across Mexico and the Río de la Plata, where the sexual sense dominates — speakers there reach for agarrar or tomar. And the Spanish idiom kills birds with a shot anyway: matar dos pájaros de un tiro."
+      "it_to_es": "Two problems at once. Coger is offensive in Mexico and the Río de la Plata, so speakers there say agarrar or tomar instead. And the Spanish idiom kills birds with a shot anyway: matar dos pájaros de un tiro."
     }
   },
   "pin": null,
@@ -73,7 +73,7 @@
     "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-07-24",
-    "notes": "IT source is unusually strong — a scholarly Treccani article. Cue drafted by Claude 2026-07-20 from the entry's meaning and bridge — English situational framing, not a language claim, so it needs editorial taste rather than native review. Override freely. | 2026-07-24: IT example replaced with reviewer's sentence; fresh English translation. Approved. | 2026-07-24: interference direction(s) written and approved by Joe (narrow pass). Entry had been tagged shared_metaphor/cognate_pair without interference_risk, which kept it outside every prior bridge pass despite carrying a real calque failure; interference_risk tag added. EDITORIAL FLAG (social): this trap names 'coger' as vulgar in Mexico and the Río de la Plata. The claim is accurate and stays in the bank — it is the substance of the trap, and softening it would leave a learner producing something crude. But whether it appears verbatim in public-facing carousel copy is an editorial call, not a data one. Decide per post; the bank is not the constraint."
+    "notes": "IT source is unusually strong — a scholarly Treccani article. Cue drafted by Claude 2026-07-20 from the entry's meaning and bridge — English situational framing, not a language claim, so it needs editorial taste rather than native review. Override freely. | 2026-07-24: IT example replaced with reviewer's sentence; fresh English translation. Approved. | 2026-07-24: interference direction(s) written and approved by Joe (narrow pass). Entry had been tagged shared_metaphor/cognate_pair without interference_risk, which kept it outside every prior bridge pass despite carrying a real calque failure; interference_risk tag added. EDITORIAL FLAG (social): this trap names 'coger' as vulgar in Mexico and the Río de la Plata. The claim is accurate and stays in the bank — it is the substance of the trap, and softening it would leave a learner producing something crude. But whether it appears verbatim in public-facing carousel copy is an editorial call, not a data one. Decide per post; the bank is not the constraint.\n\nCLEANED 2026-12-30 (Joe: nothing vulgar in rotation): published bridge/trap text rewritten to remove vulgar wording; meaning and lesson unchanged."
   },
   "createdOn": "2026-07-12",
   "retiredReason": null,
