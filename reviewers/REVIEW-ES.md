@@ -1781,11 +1781,13 @@ SPANISH REVIEWER 2026-12-16 (native-mx-01): passed; note: "La frase completa es 
 - **meaning:** To get muddled; to tie oneself in knots.
 - **example:** Me hice un lío con las fechas y llegué un día antes.
   — *I got the dates muddled and turned up a day early.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** RAE (DLE) → https://dle.rae.es/l%C3%ADo (headword: lío) ✓ verified
 - ⚑ **REGION:** In Mexico, hacerse bolas is at least as common (MX reviewer).
 - **trap when producing Spanish:** 'Hacer un pastel' is not the idiom: say hacerse un lío, or hacerse bolas in Mexico. Careful with lío elsewhere: tener un lío con alguien means having an affair.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 36 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. MX reviewer, candidate row 36: 'También usamos hacerse bolas'.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3223,10 +3225,12 @@ ES SOURCE REPLACED 2026-12-16: Cervantes <https://cvc.cervantes.es/lengua/refran
 - **meaning:** To go pale from shock, fright or bad news.
 - **example:** Cuando vio la cuenta se puso blanco.
   — *When he saw the bill he went white.*
-- **register:** standard · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Ponerse blanco) ✓ verified
 - **trap when producing Spanish:** Spanish has no one-word verb for this. Blanquear means to whiten or bleach something, not to go pale: say ponerse blanco, or quedarse blanco for a frozen, speechless shock.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 1 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. MX reviewer, candidate row 4 note: 'Decimos ponerse blanco del susto'.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3236,10 +3240,12 @@ ES SOURCE REPLACED 2026-12-16: Cervantes <https://cvc.cervantes.es/lengua/refran
 - **meaning:** To lose one's temper; to lose self-control.
 - **example:** Cuando le volvieron a cancelar el vuelo, perdió los estribos.
   — *When they cancelled his flight again, he lost his temper.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** RAE (DLE) → https://dle.rae.es/estribo (headword: estribo) ✓ verified
 - **trap when producing Spanish:** Spanish stirrups are estribos, masculine: perder los estribos. Don't let staffa pull you toward estafa, which is Spanish for a swindle.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 6 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3264,10 +3270,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To be consumed with envy.
 - **example:** Cuando vio mi coche nuevo se puso verde de envidia.
   — *When he saw my new car he went green with envy.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Ponerse verde de envidia) ✓ verified
 - **trap when producing Spanish:** Envidia has an n. Careful with estar verde on its own: without de envidia it means unripe, or inexperienced.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 24 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3277,10 +3285,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To be in a precarious position where one slip ruins everything.
 - **example:** Con dos trabajos y sin ahorros, vive bailando en la cuerda floja.
   — *With two jobs and no savings, he lives on a knife-edge.*
-- **register:** standard · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** RAE (DLE) → https://dle.rae.es/cuerda (headword: cuerda) ✓ verified
 - **trap when producing Spanish:** Spanish also says estar en el filo de la navaja, but the everyday picture is the slack rope. 'El filo de la cuchilla' is not the idiom.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 33 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3290,10 +3300,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To be utterly exhausted.
 - **example:** Llegué a casa muerto de cansancio y me dormí en el sofá.
   — *I got home dead tired and fell asleep on the sofa.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** RAE (DLE) → https://dle.rae.es/muerto (headword: muerto) ✓ verified
 - **trap when producing Spanish:** 'Cansado muerto' is not Spanish: it needs de and the noun, muerto de cansancio. Or just estoy muerto.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 44 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3303,12 +3315,14 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** Whatever it takes; at any price.
 - **example:** Vamos a terminar el proyecto a tiempo, cueste lo que cueste.
   — *We're going to finish the project on time, whatever it takes.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Cueste lo que cueste) ✓ verified
 - **trap when producing Spanish:** Lo que, not 'el que', and cueste, with the ue diphthong, both times.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 46 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es/costar>. Replaced by native-mx-01's approval of candidate row 46 (returned 2026-12-15), per Joe's rule.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3318,12 +3332,14 @@ ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es
 - **meaning:** Whatever happens; come what may.
 - **example:** Pase lo que pase, te llamo esta noche.
   — *Whatever happens, I'll call you tonight.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** RAE (DLE) → https://dle.rae.es/pasar (headword: pasar) ✓ verified
 - **trap when producing Spanish:** The fixed Spanish phrase doubles the verb: pase lo que pase. Cualquier cosa que pase is correct Spanish, but it isn't the set expression.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 48 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3393,12 +3409,14 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** It suits you perfectly; it fits as though made for you.
 - **example:** Ese vestido te queda pintado.
   — *That dress looks perfect on you.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Te queda pintado) ✓ verified
 - **trap when producing Spanish:** Quedar and the participle, te queda pintado: 'te está a pincel' means nothing.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 76 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3408,10 +3426,12 @@ SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was w
 - **meaning:** An important or powerful person.
 - **example:** Su tío es un pez gordo del gobierno.
   — *His uncle is a big shot in the government.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** RAE (DLE) → https://dle.rae.es/pez (headword: pez) ✓ verified
 - **trap when producing Spanish:** Pez is a fish: 'un pedazo grande' is not the idiom. Italian grosso is Spanish grande, not grueso.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 77 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3421,10 +3441,12 @@ SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was w
 - **meaning:** To work extremely hard for something.
 - **example:** Sudamos la gota gorda para terminar la mudanza en un día.
   — *We sweated buckets to finish the move in a day.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** RAE (DLE) → https://dle.rae.es/gota (headword: gota) ✓ verified
 - **trap when producing Spanish:** 'Sudar siete camisas' is not Spanish: it's one drop, la gota, and it's gorda.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 103 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3434,12 +3456,14 @@ SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was w
 - **meaning:** To know something intimately.
 - **example:** Conoce el barrio como la palma de su mano.
   — *She knows the neighbourhood like the back of her hand.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Conocer como la palma de la mano) ✓ verified
 - **trap when producing Spanish:** Spanish knows the palm: como la palma de la mano. 'Como sus bolsillos' isn't said.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 104 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es/palma>. Replaced by native-mx-01's approval of candidate row 104 (returned 2026-12-15), per Joe's rule.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3449,7 +3473,7 @@ ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es
 - **meaning:** To start the day badly and stay out of sorts.
 - **example:** Hoy me levanté con el pie izquierdo: se me quemó el café y perdí el camión.
   — *I got up on the wrong side of the bed today: I burnt the coffee and missed the bus.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Levantarse con el pie izquierdo) ✓ verified
 - **trap when producing Spanish:** Spanish names the foot, el pie izquierdo. 'Con el pie equivocado' is understood but isn't the idiom.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 105 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. Example uses camión (bus), the Mexican word.
@@ -3457,6 +3481,8 @@ ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es
 SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification.
 
 ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es/pie>. Replaced by native-mx-01's approval of candidate row 105 (returned 2026-12-15), per Joe's rule.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3466,12 +3492,14 @@ ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es
 - **meaning:** To have nerve or courage.
 - **example:** Hay que tener agallas para renunciar sin tener otro trabajo.
   — *It takes guts to quit without another job lined up.*
-- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** RAE (DLE) → https://dle.rae.es/agalla (headword: agalla) ✓ verified
 - **trap when producing Spanish:** Spanish courage has gills: tener agallas, always plural. Spanish also uses hígados (plural) for nerve, as in tener hígados, but agallas is the everyday word.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 106 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

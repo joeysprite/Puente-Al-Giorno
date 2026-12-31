@@ -3149,10 +3149,12 @@ SPANISH REVIEWER 2026-12-16 (native-mx-01): passed; note: "La frase completa es 
 - **meaning:** To go pale from shock, fright or bad news.
 - **example:** Quando ha visto il conto è sbiancato.
   — *When he saw the bill he went white.*
-- **register:** standard · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/sbiancare/ (headword: sbiancare) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/sbiancare/ (headword: sbiancare) ✓ verified
 - **trap when producing Italian:** Don't translate ponerse: 'mettersi bianco' is not Italian. Use sbiancare, and with essere in the past: è sbiancato, not ha sbiancato.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 1 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. MX reviewer, candidate row 4 note: 'Decimos ponerse blanco del susto'.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3162,10 +3164,12 @@ SPANISH REVIEWER 2026-12-16 (native-mx-01): passed; note: "La frase completa es 
 - **meaning:** To lose one's temper; to lose self-control.
 - **example:** Quando gli hanno cancellato di nuovo il volo, ha perso le staffe.
   — *When they cancelled his flight again, he lost his temper.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/staffa/ (headword: staffa) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/staffa/ (headword: staffa) ✓ verified
 - **trap when producing Italian:** The stirrup is a staffa: 'perdere gli estribi' is not Italian. Feminine plural, le staffe.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 6 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3190,10 +3194,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To be consumed with envy.
 - **example:** Quando ha visto la mia macchina nuova era verde d'invidia.
   — *When he saw my new car he was green with envy.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/verde/ (headword: verde) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/verde/ (headword: verde) ✓ verified
 - **trap when producing Italian:** Invidia, with no n, and di elided to d': verde d'invidia.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 24 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3203,10 +3209,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To be in a precarious position where one slip ruins everything.
 - **example:** Con due lavori e niente risparmi, cammina sul filo del rasoio.
   — *With two jobs and no savings, he lives on a knife-edge.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/rasoio/ (headword: rasoio) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/rasoio/ (headword: rasoio) ✓ verified
 - **trap when producing Italian:** 'Ballare sulla corda floscia' means nothing in Italian. The image is the blade: sul filo del rasoio.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 33 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3216,10 +3224,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To make a mess of something, usually through confusion.
 - **example:** Ho fatto un pasticcio con le date e sono arrivato un giorno prima.
   — *I made a mess of the dates and turned up a day early.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/pasticcio/ (headword: pasticcio) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/pasticcio/ (headword: pasticcio) ✓ verified
 - **trap when producing Italian:** No reflexive: fare un pasticcio, not 'farsi un pasticcio'. If you mean muddled in your head, Italian says confondersi.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 36 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. MX reviewer, candidate row 36: 'También usamos hacerse bolas'.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3229,10 +3239,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To be utterly exhausted.
 - **example:** Sono arrivato a casa stanco morto e mi sono addormentato sul divano.
   — *I got home dead tired and fell asleep on the sofa.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/stanco/ (headword: stanco) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/stanco/ (headword: stanco) ✓ verified
 - **trap when producing Italian:** Morto di stanchezza exists, but the everyday form is two adjectives, stanco morto, and both agree with the speaker.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 44 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3242,12 +3254,14 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** Whatever it takes; at any price.
 - **example:** Finiremo il progetto in tempo, costi quel che costi.
   — *We'll finish the project on time, whatever it takes.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/costare/ (headword: costare) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/costare/ (headword: costare) ✓ verified
 - **trap when producing Italian:** Quel che (or quello che), not 'lo che', and costi both times.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 46 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es/costar>. Replaced by native-mx-01's approval of candidate row 46 (returned 2026-12-15), per Joe's rule.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3257,12 +3271,14 @@ ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es
 - **meaning:** Whatever happens; come what may.
 - **example:** Qualunque cosa succeda, ti chiamo stasera.
   — *Whatever happens, I'll call you tonight.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/qualunque/ (headword: qualunque) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/qualunque/ (headword: qualunque) ✓ verified
 - **trap when producing Italian:** 'Passi quel che passi' is not Italian, because passare doesn't mean 'to happen'. Use qualunque cosa succeda, or accada.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 48 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3332,12 +3348,14 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** It suits you perfectly; it fits as though made for you.
 - **example:** Quel vestito ti sta a pennello.
   — *That dress looks perfect on you.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/pennello/ (headword: pennello) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/pennello/ (headword: pennello) ✓ verified
 - **trap when producing Italian:** Stare a pennello, with a. Italian also has ti sta dipinto addosso for a perfect fit, so the painted image exists on both sides; a pennello is the everyday form.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 76 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3347,10 +3365,12 @@ SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was w
 - **meaning:** An important or powerful person.
 - **example:** Suo zio è un pezzo grosso del governo.
   — *His uncle is a big shot in the government.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/pezzo/ (headword: pezzo) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/pezzo/ (headword: pezzo) ✓ verified
 - **trap when producing Italian:** Pezzo is a piece, not a fish (that's pesce), and grosso, not 'gordo'.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 77 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3375,10 +3395,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To work extremely hard for something.
 - **example:** Abbiamo sudato sette camicie per finire il trasloco in un giorno.
   — *We sweated buckets to finish the move in a day.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/camicia/ (headword: camicia) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/camicia/ (headword: camicia) ✓ verified
 - **trap when producing Italian:** 'Sudare la goccia grassa' is not Italian: Italian counts shirts, sudare sette camicie.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 103 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3388,12 +3410,14 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** To know something intimately.
 - **example:** Conosce il quartiere come le sue tasche.
   — *She knows the neighbourhood like the back of her hand.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/tasca/ (headword: tasca) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/tasca/ (headword: tasca) ✓ verified
 - **trap when producing Italian:** Italian knows its pockets: come le proprie tasche, or come le mie tasche. Not the palm.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 104 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es/palma>. Replaced by native-mx-01's approval of candidate row 104 (returned 2026-12-15), per Joe's rule.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3403,7 +3427,7 @@ ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es
 - **meaning:** To start the day badly and stay out of sorts.
 - **example:** Oggi mi sono alzato col piede sbagliato: mi si è bruciato il caffè e ho perso l'autobus.
   — *I got up on the wrong side of the bed today: I burnt the coffee and missed the bus.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Alzarsi col piede sbagliato) ✓ verified
 - **trap when producing Italian:** Italian usually says the wrong foot, col piede sbagliato; col piede sinistro is also heard. Either way, the bad start is the foot, as in Spanish.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 105 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/. Example uses camión (bus), the Mexican word.
@@ -3411,6 +3435,8 @@ ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es
 SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification.
 
 ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es/pie>. Replaced by native-mx-01's approval of candidate row 105 (returned 2026-12-15), per Joe's rule.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3420,12 +3446,14 @@ ES SOURCE REPLACED 2026-12-30: jf did not find the phrase at <https://dle.rae.es
 - **meaning:** To have nerve or courage.
 - **example:** Ci vuole fegato per licenziarsi senza un altro lavoro.
   — *It takes guts to quit without another job lined up.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/fegato/ (headword: fegato) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/fegato/ (headword: fegato) ✓ verified
 - **trap when producing Italian:** Italian courage is in the liver: avere fegato, no article. 'Avere le branchie' is just fish anatomy.
 - **notes:** Drafted by Claude 2026-12-16 from candidate row 106 (CANDIDATES-ES/IT as sent 2026-11-28). ES expression and meaning approved by native-mx-01 in the candidate pass returned 2026-12-15; IT by native-it-03, returned 2026-12-02. Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft, for Joe to confirm by his own research. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns in reviewers/returns/.
 
 SELF-AUDIT 2026-12-16: a 'language X doesn't have this' claim in the traps was wrong or overstated; corrected before verification.
+
+APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed by Joe alongside the citation list, no changes requested.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
