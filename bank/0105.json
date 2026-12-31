@@ -3,23 +3,23 @@
   "type": "idiom",
   "cue": "How do you tell someone to get lost?",
   "es": {
-    "text": "Mandar al quinto pino",
-    "literal": "to send to the fifth pine tree",
-    "meaning": "To send someone packing; to tell them to get lost.",
-    "example": "Se puso pesado y lo mandé al quinto pino.",
-    "exampleTranslation": "He got annoying so I told him to get lost.",
+    "text": "Ve a ver si ya puso la marrana",
+    "literal": "go and see if the sow has laid yet",
+    "meaning": "Go away and stop bothering me; get lost.",
+    "example": "Deja de molestar y ve a ver si ya puso la marrana.",
+    "exampleTranslation": "Stop pestering me and go and get lost.",
     "register": "colloquial",
     "formality": "neutral",
     "regions": [
-      "es"
+      "mx"
     ],
-    "regionNote": "Strongly Peninsular. Mexico prefers 'mandar a volar' or 'mandar por un tubo'.",
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer in place of 'Mandar al quinto pino'.",
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/pino",
-        "headword": "pino",
-        "verifiedOn": "2026-12-05",
+        "authority": "Native reviewer",
+        "headword": "Ve a ver si ya puso la marrana",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
         "verifiedBy": "jf"
       }
     ]
@@ -47,14 +47,14 @@
     ]
   },
   "bridge": {
-    "note": "Both languages banish the nuisance to a vague far-off place, and decline to name it. Spanish sends them to the FIFTH PINE — a specific tree in no particular forest, the fifth of nothing. Italian sends them to THAT VILLAGE — everyone knows which, nobody will say. A precise absurdity versus a knowing vagueness, and both are polite stand-ins for something much ruder.",
+    "note": "Both send the nuisance away to somewhere unspecified. The Italian sends them to that village, quel paese, which everyone knows and nobody names: a polite stand-in for something much ruder. The Mexican form sends them on an errand that can never end, to check whether the sow has laid yet, which a sow never will. It's playful, often said to children; the Italian has more bite.",
     "tags": [
-      "shared_metaphor",
-      "register_differs"
+      "register_differs",
+      "interference_risk"
     ],
     "interference": {
-      "es_to_it": "Pines mean nothing here; Italian names a coy destination: a quel paese. Both are euphemisms for a cruder send-off.",
-      "it_to_es": "'Mandar a ese pueblo' is not the Spanish idiom, and the Italian is Peninsular-flavoured anyway — in Mexico, mandar a volar."
+      "es_to_it": "The Italian is usually a verb you do to someone: l'ho mandato a quel paese. As a command: va' a quel paese.",
+      "it_to_es": "The Mexican form is a command: ve a ver si ya puso la marrana. It's teasing, gentler than the Italian."
     }
   },
   "pin": null,
@@ -69,11 +69,11 @@
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "draft",
-    "esReviewer": null,
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-12-02",
-    "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Both are the polite face of something vulgar — a register entry about euphemism. ES side is very Peninsular; flagged for MX re-pairing. | 2026-07-24: further review instructions stripped from shipping fields (es.regionNote) — the earlier sweep caught 'reviewer to confirm' but missed other phrasings ('Reviewer to advise', 'Reviewer should pick'). Factual content kept. EDITORIAL FLAG (social): shipping text touches vulgar register. Accurate and stays in the bank — it is the substance of the warning. Whether it appears verbatim in public-facing carousel copy is an editorial call, decided per post."
+    "notes": "ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Both are the polite face of something vulgar — a register entry about euphemism. ES side is very Peninsular; flagged for MX re-pairing. | 2026-07-24: further review instructions stripped from shipping fields (es.regionNote) — the earlier sweep caught 'reviewer to confirm' but missed other phrasings ('Reviewer to advise', 'Reviewer should pick'). Factual content kept. EDITORIAL FLAG (social): shipping text touches vulgar register. Accurate and stays in the bank — it is the substance of the warning. Whether it appears verbatim in public-facing carousel copy is an editorial call, decided per post.\n\nREDRAFTED 2026-12-30: the Spanish reviewer held 'Mandar al quinto pino' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ve a ver si ya puso la marrana'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed."
   },
   "createdOn": "2026-07-21",
   "retiredReason": null

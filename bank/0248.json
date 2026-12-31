@@ -3,26 +3,23 @@
   "type": "idiom",
   "cue": "How do you say someone is bursting with excitement?",
   "es": {
-    "text": "No caber en sí",
-    "literal": "not to fit inside oneself",
-    "meaning": "To be so full of an emotion — usually joy or pride — that you cannot contain it.",
-    "example": "No cabía en sí de orgullo cuando su hija subió al escenario.",
-    "exampleTranslation": "He was bursting with pride when his daughter walked on stage.",
+    "text": "No caber de alegría",
+    "literal": "not to fit for joy",
+    "meaning": "To be bursting with joy or excitement.",
+    "example": "Cuando supo que iba a ser abuela, no cabía de alegría.",
+    "exampleTranslation": "When she found out she was going to be a grandmother, she was bursting with joy.",
     "register": "standard",
     "formality": "ok_in_exam",
     "regions": [
-      "mx",
-      "es",
-      "ar",
-      "co"
+      "mx"
     ],
-    "regionNote": null,
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer in place of 'No caber en sí'.",
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/caber",
-        "headword": "caber",
-        "verifiedOn": "2026-12-05",
+        "authority": "Native reviewer",
+        "headword": "No caber de alegría",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
         "verifiedBy": "jf"
       }
     ]
@@ -50,14 +47,13 @@
     ]
   },
   "bridge": {
-    "note": "Both languages put the same picture on the page — a person too full of feeling for the body holding them — and then choose different containers. Italian names the skin, an outer wall the feeling is pressing against. Spanish names nothing at all: you simply do not fit inside yourself, the container left unspecified and therefore total. And there is a live wire underneath, because Spanish DOES have a skin version of this phrase, and it means something else entirely. The Italian reviewer reports this mainly from books and films, rarely said in person.",
+    "note": "Both picture a person too full of feeling for the body holding them. Italian names the container: you can no longer stay in your own skin, nella pelle. The Spanish just says you don't fit, and names the feeling instead: de alegría, or de orgullo for pride. The Italian often carries impatience, the can't-wait feeling before something good; the Spanish is joy that has already arrived. The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
     "tags": [
-      "false_friend",
       "interference_risk"
     ],
     "interference": {
-      "es_to_it": "Spanish supplies no skin to carry over, so the whole Italian phrase has to be learned as a unit — and note it stays in the negative: non stare PIÙ nella pelle, with più. Dropping it produces something that reads as a plain statement about location rather than the idiom.",
-      "it_to_es": "This is the dangerous direction. Translating the skin literally gives 'no caber en el pellejo' — which is real Spanish and means being OVERWEIGHT, not being excited. An Italian speaker describing a thrilled friend would be calling them fat. The Spanish idiom drops the skin entirely: no caber EN SÍ, usually with de + the emotion (de gozo, de contento, de orgullo)."
+      "es_to_it": "Italian names the skin: non stare più nella pelle, with più.",
+      "it_to_es": "The Spanish names the feeling: no caber de alegría, or no caber de orgullo."
     }
   },
   "pin": null,
@@ -72,10 +68,10 @@
   "difficulty": 3,
   "review": {
     "status": "needs_review",
-    "esReviewer": null,
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-12-02",
-    "notes": "ANSWERED (reviewer 2026-12-02): \"yes, 'più' is necessary\". Drafted by Claude 2026-08-01, batch 1. SOURCES NOT HUMAN-VERIFIED; both URLs constructed from the standard headword pattern rather than opened — check both. The false-friend claim is the reason this entry exists and it came from real research earlier in the session: 'no caber en el pellejo' is attested (Collins among others) with the meaning of being overweight, e.g. 'esta camisa no te queda bien, no cabes en el pellejo'. FOR THE SPANISH REVIEWER: (1) Is that overweight sense live in MX, or is it Peninsular? If it is not current in Mexico the trap weakens considerably and the entry may not be worth banking. (2) Does 'no caber en sí' need the de + emotion tail to sound complete, or does it stand bare? FOR THE ITALIAN REVIEWER: is the 'più' obligatory? I have written the interference note as though it is. EXAMPLES ARE ORIGINAL."
+    "notes": "ANSWERED (reviewer 2026-12-02): \"yes, 'più' is necessary\". Drafted by Claude 2026-08-01, batch 1. SOURCES NOT HUMAN-VERIFIED; both URLs constructed from the standard headword pattern rather than opened — check both. The false-friend claim is the reason this entry exists and it came from real research earlier in the session: 'no caber en el pellejo' is attested (Collins among others) with the meaning of being overweight, e.g. 'esta camisa no te queda bien, no cabes en el pellejo'. FOR THE SPANISH REVIEWER: (1) Is that overweight sense live in MX, or is it Peninsular? If it is not current in Mexico the trap weakens considerably and the entry may not be worth banking. (2) Does 'no caber en sí' need the de + emotion tail to sound complete, or does it stand bare? FOR THE ITALIAN REVIEWER: is the 'più' obligatory? I have written the interference note as though it is. EXAMPLES ARE ORIGINAL.\n\nREDRAFTED 2026-12-30: the Spanish reviewer held 'No caber en sí' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'No caber de alegría'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

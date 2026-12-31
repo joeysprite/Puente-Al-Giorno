@@ -641,8 +641,10 @@ ATTESTED 2026-12-16: native-mx-01 marked the expression natural in the 2026-12-1
   — *When she heard she'd got in, she was over the moon.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/cielo_(Sinonimi-e-Contrari)/ (headword: cielo) ✓ verified
-- **trap when producing Italian:** Italian goes AL settimo cielo, not NEL. The Spanish 'en el' maps naturally onto 'nel' and that is the error: the Italian is fixed with a, giving al. You are AT the seventh sky, not IN it — as though it were a destination reached rather than a place occupied.
+- **trap when producing Italian:** Italian climbs to the seventh sky: essere al settimo cielo, with al.
 - **notes:** Drafted by Claude 2026-08-01, batch 1 of the Top-picks drafting run. SOURCES NOT HUMAN-VERIFIED — both URLs appeared in search results and were read from the returned snippet, not opened by a person; verifiedOn/verifiedBy null on both sides. RAE's Diccionario del estudiante carries this under `cielo` as a colloquial locution meaning an extremely pleasant place or situation. Treccani's `cielo` entry lists 'essere al settimo cielo' under sense 3, the Ptolemaic/Dantean celestial spheres. FOR THE ITALIAN REVIEWER: is 'nel settimo cielo' ever heard, or is 'al' genuinely the only form? The whole bridge rests on that being fixed. FOR THE SPANISH REVIEWER: RAE marks it coloq. — does that match your ear in MX, or is it more neutral there than the dictionary suggests? Register is currently set colloquial/neutral on ES against standard/ok_in_exam on IT, and that asymmetry is doing work in the second interference note. EXAMPLES ARE ORIGINAL, not taken from either dictionary.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Estar en el séptimo cielo' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Estar en los cuernos de la luna'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -680,8 +682,10 @@ ATTESTED 2026-12-16: native-mx-01 marked the expression natural in the 2026-12-1
   — *She can't sit still — she leaves for Japan tomorrow.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/pelle/ (headword: pelle) ✓ verified
-- **trap when producing Italian:** Spanish supplies no skin to carry over, so the whole Italian phrase has to be learned as a unit — and note it stays in the negative: non stare PIÙ nella pelle, with più. Dropping it produces something that reads as a plain statement about location rather than the idiom.
+- **trap when producing Italian:** Italian names the skin: non stare più nella pelle, with più.
 - **notes:** ANSWERED (reviewer 2026-12-02): "yes, 'più' is necessary". Drafted by Claude 2026-08-01, batch 1. SOURCES NOT HUMAN-VERIFIED; both URLs constructed from the standard headword pattern rather than opened — check both. The false-friend claim is the reason this entry exists and it came from real research earlier in the session: 'no caber en el pellejo' is attested (Collins among others) with the meaning of being overweight, e.g. 'esta camisa no te queda bien, no cabes en el pellejo'. FOR THE SPANISH REVIEWER: (1) Is that overweight sense live in MX, or is it Peninsular? If it is not current in Mexico the trap weakens considerably and the entry may not be worth banking. (2) Does 'no caber en sí' need the de + emotion tail to sound complete, or does it stand bare? FOR THE ITALIAN REVIEWER: is the 'più' obligatory? I have written the interference note as though it is. EXAMPLES ARE ORIGINAL.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'No caber en sí' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'No caber de alegría'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -732,8 +736,10 @@ ATTESTED 2026-12-16: native-mx-01 marked the expression natural in the 2026-12-1
   — *The new lad is sharp — he learned the whole department in a fortnight.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/gamba/ (headword: gamba) ✓ verified
-- **trap when producing Italian:** Do not look for the tool. 'Essere un'ascia' means nothing in Italian. And note the widening: in gamba praises the person, not the skill, so it does not want 'in gamba con i numeri' the way Spanish wants 'un hacha con los números' — for a specific talent Italian says 'è bravo con i numeri' or 'è un mago dei numeri'.
+- **trap when producing Italian:** Essere in gamba needs no subject: è in gamba already says she's capable.
 - **notes:** ANSWERED (reviewer 2026-12-02): "'Sta in gamba' never heard". Drop the farewell sense and the interference note built on it. Drafted by Claude 2026-08-01, batch 2 (CANDIDATES.md Top picks 18). SOURCES NOT HUMAN-VERIFIED — standard headword URLs, not opened. RAE should carry 'ser un hacha' under `hacha`; Treccani should carry 'in gamba' under `gamba`. SCOPE MISMATCH IS DELIBERATE AND IS THE ENTRY'S POINT, but it is also the entry's weakness: ser un hacha is domain-bound, essere in gamba is person-general, so they are not clean equivalents. If the reviewers judge the gap too wide to call a pairing, the alternates logged in CANDIDATES.md are 'ser un crack' and 'estar espabilado' for the general-competence sense. ES REVIEWER: (1) is 'ser un hacha' current in MX or does it read dated next to 'ser un crack'/'ser una fiera'? A WordReference thread flagged it as traditional. (2) regions set to mx+es only, pending your call. IT REVIEWER: is the farewell use 'sta' in gamba' still live, or generational? It carries the second interference note.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Ser un hacha' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ser una bala en algo'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -916,8 +922,10 @@ ATTESTED 2026-12-16: native-mx-01 marked the expression natural in the 2026-12-1
   — *You have to tread carefully with him — he takes everything the wrong way.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/uovo/ (headword: uovo) ✓ verified
-- **trap when producing Italian:** Do not use it about slowness. 'Cammina sulle uova' says he is being delicate, not that he is dawdling — for a crawling driver Italian says 'va a passo d'uomo' or 'va piano come una lumaca'.
+- **trap when producing Italian:** Italian walks on eggs: camminare sulle uova.
 - **notes:** ANSWERED (reviewer 2026-12-02): "no, only the meaning you put before". No slowness sense; the meaning stands. Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 4). CAME IN AS 'near twin, eggs both sides' AND MAY NOT BE A PAIR AT ALL — this is the entry most likely in this batch to be dissolved rather than approved. The audit flagged ES=slowness / IT=caution; I have drafted it as a genuine divergence, on the 0028 (frittata) model where near-identical imagery hides a real split. BUT: if the reviewers say the two senses barely overlap, this is not a pairing, it is two expressions that happen to share an image, and it belongs in Risk or dissolved entirely. ES REVIEWER, THIS IS THE DECIDING QUESTION: in MX, does 'andar pisando huevos' mean slow, careful, or both, and which comes first to your ear? I have listed both senses in es.meaning on the assumption of both; if it is slowness only, the entry has no bridge. IT REVIEWER: can 'camminare sulle uova' ever mean slowly? SOURCES NOT HUMAN-VERIFIED and RAE may file this under `huevo` sub-senses or not at all — check.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Andar pisando huevos' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Andar de puntitas'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -929,8 +937,10 @@ ATTESTED 2026-12-16: native-mx-01 marked the expression natural in the 2026-12-1
   — *Your grandmother is an absolute sweetheart — she's never said no to anyone.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/pane/ (headword: pane) ✓ verified
-- **trap when producing Italian:** Both work in Italian, and they are not the same sentence: 'è un pezzo di pane' says he IS the bread, 'è buono come il pane' says he is LIKE it. A Spanish speaker who only knows the metaphor will not recognise the simile when it arrives.
+- **trap when producing Italian:** Italian keeps it a piece: essere un pezzo di pane.
 - **notes:** Drafted by Claude 2026-08-01, batch 6. RESOLVES A COLLISION FLAGGED BY REGISTRY.md: 'ser un pedazo de pan' was mapped to TWO Italian partners — 'essere un pezzo di pane' (CANDIDATES.md Risk 5) and 'buono come il pane' (Freebies 5). This entry takes pezzo di pane as the anchor because pezzo/pedazo are the same word and the same figure, and folds 'buono come il pane' into the bridge as the Italian-only simile variant rather than banking it separately. That closes both rows with one entry. If the multiple-pairings policy is ever switched on, 'buono come il pane' could be split out as its own entry against the same Spanish side. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. IT REVIEWER: are the metaphor and simile forms genuinely both current, and does either dominate? The bridge and both interference notes rest on both being live.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Ser un pedazo de pan' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ser un pan de Dios'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1015,10 +1025,12 @@ ES SOURCE REPLACED 2026-12-16: Cervantes <https://cvc.cervantes.es/lengua/refran
   — *He got the position and he's been over the moon for a week.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/pasqua/ (headword: pasqua) ✓ verified
-- **trap when producing Italian:** Do not pluralise: it is come una Pasqua, singular, and Italian also wants the adjective — contento come una Pasqua, not bare 'come una Pasqua'. More importantly, do not assume the word covers what the Spanish one covers: Italian Pasqua is Easter only, so 'auguri di Pasqua' in December is a mistake.
+- **trap when producing Italian:** Italian happiness is an Easter: essere contento come una Pasqua.
 - **notes:** Drafted by Claude 2026-08-01 on Joe's request for Christmas/Lent/Easter material. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. PAIRING IS DICTIONARY-BACKED: PONS lists 'estar como unas pascuas' and 'essere contento come una Pasqua' against each other directly, which is stronger evidence than most freebie rows had. ON THE REVIEWER QUESTION: Joe suggested seasonal entries would not need native sign-off because the holidays are common knowledge. The DATES are; these expressions are not, and this entry is the argument — the Pascua/Pasqua scope difference (ES covers Christmas too, IT does not) is a live false friend that no calendar tells you about, and the singular/plural split is a naturalness question only a native can settle. events:easter is set with requiresEvent:false so it stays in year-round rotation, which is also a judgement someone should check. ES REVIEWER: (1) is this live in MX or does it read Peninsular? Most attestations I found are from Spain, and regions is set pan-regional on assumption — trim it if wrong. (2) Is 'más contento que unas pascuas' the more common form than 'estar como unas pascuas'? Both are attested; I chose the shorter. IT REVIEWER: is 'contento come una Pasqua' current, or does it read old-fashioned? SCHEMA NOTE: drafted first with both season:'spring' and events:easter; the validator rejects that combination because the event window already places the entry. Season removed, event kept.
 
 ITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-12-05 that currency-only objections ship with a note in the bridge (same rule as the other 26). Signed on that basis.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Estar como unas pascuas' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Estar por las nubes'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -1287,8 +1299,10 @@ CLEANED 2026-12-30 (Joe: nothing vulgar in rotation): published bridge/trap text
   — *They put a new battery in and now the car flies.*
 - **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Native reviewer → — (headword: Andare come un treno) ✓ verified
-- **trap when producing Italian:** 'Andare come un tiro' is not Italian — the comparison is fixed on the train. Note also that the Italian carries a second life Spanish does not: said of a person, va come un treno can be admiring in a physical, sometimes coarse way, so it is not a neutral compliment about someone's efficiency.
+- **trap when producing Italian:** Italian goes like a train: andare come un treno.
 - **notes:** ATTESTATION GIVEN (reviewer 2026-12-02): "used not only for transportation, also for people" — 'andare come un treno' is real and current, and the use extends beyond vehicles. No dictionary lemmatises it; this answer is the source. Recorded against native-it-03 with jf noting receipt. IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Andare come un treno' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-26 from a @learnandloveitalian basic-vs-idiom carousel — TIER A on the Italian side, not on the Spanish or the bridge. SOURCES NOT HUMAN-VERIFIED and the IT citation is Reverso (corpus, not dictionary) — check whether Treccani or De Mauro carries 'andare come un treno' under `treno`, and replace if so. THE TWO SECONDARY SENSES ARE THE RISK AND BOTH ARE MINE: I claim (a) Italian 'va come un treno' said of a person can be a coarse physical compliment, and (b) Spanish 'estar como un tren' means attractive, not fast. If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split. BOTH REVIEWERS: please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at all — the entry may need a different ES anchor for a Mexican audience.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Ir como un tiro' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ir como un rayo'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2150,10 +2164,12 @@ ITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-1
 - **meaning:** To tell someone to get lost.
 - **example:** Si è messo a insistere e l'ho mandato a quel paese.
   — *He kept pushing so I told him where to go.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** draft
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/paese/ (headword: paese) ✓ verified
-- **trap when producing Italian:** Pines mean nothing here; Italian names a coy destination: a quel paese. Both are euphemisms for a cruder send-off.
+- **trap when producing Italian:** The Italian is usually a verb you do to someone: l'ho mandato a quel paese. As a command: va' a quel paese.
 - **notes:** ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Both are the polite face of something vulgar — a register entry about euphemism. ES side is very Peninsular; flagged for MX re-pairing. | 2026-07-24: further review instructions stripped from shipping fields (es.regionNote) — the earlier sweep caught 'reviewer to confirm' but missed other phrasings ('Reviewer to advise', 'Reviewer should pick'). Factual content kept. EDITORIAL FLAG (social): shipping text touches vulgar register. Accurate and stays in the bank — it is the substance of the warning. Whether it appears verbatim in public-facing carousel copy is an editorial call, decided per post.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Mandar al quinto pino' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ve a ver si ya puso la marrana'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2850,8 +2866,10 @@ jf 2026-12-05: not found on the De Mauro 'effetti' page. Next to try: Treccani '
   — *He asked about the divorce in front of everyone — he went straight for the sore spot.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/piaga/ (headword: piaga) ✓ verified
-- **trap when producing Italian:** Almost nothing to trip on. Watch only the noun: Italian piaga against Spanish llaga — both from Latin plaga, but Spanish turned the initial pl- into ll-, a regular sound change that shows up across the vocabulary (pluvia/lluvia, plenus/lleno). Learning it here makes several other words predictable.
+- **trap when producing Italian:** Italian uses mettere and piaga: mettere il dito nella piaga.
 - **notes:** Drafted by Claude 2026-08-01, batch 6 (CANDIDATES.md Freebies 19). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THIS IS A DIFFERENT KIND OF ENTRY AND JOE SHOULD DECIDE WHETHER THE BANK WANTS IT: there is no learner error here. The freebie audit found no form trap, and the bridge instead teaches shared ancestry (John 20) plus a regular pl-/ll- sound correspondence. That makes it a confidence-and-pattern entry rather than a trap entry, in the same family as 0244. Legitimate, arguably valuable — the sound change genuinely predicts other vocabulary — but it should be counted against whatever cap exists on non-trap entries rather than passed off as a normal one. Tagged cognate_pair + shared_metaphor, both EASY tags, so it counts toward the 33% easy-only ceiling. THE MX VARIANT 'poner el dedo en la llaga' is attested and may be the more common form there — ES REVIEWER, if so the es.text should probably change.
+
+REDRAFTED 2026-12-30: the Spanish reviewer held 'Meter el dedo en la llaga' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Poner el dedo en la llaga'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

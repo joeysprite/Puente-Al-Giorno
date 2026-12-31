@@ -3,26 +3,23 @@
   "type": "idiom",
   "cue": "How do you say someone is absolutely delighted?",
   "es": {
-    "text": "Estar como unas pascuas",
-    "literal": "to be like some Easters",
-    "meaning": "To be thoroughly cheerful and pleased.",
-    "example": "Le dieron la plaza y lleva toda la semana como unas pascuas.",
-    "exampleTranslation": "He got the position and he's been walking on air all week.",
+    "text": "Estar por las nubes",
+    "literal": "to be up in the clouds",
+    "meaning": "To be thoroughly happy and pleased.",
+    "example": "Sacó buena calificación y toda la semana ha estado por las nubes.",
+    "exampleTranslation": "She got a good grade and she's been over the moon all week.",
     "register": "colloquial",
     "formality": "neutral",
     "regions": [
-      "mx",
-      "es",
-      "ar",
-      "co"
+      "mx"
     ],
-    "regionNote": "Reviewer to confirm currency outside Spain — most attestations found are Peninsular.",
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer in place of 'Estar como unas pascuas'.",
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/pascua",
-        "headword": "pascua",
-        "verifiedOn": "2026-12-05",
+        "authority": "Native reviewer",
+        "headword": "Estar por las nubes",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
         "verifiedBy": "jf"
       }
     ]
@@ -50,14 +47,13 @@
     ]
   },
   "bridge": {
-    "note": "Both languages measure happiness in Easters, and then count them differently. Italian holds up one — contento come UNA Pasqua. Spanish uses a plural that refers to no particular number of anything — como UNAS pascuas — and the plural is not optional. Behind that sits a bigger difference the phrase quietly depends on: Italian Pasqua means Easter and nothing else, while Spanish Pascua covers Christmas as well, so the Spanish word is naming a season of feasting in general rather than one Sunday in spring. The Italian reviewer reports that only grandparents use this.",
+    "note": "Italian measures happiness in a feast day, contento come una Pasqua, happy as an Easter. The Mexican form sends you up into the clouds, por las nubes. Careful with the Spanish: prices can be por las nubes too, which means sky-high, not happy. The Italian reviewer reports that only grandparents still say this.",
     "tags": [
-      "false_friend",
       "interference_risk"
     ],
     "interference": {
-      "es_to_it": "Do not pluralise: it is come una Pasqua, singular, and Italian also wants the adjective — contento come una Pasqua, not bare 'come una Pasqua'. More importantly, do not assume the word covers what the Spanish one covers: Italian Pasqua is Easter only, so 'auguri di Pasqua' in December is a mistake.",
-      "it_to_es": "Spanish needs the plural — como unas pascuas — and can drop the adjective entirely. And Spanish Pascua is wider than Italian Pasqua: 'felices Pascuas' is commonly a Christmas greeting, so the word alone does not tell you which feast is meant."
+      "es_to_it": "Italian happiness is an Easter: essere contento come una Pasqua.",
+      "it_to_es": "Por las nubes is happy when it's a person, and sky-high when it's prices: los precios están por las nubes."
     }
   },
   "pin": null,
@@ -79,10 +75,10 @@
   "difficulty": 3,
   "review": {
     "status": "needs_review",
-    "esReviewer": null,
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-12-02",
-    "notes": "Drafted by Claude 2026-08-01 on Joe's request for Christmas/Lent/Easter material. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. PAIRING IS DICTIONARY-BACKED: PONS lists 'estar como unas pascuas' and 'essere contento come una Pasqua' against each other directly, which is stronger evidence than most freebie rows had. ON THE REVIEWER QUESTION: Joe suggested seasonal entries would not need native sign-off because the holidays are common knowledge. The DATES are; these expressions are not, and this entry is the argument — the Pascua/Pasqua scope difference (ES covers Christmas too, IT does not) is a live false friend that no calendar tells you about, and the singular/plural split is a naturalness question only a native can settle. events:easter is set with requiresEvent:false so it stays in year-round rotation, which is also a judgement someone should check. ES REVIEWER: (1) is this live in MX or does it read Peninsular? Most attestations I found are from Spain, and regions is set pan-regional on assumption — trim it if wrong. (2) Is 'más contento que unas pascuas' the more common form than 'estar como unas pascuas'? Both are attested; I chose the shorter. IT REVIEWER: is 'contento come una Pasqua' current, or does it read old-fashioned? SCHEMA NOTE: drafted first with both season:'spring' and events:easter; the validator rejects that combination because the event window already places the entry. Season removed, event kept.\n\nITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-12-05 that currency-only objections ship with a note in the bridge (same rule as the other 26). Signed on that basis."
+    "notes": "Drafted by Claude 2026-08-01 on Joe's request for Christmas/Lent/Easter material. SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. PAIRING IS DICTIONARY-BACKED: PONS lists 'estar como unas pascuas' and 'essere contento come una Pasqua' against each other directly, which is stronger evidence than most freebie rows had. ON THE REVIEWER QUESTION: Joe suggested seasonal entries would not need native sign-off because the holidays are common knowledge. The DATES are; these expressions are not, and this entry is the argument — the Pascua/Pasqua scope difference (ES covers Christmas too, IT does not) is a live false friend that no calendar tells you about, and the singular/plural split is a naturalness question only a native can settle. events:easter is set with requiresEvent:false so it stays in year-round rotation, which is also a judgement someone should check. ES REVIEWER: (1) is this live in MX or does it read Peninsular? Most attestations I found are from Spain, and regions is set pan-regional on assumption — trim it if wrong. (2) Is 'más contento que unas pascuas' the more common form than 'estar como unas pascuas'? Both are attested; I chose the shorter. IT REVIEWER: is 'contento come una Pasqua' current, or does it read old-fashioned? SCHEMA NOTE: drafted first with both season:'spring' and events:easter; the validator rejects that combination because the event window already places the entry. Season removed, event kept.\n\nITALIAN REVIEWER 2026-12-02: real, not in current everyday use. Joe ruled 2026-12-05 that currency-only objections ship with a note in the bridge (same rule as the other 26). Signed on that basis.\n\nREDRAFTED 2026-12-30: the Spanish reviewer held 'Estar como unas pascuas' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Estar por las nubes'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null

@@ -3,26 +3,23 @@
   "type": "idiom",
   "cue": "How do you say something moves at a hell of a pace?",
   "es": {
-    "text": "Ir como un tiro",
-    "literal": "to go like a shot",
-    "meaning": "To move or run extremely fast; to work flawlessly and at speed.",
-    "example": "Le cambiaron la batería y ahora el coche va como un tiro.",
+    "text": "Ir como un rayo",
+    "literal": "to go like a lightning bolt",
+    "meaning": "To move or run extremely fast.",
+    "example": "Le cambiaron la batería y ahora el coche va como un rayo.",
     "exampleTranslation": "They put a new battery in and now the car flies.",
     "register": "colloquial",
     "formality": "neutral",
     "regions": [
-      "mx",
-      "es",
-      "ar",
-      "co"
+      "mx"
     ],
-    "regionNote": null,
+    "regionNote": "The Mexican form, supplied by the Spanish reviewer in place of 'Ir como un tiro'.",
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/tiro",
-        "headword": "tiro",
-        "verifiedOn": "2026-12-05",
+        "authority": "Native reviewer",
+        "headword": "Ir como un rayo",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
         "verifiedBy": "jf"
       }
     ]
@@ -50,14 +47,14 @@
     ]
   },
   "bridge": {
-    "note": "Both languages pick something fast and compare you to it, and the choice dates them differently. Spanish reaches for a gunshot — un tiro, instant, over before you hear it, an image available in any century. Italian reaches for a train, which is fast only by the standards of the century that invented it, and which is not really about top speed at all: a train is fast because it does not stop. The Spanish measures the burst; the Italian measures the not-slowing-down.",
+    "note": "Both pick something fast and compare you to it. The Mexican form reaches for lightning, un rayo, there and gone in a flash. Italian reaches for a train, un treno, which is fast because it doesn't stop. Italian also uses it for a person doing brilliantly: va come un treno, she's unstoppable.",
     "tags": [
       "shared_metaphor",
       "interference_risk"
     ],
     "interference": {
-      "es_to_it": "'Andare come un tiro' is not Italian — the comparison is fixed on the train. Note also that the Italian carries a second life Spanish does not: said of a person, va come un treno can be admiring in a physical, sometimes coarse way, so it is not a neutral compliment about someone's efficiency.",
-      "it_to_es": "Spanish will not use the train — 'ir como un tren' exists in Spain but means something else again, describing someone as strikingly attractive rather than fast. For speed Spanish fires a shot, and for a person's efficiency it would reach elsewhere entirely."
+      "es_to_it": "Italian goes like a train: andare come un treno.",
+      "it_to_es": "The Mexican form goes like lightning: ir como un rayo."
     }
   },
   "pin": null,
@@ -72,10 +69,10 @@
   "difficulty": 2,
   "review": {
     "status": "needs_review",
-    "esReviewer": null,
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": "2026-12-02",
-    "notes": "ATTESTATION GIVEN (reviewer 2026-12-02): \"used not only for transportation, also for people\" — 'andare come un treno' is real and current, and the use extends beyond vehicles. No dictionary lemmatises it; this answer is the source. Recorded against native-it-03 with jf noting receipt. IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Andare come un treno' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-26 from a @learnandloveitalian basic-vs-idiom carousel — TIER A on the Italian side, not on the Spanish or the bridge. SOURCES NOT HUMAN-VERIFIED and the IT citation is Reverso (corpus, not dictionary) — check whether Treccani or De Mauro carries 'andare come un treno' under `treno`, and replace if so. THE TWO SECONDARY SENSES ARE THE RISK AND BOTH ARE MINE: I claim (a) Italian 'va come un treno' said of a person can be a coarse physical compliment, and (b) Spanish 'estar como un tren' means attractive, not fast. If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split. BOTH REVIEWERS: please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at all — the entry may need a different ES anchor for a Mexican audience."
+    "notes": "ATTESTATION GIVEN (reviewer 2026-12-02): \"used not only for transportation, also for people\" — 'andare come un treno' is real and current, and the use extends beyond vehicles. No dictionary lemmatises it; this answer is the source. Recorded against native-it-03 with jf noting receipt. IT REVIEWER: THIS ENTRY HAS NO DICTIONARY SOURCE and none of RAE, Treccani, De Mauro or Cervantes lemmatises it, so your answer IS the source. Please say explicitly whether 'Andare come un treno' is real and current in your variety, and where it is used — the entry cannot ship on anything else. Drafted by Claude 2026-08-26 from a @learnandloveitalian basic-vs-idiom carousel — TIER A on the Italian side, not on the Spanish or the bridge. SOURCES NOT HUMAN-VERIFIED and the IT citation is Reverso (corpus, not dictionary) — check whether Treccani or De Mauro carries 'andare come un treno' under `treno`, and replace if so. THE TWO SECONDARY SENSES ARE THE RISK AND BOTH ARE MINE: I claim (a) Italian 'va come un treno' said of a person can be a coarse physical compliment, and (b) Spanish 'estar como un tren' means attractive, not fast. If (b) is right it is a genuine false friend and the entry should probably be rebuilt around it rather than around speed — 'como un tren' meaning attractive in Spanish while 'come un treno' means fast in Italian is a sharper trap than the tiro/treno imagery split. BOTH REVIEWERS: please confirm or correct, and if (b) holds, flag whether the ES form is 'estar como un tren' (Peninsular) and whether it is current in MX at all — the entry may need a different ES anchor for a Mexican audience.\n\nREDRAFTED 2026-12-30: the Spanish reviewer held 'Ir como un tiro' (REVIEW-ES return, 2026-12-15) and typed the Mexican form 'Ir como un rayo'. Spanish replaced with it and cited as their attestation; Italian side unchanged (signed). Bridge and traps rewritten by Claude; older absence claims removed."
   },
   "createdOn": "2026-08-26",
   "retiredReason": null
