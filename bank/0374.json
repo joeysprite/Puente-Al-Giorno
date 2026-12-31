@@ -1,0 +1,82 @@
+{
+  "id": "0374",
+  "type": "idiom",
+  "cue": "How do you say you're waiting anxiously for news?",
+  "es": {
+    "text": "Estar en ascuas",
+    "literal": "to be on embers",
+    "meaning": "To be on tenterhooks, waiting anxiously.",
+    "example": "Estoy en ascuas esperando los resultados.",
+    "exampleTranslation": "I'm on tenterhooks waiting for the results.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/ascua",
+        "headword": "ascua",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Stare sulle spine",
+    "literal": "to be on thorns",
+    "meaning": "To be on tenterhooks, waiting anxiously.",
+    "example": "Sto sulle spine aspettando i risultati.",
+    "exampleTranslation": "I'm on tenterhooks waiting for the results.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/spina/",
+        "headword": "spina",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Waiting anxiously is uncomfortable to sit on, and each language picks what hurts. Spanish sits on hot embers, ascuas. Italian sits on thorns, spine. Same restless discomfort, fire versus plant. Spanish uses estar en; Italian uses stare su.",
+    "tags": [
+      "interference_risk",
+      "preposition_differs"
+    ],
+    "interference": {
+      "es_to_it": "Italian sits on thorns, with su: stare sulle spine.",
+      "it_to_es": "Spanish sits on embers, with en: estar en ascuas."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "anxiety",
+    "waiting"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 118 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

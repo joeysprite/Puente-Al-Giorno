@@ -1,0 +1,81 @@
+{
+  "id": "0367",
+  "type": "idiom",
+  "cue": "How do you say someone got it completely wrong?",
+  "es": {
+    "text": "Confundir la gimnasia con la magnesia",
+    "literal": "to confuse gymnastics with magnesia",
+    "meaning": "To get completely mixed up; to confuse two unrelated things.",
+    "example": "Le pedí el informe y me trajo el presupuesto: confunde la gimnasia con la magnesia.",
+    "exampleTranslation": "I asked for the report and he brought the budget: he's got the wrong end of the stick.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/gimnasia",
+        "headword": "gimnasia",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Prendere fischi per fiaschi",
+    "literal": "to take whistles for flasks",
+    "meaning": "To get completely mixed up; to misunderstand.",
+    "example": "Gli ho chiesto il rapporto e mi ha portato il budget: ha preso fischi per fiaschi.",
+    "exampleTranslation": "I asked for the report and he brought the budget: he's got the wrong end of the stick.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/fiasco/",
+        "headword": "fiasco",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both confusions are jokes about sound. Spanish mixes up two words that rhyme, gimnasia and magnesia. Italian mixes up two that differ by one letter, fischi (whistles) and fiaschi (flasks). The point in both is that the two things only sound alike. The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian confuses whistles with flasks: prendere fischi per fiaschi.",
+      "it_to_es": "Spanish confuses gymnastics with magnesia: confundir la gimnasia con la magnesia."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "confusion",
+    "wordplay"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 101 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

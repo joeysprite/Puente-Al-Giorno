@@ -1,0 +1,82 @@
+{
+  "id": "0372",
+  "type": "idiom",
+  "cue": "How do you say someone was fooled with a fake?",
+  "es": {
+    "text": "Dar gato por liebre",
+    "literal": "to give cat for hare",
+    "meaning": "To cheat someone by passing off something inferior as the real thing.",
+    "example": "Me vendieron un reloj 'de marca' en el mercado: me dieron gato por liebre.",
+    "exampleTranslation": "They sold me a 'designer' watch at the market: I was ripped off.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/liebre",
+        "headword": "liebre",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Prendere lucciole per lanterne",
+    "literal": "to take fireflies for lanterns",
+    "meaning": "To be fooled; to mistake one thing for something quite different.",
+    "example": "Ho comprato un orologio 'di marca' al mercato: ho preso lucciole per lanterne.",
+    "exampleTranslation": "I bought a 'designer' watch at the market: I was taken in.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/lucciola/",
+        "headword": "lucciola",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both are about mistaking something small and cheap for something better, told from opposite sides. In Spanish the cheat is the one acting: someone gives you cat instead of hare. In Italian the victim is the one acting: you take fireflies for lanterns, through your own mistake. Spanish blames the seller; Italian blames your eyes.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "The Italian is about your own mistake: prendere lucciole per lanterne. To say someone cheated you, use fregare or imbrogliare.",
+      "it_to_es": "The Spanish needs a cheat: dar gato por liebre. To say you simply got confused, use confundir."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "deception",
+    "animals",
+    "shopping"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

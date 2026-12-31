@@ -1,0 +1,81 @@
+{
+  "id": "0365",
+  "type": "proverb",
+  "cue": "How do you say a child takes after a parent?",
+  "es": {
+    "text": "De tal palo, tal astilla",
+    "literal": "from such a stick, such a splinter",
+    "meaning": "A child turns out like the parent.",
+    "example": "Su padre también era músico; de tal palo, tal astilla.",
+    "exampleTranslation": "His father was a musician too: like father, like son.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "De tal palo, tal astilla",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Tale madre, tale figlia",
+    "literal": "such a mother, such a daughter",
+    "meaning": "A child turns out like the parent.",
+    "example": "Anche sua madre dipingeva: tale madre, tale figlia.",
+    "exampleTranslation": "Her mother painted too: like mother, like daughter.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Tale madre, tale figlia",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Spanish uses wood; Italian uses family. The Spanish splinter comes off the stick it was cut from, and because the proverb never names a person it fits any parent and any child. The Italian names them, so it changes with them: tale madre, tale figlia, or tale padre, tale figlio.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "The Italian changes with who you mean: tale padre, tale figlio or tale madre, tale figlia.",
+      "it_to_es": "The Spanish never changes: de tal palo, tal astilla works for mothers, fathers, sons and daughters alike."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "family",
+    "nature"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 94 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

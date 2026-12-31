@@ -1,0 +1,82 @@
+{
+  "id": "0371",
+  "type": "proverb",
+  "cue": "How do you say better late than never?",
+  "es": {
+    "text": "Más vale tarde que nunca",
+    "literal": "more worth late than never",
+    "meaning": "It's better to do something late than not at all.",
+    "example": "Por fin aprendió a manejar a los cuarenta: más vale tarde que nunca.",
+    "exampleTranslation": "She finally learned to drive at forty: better late than never.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Más vale tarde que nunca",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Meglio tardi che mai",
+    "literal": "better late than never",
+    "meaning": "It's better to do something late than not at all.",
+    "example": "Ha imparato a guidare a quarant'anni: meglio tardi che mai.",
+    "exampleTranslation": "She finally learned to drive at forty: better late than never.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Meglio tardi che mai",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "A twin in meaning, built two ways. Spanish uses its favourite proverb opening, más vale, 'it's worth more'. Italian just says better, meglio, as English does. Spanish has its comparative word, que; Italian uses che.",
+    "tags": [
+      "cognate_pair",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian says meglio, with che: meglio tardi che mai. No verb needed.",
+      "it_to_es": "Spanish opens with más vale: más vale tarde que nunca."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "time",
+    "patience"
+  ],
+  "cefr": "A2",
+  "difficulty": 1,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 113 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

@@ -1,0 +1,82 @@
+{
+  "id": "0378",
+  "type": "idiom",
+  "cue": "How do you say everything went smoothly?",
+  "es": {
+    "text": "Ir sobre ruedas",
+    "literal": "to go on wheels",
+    "meaning": "For things to go smoothly, without a hitch.",
+    "example": "La mudanza fue sobre ruedas.",
+    "exampleTranslation": "The move went off without a hitch.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/rueda",
+        "headword": "rueda",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Andare tutto liscio",
+    "literal": "for everything to go smooth",
+    "meaning": "For things to go smoothly, without a hitch.",
+    "example": "Il trasloco è andato tutto liscio.",
+    "exampleTranslation": "The move went off without a hitch.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/liscio/",
+        "headword": "liscio",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both are about smooth movement, from different angles. Spanish puts the plan on wheels, sobre ruedas, rolling along easily. Italian makes the road itself smooth, liscio, nothing to catch on. Both use the verb of going: ir, andare.",
+    "tags": [
+      "shared_metaphor",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian is smooth: andare tutto liscio, and in the past è andato tutto liscio, with essere.",
+      "it_to_es": "Spanish rolls on wheels: ir sobre ruedas."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "success",
+    "travel"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 129 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

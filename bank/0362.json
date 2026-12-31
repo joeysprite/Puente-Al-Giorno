@@ -1,0 +1,81 @@
+{
+  "id": "0362",
+  "type": "idiom",
+  "cue": "How do you say something drives you up the wall?",
+  "es": {
+    "text": "Sacar de quicio",
+    "literal": "to take off the door-hinge",
+    "meaning": "To exasperate someone; to drive them up the wall.",
+    "example": "Ese ruido constante me saca de quicio.",
+    "exampleTranslation": "That constant noise drives me up the wall.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/quicio",
+        "headword": "quicio",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Far venire il latte alle ginocchia",
+    "literal": "to make the milk come to one's knees",
+    "meaning": "To exasperate someone, usually by being unbearably tedious.",
+    "example": "Quella riunione infinita mi ha fatto venire il latte alle ginocchia.",
+    "exampleTranslation": "That endless meeting drove me up the wall.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/latte/",
+        "headword": "latte",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both describe being pushed past endurance, with two very domestic images. Spanish takes you off your hinge, the quicio being the frame a door swings on, so you no longer close properly. Italian makes the milk come down to your knees. Spanish exasperation is usually about irritation; the Italian leans toward tedium, being bored to distraction.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian exasperation by tedium is far venire il latte alle ginocchia; for plain irritation, use far impazzire or dare sui nervi.",
+      "it_to_es": "Spanish takes you off the hinge: sacar de quicio. Me saca de quicio means it drives me mad."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "anger",
+    "home"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 20 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. MX reviewer, candidate row 20: dar lata is not the same intensity; drafted with sacar de quicio only."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

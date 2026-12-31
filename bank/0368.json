@@ -1,0 +1,81 @@
+{
+  "id": "0368",
+  "type": "idiom",
+  "cue": "How do you say you're broke?",
+  "es": {
+    "text": "Estar en números rojos",
+    "literal": "to be in red numbers",
+    "meaning": "To be broke or overdrawn.",
+    "example": "Después de las fiestas estoy en números rojos.",
+    "exampleTranslation": "After the holidays I'm in the red.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/n%C3%BAmero",
+        "headword": "número",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Essere al verde",
+    "literal": "to be at the green",
+    "meaning": "To be broke; to have no money left.",
+    "example": "Dopo le feste sono al verde.",
+    "exampleTranslation": "After the holidays I'm broke.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/verde/",
+        "headword": "verde",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "The same empty wallet in opposite colours. Spanish is in the red, números rojos, the bank-statement colour English uses too. Italian is at the green, al verde. Spanish red is about a negative balance; Italian green just means nothing left.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian is broke in green: essere al verde. Italian also says in rosso for an overdrawn account, but for being broke the everyday phrase is essere al verde.",
+      "it_to_es": "Spanish is broke in red: estar en números rojos. For simply having no cash, Mexico also says no tener ni un peso."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "money",
+    "colours"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 107 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

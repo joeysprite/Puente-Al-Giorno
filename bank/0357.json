@@ -62,7 +62,7 @@
     ]
   },
   "bridge": {
-    "note": "Same treasure, two verbs, and the verb is the difference. Spanish says whoever has a friend has a treasure: the value is in keeping. Italian says whoever finds a friend finds a treasure: the luck is in the finding. Both descend from the same biblical line, the faithful friend as a treasure in the Book of Sirach, and each language held on to a different half of it.",
+    "note": "Same treasure, two verbs, and the verb is the difference. Spanish says whoever has a friend has a treasure: the value is in keeping. Italian says whoever finds a friend finds a treasure: the luck is in the finding. Both descend from the same biblical line, the faithful friend as a treasure in the Book of Sirach, and each language held on to a different half of it. The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
     "tags": [
       "interference_risk"
     ],
@@ -81,8 +81,8 @@
   "review": {
     "status": "needs_review",
     "esReviewer": null,
-    "itReviewer": null,
+    "itReviewer": "native-it-03",
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged the ES side as 'quien encuentra un amigo'; I drafted 'quien tiene un amigo, tiene un tesoro' as the more common Spanish form, and the bridge rests on that tener/trovare split. ES REVIEWER: confirm which form is usual in your variety. Sirach 6:14 attribution is common lore; the bridge does not quote it."
+    "notes": "Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged the ES side as 'quien encuentra un amigo'; I drafted 'quien tiene un amigo, tiene un tesoro' as the more common Spanish form, and the bridge rests on that tener/trovare split. ES REVIEWER: confirm which form is usual in your variety. Sirach 6:14 attribution is common lore; the bridge does not quote it.\n\nSIGNED IT 2026-12-30: Italian matches candidate row 11. ES NOT signed: native-mx-01 approved 'quien encuentra un amigo, encuentra un tesoro'; this draft uses 'quien tiene...'. Joe to choose: switch to the approved 'encuentra' form (then sign) or send 'tiene' for review."
   }
 }

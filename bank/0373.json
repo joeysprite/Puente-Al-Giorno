@@ -1,0 +1,82 @@
+{
+  "id": "0373",
+  "type": "idiom",
+  "cue": "How do you say food is delicious?",
+  "es": {
+    "text": "Chuparse los dedos",
+    "literal": "to lick one's fingers",
+    "meaning": "To find food so delicious you can't get enough.",
+    "example": "La salsa de la abuela está para chuparse los dedos.",
+    "exampleTranslation": "Grandma's sauce is finger-licking good.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/dedo",
+        "headword": "dedo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Leccarsi i baffi",
+    "literal": "to lick one's whiskers",
+    "meaning": "To find food so delicious you can't get enough.",
+    "example": "Il sugo della nonna è da leccarsi i baffi.",
+    "exampleTranslation": "Grandma's sauce is finger-licking good.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/baffo/",
+        "headword": "baffo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both lick something after a good meal. Spanish licks its fingers, as English does. Italian licks its moustache, baffi, as a cat does its whiskers. Both work the same way in a sentence: está para chuparse los dedos, è da leccarsi i baffi.",
+    "tags": [
+      "shared_metaphor",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian licks the moustache: da leccarsi i baffi, with da.",
+      "it_to_es": "Spanish licks the fingers: para chuparse los dedos, with para."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "food",
+    "body"
+  ],
+  "cefr": "A2",
+  "difficulty": 1,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 116 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

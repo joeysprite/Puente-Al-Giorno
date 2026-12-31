@@ -1,0 +1,83 @@
+{
+  "id": "0376",
+  "type": "proverb",
+  "cue": "How do you say to put a brave face on a bad situation?",
+  "es": {
+    "text": "Al mal tiempo, buena cara",
+    "literal": "to bad weather, good face",
+    "meaning": "Put a brave face on a bad situation.",
+    "example": "Se canceló el viaje, pero al mal tiempo, buena cara.",
+    "exampleTranslation": "The trip got cancelled, but you have to make the best of it.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Al mal tiempo, buena cara",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Fare buon viso a cattivo gioco",
+    "literal": "to make a good face to a bad game",
+    "meaning": "Put a brave face on a bad situation.",
+    "example": "Hanno annullato il viaggio, ma bisogna fare buon viso a cattivo gioco.",
+    "exampleTranslation": "The trip got cancelled, but you have to make the best of it.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Fare buon viso a cattivo gioco",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both answer bad luck with a good face. Spanish meets bad weather, mal tiempo, the thing nobody can change. Italian meets a bad game, cattivo gioco, a hand you've been dealt. Spanish is a short motto without a verb; Italian needs one, fare.",
+    "tags": [
+      "shared_metaphor",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "The Italian needs fare at the start: fare buon viso a cattivo gioco.",
+      "it_to_es": "The Spanish is a motto with no verb: al mal tiempo, buena cara."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "attitude",
+    "weather",
+    "games"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 122 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 122: 'FARE buon viso a cattivo gioco' (with fare)."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

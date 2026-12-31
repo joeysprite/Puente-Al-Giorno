@@ -1,0 +1,82 @@
+{
+  "id": "0377",
+  "type": "idiom",
+  "cue": "How do you say you're making good progress?",
+  "es": {
+    "text": "Ir por buen camino",
+    "literal": "to go along a good road",
+    "meaning": "To be heading the right way; to be making good progress.",
+    "example": "Con este plan vas por buen camino.",
+    "exampleTranslation": "With this plan you're on the right track.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/camino",
+        "headword": "camino",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Essere sulla buona strada",
+    "literal": "to be on the good road",
+    "meaning": "To be heading the right way; to be making good progress.",
+    "example": "Con questo piano sei sulla buona strada.",
+    "exampleTranslation": "With this plan you're on the right track.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/strada/",
+        "headword": "strada",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "The same road, walked two ways. Spanish is moving along it, ir por buen camino. Italian is standing on it, essere sulla buona strada. Spanish uses camino (path); Italian uses strada (road).",
+    "tags": [
+      "shared_metaphor",
+      "preposition_differs"
+    ],
+    "interference": {
+      "es_to_it": "Italian stands on the road: essere sulla buona strada, with su.",
+      "it_to_es": "Spanish moves along the path: ir por buen camino, with por and no article."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "progress",
+    "travel"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 128 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

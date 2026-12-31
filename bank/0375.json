@@ -1,0 +1,81 @@
+{
+  "id": "0375",
+  "type": "idiom",
+  "cue": "How do you say someone is a coward?",
+  "es": {
+    "text": "Ser un gallina",
+    "literal": "to be a hen",
+    "meaning": "To be a coward.",
+    "example": "No seas gallina y súbete a la montaña rusa.",
+    "exampleTranslation": "Don't be a chicken: get on the roller coaster.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/gallina",
+        "headword": "gallina",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Essere un coniglio",
+    "literal": "to be a rabbit",
+    "meaning": "To be a coward.",
+    "example": "Non fare il coniglio, sali sulle montagne russe.",
+    "exampleTranslation": "Don't be a chicken: get on the roller coaster.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/coniglio/",
+        "headword": "coniglio",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Two easily frightened animals. Spanish calls the coward a hen, like the English chicken, and the word stays feminine even for a man: es un gallina. Italian calls the coward a rabbit, coniglio, always ready to bolt.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian cowards are rabbits: essere un coniglio, or non fare il coniglio. The Italian hen points elsewhere: un cervello di gallina is a scatterbrain.",
+      "it_to_es": "Spanish cowards are hens: ser un gallina, with un even for a man."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "courage",
+    "animals"
+  ],
+  "cefr": "A2",
+  "difficulty": 1,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 119 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

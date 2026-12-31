@@ -1,0 +1,81 @@
+{
+  "id": "0361",
+  "type": "idiom",
+  "cue": "How do you say let's go for a short walk?",
+  "es": {
+    "text": "Dar una vuelta",
+    "literal": "to give a turn",
+    "meaning": "To go for a short stroll or a quick spin, with no particular destination.",
+    "example": "Después de cenar vamos a dar una vuelta por la plaza.",
+    "exampleTranslation": "After dinner we're going for a stroll around the square.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/vuelta",
+        "headword": "vuelta",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Fare due passi",
+    "literal": "to do two steps",
+    "meaning": "To go for a short stroll, with no particular destination.",
+    "example": "Dopo cena facciamo due passi in piazza.",
+    "exampleTranslation": "After dinner let's take a stroll in the square.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/passo1/",
+        "headword": "passo",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both shrink a walk down to something small. Spanish gives it a single turn, una vuelta, as though you were going round the block and coming back. Italian counts just two steps, due passi, which nobody takes literally. Spanish dar una vuelta also works for a drive or a quick look round a shop; Italian fare un giro covers those.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "'Dare una volta' means nothing here: say fare due passi, or fare un giro for a drive or a look round.",
+      "it_to_es": "'Hacer dos pasos' isn't the idiom: Spanish takes a turn, dar una vuelta."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "leisure",
+    "walking"
+  ],
+  "cefr": "A2",
+  "difficulty": 1,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 16 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

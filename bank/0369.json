@@ -1,0 +1,82 @@
+{
+  "id": "0369",
+  "type": "idiom",
+  "cue": "How do you say something was done in no time?",
+  "es": {
+    "text": "En un dos por tres",
+    "literal": "in a two times three",
+    "meaning": "In no time at all.",
+    "example": "Arregló la llave del baño en un dos por tres.",
+    "exampleTranslation": "He fixed the bathroom tap in no time.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/dos",
+        "headword": "dos",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "In quattro e quattr'otto",
+    "literal": "in four and four eight",
+    "meaning": "In no time at all.",
+    "example": "Ha aggiustato il rubinetto in quattro e quattr'otto.",
+    "exampleTranslation": "He fixed the bathroom tap in no time.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/quattro/",
+        "headword": "quattro",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both measure speed in arithmetic so easy it's done before you notice. Spanish multiplies, two times three. Italian adds, four and four is eight. The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian adds: in quattro e quattr'otto, with the apostrophe.",
+      "it_to_es": "Spanish multiplies: en un dos por tres, with un. Without the un, cada dos por tres means 'every five minutes', which is a different expression."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "speed",
+    "numbers",
+    "time"
+  ],
+  "cefr": "B2",
+  "difficulty": 3,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 108 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

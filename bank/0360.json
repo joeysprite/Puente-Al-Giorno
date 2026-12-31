@@ -1,0 +1,82 @@
+{
+  "id": "0360",
+  "type": "proverb",
+  "cue": "How do you say while there's life there's hope?",
+  "es": {
+    "text": "Mientras hay vida, hay esperanza",
+    "literal": "while there is life, there is hope",
+    "meaning": "Never give up entirely while there is still a chance.",
+    "example": "El médico no da garantías, pero mientras hay vida, hay esperanza.",
+    "exampleTranslation": "The doctor won't promise anything, but while there's life there's hope.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Mientras hay vida, hay esperanza",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "it": {
+    "text": "Finché c'è vita, c'è speranza",
+    "literal": "as long as there is life, there is hope",
+    "meaning": "Never give up entirely while there is still a chance.",
+    "example": "Il medico non promette niente, ma finché c'è vita, c'è speranza.",
+    "exampleTranslation": "The doctor won't promise anything, but while there's life there's hope.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Native reviewer",
+        "headword": "Finché c'è vita, c'è speranza",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
+      }
+    ]
+  },
+  "bridge": {
+    "note": "A word-for-word twin with one grammar lesson inside it. Spanish uses hay twice, the impersonal 'there is'. Italian needs c'è, which agrees: c'è for one thing, ci sono for several. And the time word differs: Spanish mientras (while), Italian finché (as long as). The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
+    "tags": [
+      "cognate_pair",
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Use c'è, not 'ha': 'finché ha vita' is wrong. And finché, not 'mentre', in the fixed form.",
+      "it_to_es": "Spanish hay never changes for number, unlike Italian c'è and ci sono."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "hope",
+    "life"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 10 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

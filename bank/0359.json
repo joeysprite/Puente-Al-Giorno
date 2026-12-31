@@ -1,0 +1,81 @@
+{
+  "id": "0359",
+  "type": "idiom",
+  "cue": "How do you say you're feeling really down?",
+  "es": {
+    "text": "Tener la moral por los suelos",
+    "literal": "to have one's morale on the floor",
+    "meaning": "To be thoroughly demoralised; to feel very low.",
+    "example": "Después del examen tenía la moral por los suelos.",
+    "exampleTranslation": "After the exam my spirits were at rock bottom.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/moral",
+        "headword": "moral",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Essere giù di morale",
+    "literal": "to be down in morale",
+    "meaning": "To be thoroughly demoralised; to feel very low.",
+    "example": "Dopo l'esame ero giù di morale.",
+    "exampleTranslation": "After the exam I was really down.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/giu/",
+        "headword": "giù",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Both languages drop their spirits downward, but only Spanish lets them hit the floor: la moral por los suelos, morale lying on the ground. Italian simply says you are down, giù, and in daily speech the morale often disappears and you just say sono giù. Note the gender switch: Spanish moral is feminine, Italian morale is masculine.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Il morale is masculine in Italian, and the everyday phrase is essere giù (di morale), or just sono giù.",
+      "it_to_es": "La moral is feminine in Spanish, and it lands on the floor: por los suelos."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "emotion",
+    "mood"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 2 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 2: 'avere il morale a terra' is heard mainly in books and on Netflix; 'sono giù' is the natural form. Drafted with essere giù di morale accordingly."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}

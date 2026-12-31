@@ -1,0 +1,82 @@
+{
+  "id": "0363",
+  "type": "idiom",
+  "cue": "How do you say someone takes the blame for others?",
+  "es": {
+    "text": "Pagar el pato",
+    "literal": "to pay the duck",
+    "meaning": "To take the blame or punishment for something others did.",
+    "example": "Todos llegaron tarde, pero el que pagó el pato fue el más nuevo.",
+    "exampleTranslation": "They were all late, but the new guy took the fall.",
+    "register": "colloquial",
+    "formality": "neutral",
+    "regions": [
+      "mx",
+      "es",
+      "ar",
+      "co"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "RAE (DLE)",
+        "url": "https://dle.rae.es/pato",
+        "headword": "pato",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "it": {
+    "text": "Fare da capro espiatorio",
+    "literal": "to act as the scapegoat",
+    "meaning": "To take the blame or punishment for something others did.",
+    "example": "Erano tutti in ritardo, ma ha fatto da capro espiatorio il più nuovo.",
+    "exampleTranslation": "They were all late, but the new guy took the fall.",
+    "register": "standard",
+    "formality": "ok_in_exam",
+    "regions": [
+      "it"
+    ],
+    "regionNote": null,
+    "sources": [
+      {
+        "authority": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/capro/",
+        "headword": "capro",
+        "verifiedOn": null,
+        "verifiedBy": null
+      }
+    ]
+  },
+  "bridge": {
+    "note": "Someone has to carry the blame, and each language hands it to a different animal. Spanish makes you pay the duck, pagar el pato. Italian makes you the goat, the capro espiatorio, the same scapegoat as English. Spanish turns it into something you do, pay; Italian makes it a role you fill, fare da.",
+    "tags": [
+      "interference_risk"
+    ],
+    "interference": {
+      "es_to_it": "Italian blame goes to the goat: fare da capro espiatorio, with da.",
+      "it_to_es": "Spanish blame goes to the duck: pagar el pato. Chivo expiatorio also exists in Spanish, in more formal contexts."
+    }
+  },
+  "pin": null,
+  "pinWindow": null,
+  "season": null,
+  "events": [],
+  "themes": [
+    "blame",
+    "animals",
+    "justice"
+  ],
+  "cefr": "B1",
+  "difficulty": 2,
+  "review": {
+    "status": "needs_review",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": null,
+    "notes": "Drafted by Claude 2026-12-30 from candidate row 30 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns."
+  },
+  "createdOn": "2026-12-30",
+  "retiredReason": null
+}
