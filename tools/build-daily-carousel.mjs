@@ -289,10 +289,11 @@ const TRAPS_TOP = 330, TRAPS_BOTTOM = 972;
 const TRAPS_LABEL = 52, TRAPS_GAP = 62;
 
 /* A direction may be null — "a human checked and there is no trap this way".
- * A null direction is left off the slide rather than printed; if both are
- * null the traps panel is dropped and the carousel runs to three panels. */
-const ES2IT = E.bridge.interference.es_to_it, IT2ES = E.bridge.interference.it_to_es;
-const HAS_TRAPS = Boolean(ES2IT || IT2ES);
+ * Every carousel keeps four panels (Joe, 2026-12-31): a null direction is said
+ * out loud as a clean crossing, never printed as "null" and never dropped. */
+const CLEAN = "No trap this way: it crosses cleanly.";
+const ES2IT = E.bridge.interference.es_to_it || CLEAN, IT2ES = E.bridge.interference.it_to_es || CLEAN;
+const HAS_TRAPS = true;
 
 function trapsFit(a, b){
   for (let z = 37; z >= 24; z -= 1) {

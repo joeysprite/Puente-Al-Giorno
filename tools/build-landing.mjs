@@ -93,8 +93,8 @@ function card(e, { open = false, dayOffset = 0, hook = false } = {}) {
     </summary>
     <div class="body">
       <p class="bridge"><span class="bridge-lbl">Bridge</span>${esc(e.bridge.note)}</p>
-      ${e.bridge.interference.es_to_it ? `<p class="trap"><span class="dir">es → it</span> ${esc(e.bridge.interference.es_to_it)}</p>` : ""}
-      ${e.bridge.interference.it_to_es ? `<p class="trap"><span class="dir">it → es</span> ${esc(e.bridge.interference.it_to_es)}</p>` : ""}
+      <p class="trap"><span class="dir">es → it</span> ${esc(e.bridge.interference.es_to_it || "No trap this way: it crosses cleanly.")}</p>
+      <p class="trap"><span class="dir">it → es</span> ${esc(e.bridge.interference.it_to_es || "No trap this way: it crosses cleanly.")}</p>
       ${combinedEx}
     </div>
   </details>`;
