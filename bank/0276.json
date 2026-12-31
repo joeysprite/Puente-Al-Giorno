@@ -22,17 +22,17 @@
         "authority": "RAE (DLE)",
         "url": "https://dle.rae.es/coraz%C3%B3n",
         "headword": "corazón",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "verifiedOn": "2026-12-31",
+        "verifiedBy": "jf"
       }
     ]
   },
   "it": {
-    "text": "Avere il cuore in mano",
-    "literal": "to have one's heart in one's hand",
-    "meaning": "To be openly generous and warm-hearted; to hold nothing back.",
-    "example": "Ha il cuore in mano: se gli chiedi aiuto, arriva prima che tu finisca la frase.",
-    "exampleTranslation": "He'd give you the shirt off his back — ask him for help and he's there before you finish the sentence.",
+    "text": "Parlare col cuore in mano",
+    "literal": "to speak with the heart in one's hand",
+    "meaning": "To speak with complete frankness and sincerity.",
+    "example": "Te lo dico col cuore in mano: quel lavoro ti sta facendo male.",
+    "exampleTranslation": "I'm telling you honestly — that job is doing you harm.",
     "register": "standard",
     "formality": "ok_in_exam",
     "regions": [
@@ -44,20 +44,20 @@
         "authority": "Treccani",
         "url": "https://www.treccani.it/vocabolario/cuore/",
         "headword": "cuore",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "verifiedOn": "2026-12-31",
+        "verifiedBy": "jf"
       }
     ]
   },
   "bridge": {
-    "note": "The same gesture — your heart held out where everyone can see it — and each language reads a different virtue in it. Spanish sees honesty: nothing hidden, so what you are told is the truth. Italian mostly sees generosity: nothing withheld, so what you have is yours to take. Both are about holding nothing back; they disagree about what is being held back, information or kindness.",
+    "note": "The same gesture, and this time the same reading. Both languages hold the heart out where it can be seen, so nothing is hidden and what you hear is the truth. The one difference is about people rather than speech: Italian can also say someone 'ha il cuore in mano' to mean they are generous, a sense Spanish doesn't share.",
     "tags": [
-      "false_friend",
+      "shared_metaphor",
       "interference_risk"
     ],
     "interference": {
-      "es_to_it": "It can work, but read the room. 'Col cuore in mano' most often describes generosity, so Italians may hear warmth before candour. It can carry sincerity too ('aveva il cuore in mano quando ha confessato'), but when the point is a hard truth, 'a cuore aperto' or 'con franchezza' leaves no doubt. Note also the contraction: con + il = col cuore in mano.",
-      "it_to_es": "Spanish will not hear generosity here. 'Tiene el corazón en la mano' describes someone being straight with you, not someone open-handed — for that Spanish says 'tener un corazón de oro' or 'ser muy dado'."
+      "es_to_it": "Speaking crosses cleanly: 'te lo dico col cuore in mano' works as is. Note the contraction, con + il = col. Careful when describing a person, though: 'ha il cuore in mano' usually means they are generous, not that they are frank.",
+      "it_to_es": "Don't use 'tiene el corazón en la mano' to praise someone's generosity. In Spanish it means they are straight with you; for generosity Spanish says 'tener un corazón de oro'."
     }
   },
   "pin": null,
@@ -66,17 +66,16 @@
   "events": [],
   "themes": [
     "honesty",
-    "generosity",
     "body"
   ],
   "cefr": "B2",
   "difficulty": 3,
   "review": {
-    "status": "needs_review",
-    "esReviewer": "native-mx-01",
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "REWORK (reviewer 2026-12-02): \"I always used PARLARE CON IL CUORE IN MANO - to speak in a honest way\". My meaning was generosity; the real sense is frankness, and the bridge rested on the generosity reading. The ES/IT split I drafted (ES=frankness, IT=generosity) is inverted. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 1, which already flagged 'nuance check'). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THE DIVERGENCE IS THE ENTRY AND IT IS UNVERIFIED. I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary. BOTH REVIEWERS: does your side carry the other's sense at all? If Italian 'col cuore in mano' can introduce a frank statement, or Spanish 'con el corazón en la mano' can describe a generous person, the divergence is softer than drafted and the false_friend tag is wrong. NOTE THE ASYMMETRIC CITATION FORMS: es.text is the speaking phrase (hablar con...), it.text is the having phrase (avere il cuore in mano), because that is how each language most naturally uses it. If reviewers prefer symmetric forms, use 'parlare col cuore in mano' — but confirm it is idiomatic first, since it may be a construction I built rather than one Italians say. 2026-12-31 jf: es_to_it softened; online check found Italian also allows a sincerity reading (Reverso), generosity remains the main sense."
+    "status": "approved",
+    "esReviewer": "jf",
+    "itReviewer": "jf",
+    "reviewedOn": "2026-12-31",
+    "notes": "REWORK (reviewer 2026-12-02): \"I always used PARLARE CON IL CUORE IN MANO - to speak in a honest way\". My meaning was generosity; the real sense is frankness, and the bridge rested on the generosity reading. The ES/IT split I drafted (ES=frankness, IT=generosity) is inverted. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 1, which already flagged 'nuance check'). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THE DIVERGENCE IS THE ENTRY AND IT IS UNVERIFIED. I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary. BOTH REVIEWERS: does your side carry the other's sense at all? If Italian 'col cuore in mano' can introduce a frank statement, or Spanish 'con el corazón en la mano' can describe a generous person, the divergence is softer than drafted and the false_friend tag is wrong. NOTE THE ASYMMETRIC CITATION FORMS: es.text is the speaking phrase (hablar con...), it.text is the having phrase (avere il cuore in mano), because that is how each language most naturally uses it. If reviewers prefer symmetric forms, use 'parlare col cuore in mano' — but confirm it is idiomatic first, since it may be a construction I built rather than one Italians say. 2026-12-31 jf: es_to_it softened; online check found Italian also allows a sincerity reading (Reverso), generosity remains the main sense. | 2026-12-31: REWORKED per the Italian reviewer's 2026-12-02 note: Italian side is now 'parlare col cuore in mano' (frankness), matching Spanish; the generosity sense of 'avere il cuore in mano' moved to the traps; false_friend tag dropped. Online check: RAE lists 'con el corazón en la mano: con toda franqueza y sinceridad'; elon.io lists 'parlare col cuore in mano: speak openly and sincerely'; PONS/Reverso give generosity for 'avere il cuore in mano'. APPROVED BY JOE AS FOUNDER, NOT BY THE NATIVE REVIEWERS (native-mx-01 had signed the earlier Spanish side; esReviewer now jf because the card changed)."
   },
   "createdOn": "2026-08-01",
   "retiredReason": null
