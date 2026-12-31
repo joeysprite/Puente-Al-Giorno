@@ -3641,10 +3641,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** Never give up entirely while there is still a chance.
 - **example:** El médico no da garantías, pero mientras hay vida, hay esperanza.
   — *The doctor won't promise anything, but while there's life there's hope.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Mientras hay vida, hay esperanza) ✓ verified
 - **trap when producing Spanish:** Spanish hay never changes for number, unlike Italian c'è and ci sono.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 10 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 10 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3706,10 +3706,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** A child turns out like the parent.
 - **example:** Su padre también era músico; de tal palo, tal astilla.
   — *His father was a musician too: like father, like son.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: De tal palo, tal astilla) ✓ verified
 - **trap when producing Spanish:** The Spanish never changes: de tal palo, tal astilla works for mothers, fathers, sons and daughters alike.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 94 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 94 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3771,10 +3771,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** It's better to do something late than not at all.
 - **example:** Por fin aprendió a manejar a los cuarenta: más vale tarde que nunca.
   — *She finally learned to drive at forty: better late than never.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Más vale tarde que nunca) ✓ verified
 - **trap when producing Spanish:** Spanish opens with más vale: más vale tarde que nunca.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 113 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 113 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3836,10 +3836,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** Put a brave face on a bad situation.
 - **example:** Se canceló el viaje, pero al mal tiempo, buena cara.
   — *The trip got cancelled, but you have to make the best of it.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Al mal tiempo, buena cara) ✓ verified
 - **trap when producing Spanish:** The Spanish is a motto with no verb: al mal tiempo, buena cara.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 122 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 122: 'FARE buon viso a cattivo gioco' (with fare).
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 122 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 122: 'FARE buon viso a cattivo gioco' (with fare). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

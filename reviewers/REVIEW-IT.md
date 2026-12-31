@@ -3581,10 +3581,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** Never give up entirely while there is still a chance.
 - **example:** Il medico non promette niente, ma finché c'è vita, c'è speranza.
   — *The doctor won't promise anything, but while there's life there's hope.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Finché c'è vita, c'è speranza) ✓ verified
 - **trap when producing Italian:** Use c'è, not 'ha': 'finché ha vita' is wrong. And finché, not 'mentre', in the fixed form.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 10 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 10 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3646,10 +3646,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** A child turns out like the parent.
 - **example:** Anche sua madre dipingeva: tale madre, tale figlia.
   — *Her mother painted too: like mother, like daughter.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Tale madre, tale figlia) ✓ verified
 - **trap when producing Italian:** The Italian changes with who you mean: tale padre, tale figlio or tale madre, tale figlia.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 94 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 94 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3724,10 +3724,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** It's better to do something late than not at all.
 - **example:** Ha imparato a guidare a quarant'anni: meglio tardi che mai.
   — *She finally learned to drive at forty: better late than never.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Meglio tardi che mai) ✓ verified
 - **trap when producing Italian:** Italian says meglio, with che: meglio tardi che mai. No verb needed.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 113 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 113 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3789,10 +3789,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** Put a brave face on a bad situation.
 - **example:** Hanno annullato il viaggio, ma bisogna fare buon viso a cattivo gioco.
   — *The trip got cancelled, but you have to make the best of it.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Fare buon viso a cattivo gioco) ✓ verified
 - **trap when producing Italian:** The Italian needs fare at the start: fare buon viso a cattivo gioco.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 122 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 122: 'FARE buon viso a cattivo gioco' (with fare).
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 122 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 122: 'FARE buon viso a cattivo gioco' (with fare). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
