@@ -3568,10 +3568,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be thoroughly demoralised; to feel very low.
 - **example:** Dopo l'esame ero giù di morale.
   — *After the exam I was really down.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/giu/ (headword: giù) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Essere giù di morale) ✓ verified
 - **trap when producing Italian:** Il morale is masculine in Italian, and the everyday phrase is essere giù (di morale), or just sono giù.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 2 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 2: 'avere il morale a terra' is heard mainly in books and on Netflix; 'sono giù' is the natural form. Drafted with essere giù di morale accordingly.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 2 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. IT reviewer, candidate row 2: 'avere il morale a terra' is heard mainly in books and on Netflix; 'sono giù' is the natural form. Drafted with essere giù di morale accordingly. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/giu/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3594,10 +3594,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To go for a short stroll, with no particular destination.
 - **example:** Dopo cena facciamo due passi in piazza.
   — *After dinner let's take a stroll in the square.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/passo1/ (headword: passo) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Fare due passi) ✓ verified
 - **trap when producing Italian:** 'Dare una volta' means nothing here: say fare due passi, or fare un giro for a drive or a look round.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 16 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 16 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/passo1/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3607,10 +3607,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To exasperate someone, usually by being unbearably tedious.
 - **example:** Quella riunione infinita mi ha fatto venire il latte alle ginocchia.
   — *That endless meeting drove me up the wall.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/latte/ (headword: latte) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Far venire il latte alle ginocchia) ✓ verified
 - **trap when producing Italian:** Italian exasperation by tedium is far venire il latte alle ginocchia; for plain irritation, use far impazzire or dare sui nervi.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 20 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. MX reviewer, candidate row 20: dar lata is not the same intensity; drafted with sacar de quicio only.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 20 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. MX reviewer, candidate row 20: dar lata is not the same intensity; drafted with sacar de quicio only. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/latte/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3620,10 +3620,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To take the blame or punishment for something others did.
 - **example:** Erano tutti in ritardo, ma ha fatto da capro espiatorio il più nuovo.
   — *They were all late, but the new guy took the fall.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/capro/ (headword: capro) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Fare da capro espiatorio) ✓ verified
 - **trap when producing Italian:** Italian blame goes to the goat: fare da capro espiatorio, with da.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 30 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 30 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/capro/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3633,10 +3633,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To retire, or give something up for good.
 - **example:** Dopo trent'anni di cucina, ha deciso di attaccare il cappello.
   — *After thirty years in kitchens, she decided to hang up her apron.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/cappello/ (headword: cappello) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Attaccare il cappello) ✓ verified
 - **trap when producing Italian:** Italian hangs up the hat: attaccare il cappello. Attaccare here means to hang, not to attack.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 92 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 92 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/cappello/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3659,10 +3659,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be scatterbrained or forgetful.
 - **example:** Ho chiuso di nuovo le chiavi dentro: ho un cervello di gallina.
   — *I locked my keys in again: I'm such a scatterbrain.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/gallina/ (headword: gallina) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Avere un cervello di gallina) ✓ verified
 - **trap when producing Italian:** Italian uses the hen: un cervello di gallina, with di.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 96 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 96 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/gallina/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3672,10 +3672,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To get completely mixed up; to misunderstand.
 - **example:** Gli ho chiesto il rapporto e mi ha portato il budget: ha preso fischi per fiaschi.
   — *I asked for the report and he brought the budget: he's got the wrong end of the stick.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/fiasco/ (headword: fiasco) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Prendere fischi per fiaschi) ✓ verified
 - **trap when producing Italian:** Italian confuses whistles with flasks: prendere fischi per fiaschi.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 101 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 101 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/fiasco/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3685,10 +3685,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be broke; to have no money left.
 - **example:** Dopo le feste sono al verde.
   — *After the holidays I'm broke.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/verde/ (headword: verde) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Essere al verde) ✓ verified
 - **trap when producing Italian:** Italian is broke in green: essere al verde. Italian also says in rosso for an overdrawn account, but for being broke the everyday phrase is essere al verde.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 107 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 107 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/verde/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3698,10 +3698,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** In no time at all.
 - **example:** Ha aggiustato il rubinetto in quattro e quattr'otto.
   — *He fixed the bathroom tap in no time.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/quattro/ (headword: quattro) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: In quattro e quattr'otto) ✓ verified
 - **trap when producing Italian:** Italian adds: in quattro e quattr'otto, with the apostrophe.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 108 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 108 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/quattro/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3711,10 +3711,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To come at exactly the right moment.
 - **example:** Quei soldi in più sono capitati a fagiolo.
   — *That extra money came at exactly the right time.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/fagiolo/ (headword: fagiolo) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Capitare a fagiolo) ✓ verified
 - **trap when producing Italian:** Italian times it to the bean: capitare a fagiolo. With auxiliary essere: è capitato a fagiolo.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 109 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 109 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/fagiolo/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3737,10 +3737,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be fooled; to mistake one thing for something quite different.
 - **example:** Ho comprato un orologio 'di marca' al mercato: ho preso lucciole per lanterne.
   — *I bought a 'designer' watch at the market: I was taken in.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/lucciola/ (headword: lucciola) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Prendere lucciole per lanterne) ✓ verified
 - **trap when producing Italian:** The Italian is about your own mistake: prendere lucciole per lanterne. To say someone cheated you, use fregare or imbrogliare.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R11) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 114 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R11) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9). 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/lucciola/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3750,10 +3750,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To find food so delicious you can't get enough.
 - **example:** Il sugo della nonna è da leccarsi i baffi.
   — *Grandma's sauce is finger-licking good.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/baffo/ (headword: baffo) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Leccarsi i baffi) ✓ verified
 - **trap when producing Italian:** Italian licks the moustache: da leccarsi i baffi, with da.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 116 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 116 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/baffo/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3763,10 +3763,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be on tenterhooks, waiting anxiously.
 - **example:** Sto sulle spine aspettando i risultati.
   — *I'm on tenterhooks waiting for the results.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/spina/ (headword: spina) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Stare sulle spine) ✓ verified
 - **trap when producing Italian:** Italian sits on thorns, with su: stare sulle spine.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 118 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 118 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/spina/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3776,10 +3776,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be a coward.
 - **example:** Non fare il coniglio, sali sulle montagne russe.
   — *Don't be a chicken: get on the roller coaster.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/coniglio/ (headword: coniglio) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Essere un coniglio) ✓ verified
 - **trap when producing Italian:** Italian cowards are rabbits: essere un coniglio, or non fare il coniglio. The Italian hen points elsewhere: un cervello di gallina is a scatterbrain.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 119 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns.
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 119 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/coniglio/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3802,10 +3802,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** To be heading the right way; to be making good progress.
 - **example:** Con questo piano sei sulla buona strada.
   — *With this plan you're on the right track.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/strada/ (headword: strada) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Essere sulla buona strada) ✓ verified
 - **trap when producing Italian:** Italian stands on the road: essere sulla buona strada, with su.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 128 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R15) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 128 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R15) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9). 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/strada/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3815,10 +3815,10 @@ SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from '
 - **meaning:** For things to go smoothly, without a hitch.
 - **example:** Il trasloco è andato tutto liscio.
   — *The move went off without a hitch.*
-- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/liscio/ (headword: liscio) — NOT YET OPENED BY A HUMAN
+- **register:** colloquial · **exam:** neutral · **regions:** it · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Andare tutto liscio) ✓ verified
 - **trap when producing Italian:** Italian is smooth: andare tutto liscio, and in the past è andato tutto liscio, with essere.
-- **notes:** Drafted by Claude 2026-12-30 from candidate row 129 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R16) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9).
+- **notes:** Drafted by Claude 2026-12-30 from candidate row 129 (CANDIDATES-ES/IT as sent 2026-11-28), batch 2. ES expression and meaning approved by native-mx-01 (returned 2026-12-15); IT by native-it-03 (returned 2026-12-02). Per Joe's ruling 2026-12-16 those approvals are the language sign-offs. Example sentences, bridge and traps are editorial: Claude's draft for Joe to confirm. Dictionary URLs are headword guesses, NOT opened: jf to verify. Native-reviewer sources rest on the archived returns. 2026-12-30: RAE link (R16) did not carry the phrase per jf; ES source replaced with native-mx-01 attestation (rule 9). 2026-12-30: Joe approved on the Italian reviewer's sign-off; IT source is native-it-03's attestation (rule 9). Treccani link not checked (https://www.treccani.it/vocabolario/liscio/). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
