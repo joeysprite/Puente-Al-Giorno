@@ -3539,11 +3539,13 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 - **example:** Mi ha aiutato a traslocare alle sei del mattino. Chi trova un amico trova un tesoro.
   — *He helped me move at six in the morning. A true friend is worth a fortune.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/amico/ (headword: amico) — NOT YET OPENED BY A HUMAN
-- **trap when producing Italian:** A Spanish speaker will say 'chi ha un amico ha un tesoro'. It's understood, but the fixed Italian form finds: chi trova un amico trova un tesoro.
+- **source to verify:** Native reviewer → — (headword: Chi trova un amico trova un tesoro) ✓ verified
+- **trap when producing Italian:** Use chi, not 'quello che' or 'chiunque': chi trova un amico trova un tesoro.
 - **notes:** Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged the ES side as 'quien encuentra un amigo'; I drafted 'quien tiene un amigo, tiene un tesoro' as the more common Spanish form, and the bridge rests on that tener/trovare split. ES REVIEWER: confirm which form is usual in your variety. Sirach 6:14 attribution is common lore; the bridge does not quote it.
 
 SIGNED IT 2026-12-30: Italian matches candidate row 11. ES NOT signed: native-mx-01 approved 'quien encuentra un amigo, encuentra un tesoro'; this draft uses 'quien tiene...'. Joe to choose: switch to the approved 'encuentra' form (then sign) or send 'tiene' for review.
+
+SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from 'tiene' to the approved 'quien encuentra un amigo, encuentra un tesoro' (candidate row 11); bridge and traps rewritten, since the old ones rested on tiene vs trova. Source is now the reviewer's attestation. IT source switched to the reviewer's attestation, as for the batch 2 proverbs.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

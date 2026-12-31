@@ -3592,18 +3592,20 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
-### 0357 — Quien tiene un amigo, tiene un tesoro
+### 0357 — Quien encuentra un amigo, encuentra un tesoro
 
-- **lit.** "whoever has a friend has a treasure"
+- **lit.** "whoever finds a friend finds a treasure"
 - **meaning:** A true friend is worth a fortune.
-- **example:** Me ayudó a mudarme a las seis de la mañana. Quien tiene un amigo, tiene un tesoro.
+- **example:** Me ayudó a mudarme a las seis de la mañana. Quien encuentra un amigo, encuentra un tesoro.
   — *He helped me move at six in the morning. A true friend is worth a fortune.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/amigo (headword: amigo) — NOT YET OPENED BY A HUMAN
-- **trap when producing Spanish:** 'Quien encuentra un amigo, encuentra un tesoro' is a word-for-word calque. It's understood, but the everyday Spanish form has: quien tiene un amigo, tiene un tesoro.
+- **source to verify:** Native reviewer → — (headword: Quien encuentra un amigo, encuentra un tesoro) ✓ verified
+- **trap when producing Spanish:** Use quien, not 'que' or 'el que' at the start: quien encuentra un amigo, encuentra un tesoro.
 - **notes:** Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged the ES side as 'quien encuentra un amigo'; I drafted 'quien tiene un amigo, tiene un tesoro' as the more common Spanish form, and the bridge rests on that tener/trovare split. ES REVIEWER: confirm which form is usual in your variety. Sirach 6:14 attribution is common lore; the bridge does not quote it.
 
 SIGNED IT 2026-12-30: Italian matches candidate row 11. ES NOT signed: native-mx-01 approved 'quien encuentra un amigo, encuentra un tesoro'; this draft uses 'quien tiene...'. Joe to choose: switch to the approved 'encuentra' form (then sign) or send 'tiene' for review.
+
+SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from 'tiene' to the approved 'quien encuentra un amigo, encuentra un tesoro' (candidate row 11); bridge and traps rewritten, since the old ones rested on tiene vs trova. Source is now the reviewer's attestation. IT source switched to the reviewer's attestation, as for the batch 2 proverbs.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

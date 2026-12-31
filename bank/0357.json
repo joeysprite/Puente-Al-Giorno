@@ -15,10 +15,10 @@
   "type": "proverb",
   "cue": "What is a true friend worth?",
   "es": {
-    "text": "Quien tiene un amigo, tiene un tesoro",
-    "literal": "whoever has a friend has a treasure",
+    "text": "Quien encuentra un amigo, encuentra un tesoro",
+    "literal": "whoever finds a friend finds a treasure",
     "meaning": "A true friend is worth a fortune.",
-    "example": "Me ayudó a mudarme a las seis de la mañana. Quien tiene un amigo, tiene un tesoro.",
+    "example": "Me ayudó a mudarme a las seis de la mañana. Quien encuentra un amigo, encuentra un tesoro.",
     "exampleTranslation": "He helped me move at six in the morning. A true friend is worth a fortune.",
     "register": "standard",
     "formality": "ok_in_exam",
@@ -31,11 +31,11 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/amigo",
-        "headword": "amigo",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "Quien encuentra un amigo, encuentra un tesoro",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -53,22 +53,23 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "Treccani",
-        "url": "https://www.treccani.it/vocabolario/amico/",
-        "headword": "amico",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "Chi trova un amico trova un tesoro",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-30",
+        "verifiedBy": "jf"
       }
     ]
   },
   "bridge": {
-    "note": "Same treasure, two verbs, and the verb is the difference. Spanish says whoever has a friend has a treasure: the value is in keeping. Italian says whoever finds a friend finds a treasure: the luck is in the finding. Both descend from the same biblical line, the faithful friend as a treasure in the Book of Sirach, and each language held on to a different half of it. The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
+    "note": "A word-for-word twin: whoever finds a friend finds a treasure, in both languages. Both go back to the same biblical line, the faithful friend as a treasure in the Book of Sirach. The small differences are in the grammar: Spanish opens with quien and repeats encuentra, with a comma in between; Italian opens with chi and runs straight through with no comma. The Italian reviewer reports this one is heard more in books and films than in everyday talk.",
     "tags": [
+      "cognate_pair",
       "interference_risk"
     ],
     "interference": {
-      "es_to_it": "A Spanish speaker will say 'chi ha un amico ha un tesoro'. It's understood, but the fixed Italian form finds: chi trova un amico trova un tesoro.",
-      "it_to_es": "'Quien encuentra un amigo, encuentra un tesoro' is a word-for-word calque. It's understood, but the everyday Spanish form has: quien tiene un amigo, tiene un tesoro."
+      "es_to_it": "Use chi, not 'quello che' or 'chiunque': chi trova un amico trova un tesoro.",
+      "it_to_es": "Use quien, not 'que' or 'el que' at the start: quien encuentra un amigo, encuentra un tesoro."
     }
   },
   "themes": [
@@ -80,9 +81,9 @@
   "difficulty": 2,
   "review": {
     "status": "needs_review",
-    "esReviewer": null,
+    "esReviewer": "native-mx-01",
     "itReviewer": "native-it-03",
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged the ES side as 'quien encuentra un amigo'; I drafted 'quien tiene un amigo, tiene un tesoro' as the more common Spanish form, and the bridge rests on that tener/trovare split. ES REVIEWER: confirm which form is usual in your variety. Sirach 6:14 attribution is common lore; the bridge does not quote it.\n\nSIGNED IT 2026-12-30: Italian matches candidate row 11. ES NOT signed: native-mx-01 approved 'quien encuentra un amigo, encuentra un tesoro'; this draft uses 'quien tiene...'. Joe to choose: switch to the approved 'encuentra' form (then sign) or send 'tiene' for review."
+    "notes": "Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged the ES side as 'quien encuentra un amigo'; I drafted 'quien tiene un amigo, tiene un tesoro' as the more common Spanish form, and the bridge rests on that tener/trovare split. ES REVIEWER: confirm which form is usual in your variety. Sirach 6:14 attribution is common lore; the bridge does not quote it.\n\nSIGNED IT 2026-12-30: Italian matches candidate row 11. ES NOT signed: native-mx-01 approved 'quien encuentra un amigo, encuentra un tesoro'; this draft uses 'quien tiene...'. Joe to choose: switch to the approved 'encuentra' form (then sign) or send 'tiene' for review.\n\nSIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from 'tiene' to the approved 'quien encuentra un amigo, encuentra un tesoro' (candidate row 11); bridge and traps rewritten, since the old ones rested on tiene vs trova. Source is now the reviewer's attestation. IT source switched to the reviewer's attestation, as for the batch 2 proverbs."
   }
 }
