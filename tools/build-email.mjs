@@ -123,13 +123,13 @@ function body(e) {
     <p style="margin:0;font-family:${SERIF};font-size:18px;line-height:1.5;color:${C.ink};">${esc(e.bridge.note)}</p>
   </td></tr>
 
-  <tr><td style="padding:20px 0 0;">
+  ${(e.bridge.interference.es_to_it || e.bridge.interference.it_to_es) ? `<tr><td style="padding:20px 0 0;">
     <p style="margin:0 0 10px;">${label("La trampa \u00b7 La trappola", C.amber)}</p>
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-      <tr><td style="padding:0 0 10px;">${trap("ES &rarr; IT", e.bridge.interference.es_to_it, C.es)}</td></tr>
-      <tr><td>${trap("IT &rarr; ES", e.bridge.interference.it_to_es, C.it)}</td></tr>
+      ${e.bridge.interference.es_to_it ? `<tr><td style="padding:0 0 10px;">${trap("ES &rarr; IT", e.bridge.interference.es_to_it, C.es)}</td></tr>` : ""}
+      ${e.bridge.interference.it_to_es ? `<tr><td>${trap("IT &rarr; ES", e.bridge.interference.it_to_es, C.it)}</td></tr>` : ""}
     </table>
-  </td></tr>
+  </td></tr>` : ""}
 
 </table>
 </td></tr>

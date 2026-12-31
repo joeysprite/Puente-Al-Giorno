@@ -288,37 +288,48 @@ function bridgePanel(){
 const TRAPS_TOP = 330, TRAPS_BOTTOM = 972;
 const TRAPS_LABEL = 52, TRAPS_GAP = 62;
 
+/* A direction may be null — "a human checked and there is no trap this way".
+ * A null direction is left off the slide rather than printed; if both are
+ * null the traps panel is dropped and the carousel runs to three panels. */
+const ES2IT = E.bridge.interference.es_to_it, IT2ES = E.bridge.interference.it_to_es;
+const HAS_TRAPS = Boolean(ES2IT || IT2ES);
+
 function trapsFit(a, b){
   for (let z = 37; z >= 24; z -= 1) {
     const lh = Math.round(z * 1.30);
-    const la = wrap(a, "PlexSans", z, FULLW*0.94);
-    const lb = wrap(b, "PlexSans", z, FULLW*0.94);
-    const last = TRAPS_TOP + TRAPS_LABEL + la.length*lh + TRAPS_GAP
-               + TRAPS_LABEL + (lb.length-1)*lh;
+    const la = a ? wrap(a, "PlexSans", z, FULLW*0.94) : [];
+    const lb = b ? wrap(b, "PlexSans", z, FULLW*0.94) : [];
+    const blocks = (la.length ? 1 : 0) + (lb.length ? 1 : 0);
+    const last = TRAPS_TOP + blocks*TRAPS_LABEL + (la.length + lb.length - 1)*lh
+               + (blocks === 2 ? TRAPS_GAP + lh : 0);
     if (last + Math.ceil(z*0.22) <= TRAPS_BOTTOM) return {z, lh, la, lb};
   }
   const z = 24, lh = Math.round(z*1.30);
-  return {z, lh, la: wrap(a,"PlexSans",z,FULLW*0.94), lb: wrap(b,"PlexSans",z,FULLW*0.94)};
+  return {z, lh, la: a ? wrap(a,"PlexSans",z,FULLW*0.94) : [], lb: b ? wrap(b,"PlexSans",z,FULLW*0.94) : []};
 }
 
 function trapsPanel(){
   let o=`<text x="${MID}" y="${230+topOffset}" text-anchor="middle" font-family="IBM Plex Mono" font-size="26" letter-spacing="4" fill="${C.amber}">${esc(spaced("LAS TRAMPAS \u00b7 LE TRAPPOLE"))}</text>`;
   o+=`<line x1="${MID-160}" y1="${272+topOffset}" x2="${MID+160}" y2="${272+topOffset}" stroke="${C.rule}" stroke-width="2"/>`;
-  const {z, lh, la: es2it, lb: it2es} = trapsFit(E.bridge.interference.es_to_it, E.bridge.interference.it_to_es);
+  const {z, lh, la: es2it, lb: it2es} = trapsFit(ES2IT, IT2ES);
   let y = TRAPS_TOP+topOffset;
-  o+=arrowLabel("ESPA\u00d1OL","ITALIANO",y,C.es,23);
-  y+=TRAPS_LABEL;
-  o+=es2it.map((l,i)=>`<text x="${MID}" y="${y+i*lh}" text-anchor="middle" font-family="IBM Plex Sans" font-size="${z}" fill="${C.ink2}">${esc(l)}</text>`).join("");
-  y+=es2it.length*lh+TRAPS_GAP;
-  o+=arrowLabel("ITALIANO","ESPA\u00d1OL",y,C.it,23);
-  y+=TRAPS_LABEL;
-  o+=it2es.map((l,i)=>`<text x="${MID}" y="${y+i*lh}" text-anchor="middle" font-family="IBM Plex Sans" font-size="${z}" fill="${C.ink2}">${esc(l)}</text>`).join("");
+  if (es2it.length) {
+    o+=arrowLabel("ESPA\u00d1OL","ITALIANO",y,C.es,23);
+    y+=TRAPS_LABEL;
+    o+=es2it.map((l,i)=>`<text x="${MID}" y="${y+i*lh}" text-anchor="middle" font-family="IBM Plex Sans" font-size="${z}" fill="${C.ink2}">${esc(l)}</text>`).join("");
+    y+=es2it.length*lh+TRAPS_GAP;
+  }
+  if (it2es.length) {
+    o+=arrowLabel("ITALIANO","ESPA\u00d1OL",y,C.it,23);
+    y+=TRAPS_LABEL;
+    o+=it2es.map((l,i)=>`<text x="${MID}" y="${y+i*lh}" text-anchor="middle" font-family="IBM Plex Sans" font-size="${z}" fill="${C.ink2}">${esc(l)}</text>`).join("");
+  }
   return o;
 }
 
-const panels = COVER === "split"
+const panels = (COVER === "split"
   ? [pairPanel, examplesPanel, bridgePanel, trapsPanel]      // date card generated separately
-  : [coverPanel, examplesPanel, bridgePanel, trapsPanel];
+  : [coverPanel, examplesPanel, bridgePanel, trapsPanel]).filter(fn => fn !== trapsPanel || HAS_TRAPS);
 const TOTAL = COVER === "split" ? panels.length + 1 : panels.length;
 const startIndex = COVER === "split" ? 2 : 1;
 

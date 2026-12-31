@@ -755,8 +755,8 @@
       "reason": "2027 slate — approved, never posted"
     },
     "2027-02-17": {
-      "id": "0246",
-      "reason": "2027 slate — approved, never posted"
+      "id": "0310",
+      "reason": "2027 slate — swapped with 0246 (same English headline as 0216 on Jan 4)"
     },
     "2027-02-18": {
       "id": "0247",
@@ -1263,8 +1263,8 @@
       "reason": "2027 slate — approved, never posted"
     },
     "2027-06-29": {
-      "id": "0310",
-      "reason": "2027 slate — moved from 2027-04-01 for Pesce d'aprile"
+      "id": "0246",
+      "reason": "2027 slate — moved from Feb 17, too close to 0216 (Jan 4), same 'like it or not' headline"
     }
   }
 }
