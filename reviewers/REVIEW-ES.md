@@ -1324,7 +1324,7 @@ REDRAFTED 2026-12-30: the Spanish reviewer held 'Ser un pedazo de pan' (REVIEW-E
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
 - **source to verify:** RAE (DLE) → https://dle.rae.es/coraz%C3%B3n (headword: corazón) — NOT YET OPENED BY A HUMAN
 - **trap when producing Spanish:** Spanish will not hear generosity here. 'Tiene el corazón en la mano' describes someone being straight with you, not someone open-handed — for that Spanish says 'tener un corazón de oro' or 'ser muy dado'.
-- **notes:** REWORK (reviewer 2026-12-02): "I always used PARLARE CON IL CUORE IN MANO - to speak in a honest way". My meaning was generosity; the real sense is frankness, and the bridge rested on the generosity reading. The ES/IT split I drafted (ES=frankness, IT=generosity) is inverted. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 1, which already flagged 'nuance check'). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THE DIVERGENCE IS THE ENTRY AND IT IS UNVERIFIED. I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary. BOTH REVIEWERS: does your side carry the other's sense at all? If Italian 'col cuore in mano' can introduce a frank statement, or Spanish 'con el corazón en la mano' can describe a generous person, the divergence is softer than drafted and the false_friend tag is wrong. NOTE THE ASYMMETRIC CITATION FORMS: es.text is the speaking phrase (hablar con...), it.text is the having phrase (avere il cuore in mano), because that is how each language most naturally uses it. If reviewers prefer symmetric forms, use 'parlare col cuore in mano' — but confirm it is idiomatic first, since it may be a construction I built rather than one Italians say.
+- **notes:** REWORK (reviewer 2026-12-02): "I always used PARLARE CON IL CUORE IN MANO - to speak in a honest way". My meaning was generosity; the real sense is frankness, and the bridge rested on the generosity reading. The ES/IT split I drafted (ES=frankness, IT=generosity) is inverted. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 1, which already flagged 'nuance check'). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THE DIVERGENCE IS THE ENTRY AND IT IS UNVERIFIED. I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary. BOTH REVIEWERS: does your side carry the other's sense at all? If Italian 'col cuore in mano' can introduce a frank statement, or Spanish 'con el corazón en la mano' can describe a generous person, the divergence is softer than drafted and the false_friend tag is wrong. NOTE THE ASYMMETRIC CITATION FORMS: es.text is the speaking phrase (hablar con...), it.text is the having phrase (avere il cuore in mano), because that is how each language most naturally uses it. If reviewers prefer symmetric forms, use 'parlare col cuore in mano' — but confirm it is idiomatic first, since it may be a construction I built rather than one Italians say. 2026-12-31 jf: es_to_it softened; online check found Italian also allows a sincerity reading (Reverso), generosity remains the main sense.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3752,13 +3752,13 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 ### 0350 — Te amo
 
 - **lit.** "I love you"
-- **meaning:** I love you — the weighty declaration, kept for serious moments.
+- **meaning:** I love you — the serious step, said once a relationship is serious.
 - **example:** Después de diez años juntos, todavía te amo.
   — *After ten years together, I still love you.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
 - **source to verify:** RAE (DLE) → https://dle.rae.es/amar (headword: amar) — NOT YET OPENED BY A HUMAN
-- **trap when producing Spanish:** An Italian who says te amo early and often, the way ti amo is said at home, may come across as intense or theatrical. Spanish-speaking couples keep it for the moments that matter.
-- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16).
+- **trap when producing Spanish:** An Italian who says te amo early, the way ti amo is said at home, may seem to be moving fast. In Spanish it marks the step into a serious relationship.
+- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). 2026-12-31 jf: Spanish side softened after online check; te amo is the serious step, ordinary between established couples, not reserved for vows.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3766,12 +3766,12 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 
 - **lit.** "an arrow-strike"
 - **meaning:** Love at first sight: falling for someone instantly.
-- **example:** Lo nuestro fue un flechazo: nos conocimos en una boda y no nos separamos más.
-  — *Ours was love at first sight: we met at a wedding and never parted.*
+- **example:** Fue un flechazo: me sonrió en la fila del café y desde entonces no pienso en otra cosa.
+  — *It was love at first sight: they smiled at me in the coffee line and I haven't thought about anything else since.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
 - **source to verify:** RAE (DLE) → https://dle.rae.es/flechazo (headword: flechazo) — NOT YET OPENED BY A HUMAN
 - **trap when producing Spanish:** Translating the lightning into Spanish ('un golpe de rayo') isn't idiomatic. Spanish shoots an arrow: un flechazo.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

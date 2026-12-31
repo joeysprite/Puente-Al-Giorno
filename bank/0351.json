@@ -12,8 +12,8 @@
     "text": "Un flechazo",
     "literal": "an arrow-strike",
     "meaning": "Love at first sight: falling for someone instantly.",
-    "example": "Lo nuestro fue un flechazo: nos conocimos en una boda y no nos separamos más.",
-    "exampleTranslation": "Ours was love at first sight: we met at a wedding and never parted.",
+    "example": "Fue un flechazo: me sonrió en la fila del café y desde entonces no pienso en otra cosa.",
+    "exampleTranslation": "It was love at first sight: they smiled at me in the coffee line and I haven't thought about anything else since.",
     "register": "colloquial",
     "formality": "neutral",
     "regions": [
@@ -37,8 +37,8 @@
     "text": "Un colpo di fulmine",
     "literal": "a lightning strike",
     "meaning": "Love at first sight: falling for someone instantly.",
-    "example": "Il nostro è stato un colpo di fulmine: ci siamo conosciuti a un matrimonio e non ci siamo più lasciati.",
-    "exampleTranslation": "Ours was love at first sight: we met at a wedding and never parted.",
+    "example": "È stato un colpo di fulmine: mi ha sorriso in fila al bar e da allora non penso ad altro.",
+    "exampleTranslation": "It was love at first sight: they smiled at me in the coffee line and I haven't thought about anything else since.",
     "register": "standard",
     "formality": "ok_in_exam",
     "regions": [
@@ -78,6 +78,6 @@
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'."
+    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence."
   }
 }

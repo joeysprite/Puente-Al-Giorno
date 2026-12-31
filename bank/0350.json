@@ -5,7 +5,7 @@
   "es": {
     "text": "Te amo",
     "literal": "I love you",
-    "meaning": "I love you — the weighty declaration, kept for serious moments.",
+    "meaning": "I love you — the serious step, said once a relationship is serious.",
     "example": "Después de diez años juntos, todavía te amo.",
     "exampleTranslation": "After ten years together, I still love you.",
     "register": "standard",
@@ -50,14 +50,14 @@
     ]
   },
   "bridge": {
-    "note": "The same two words, built the same way from the same Latin verb, and they still don't weigh the same. In Italian, ti amo is simply how partners say I love you: ordinary between couples, though never used for friends or family. In Spanish, te amo is the heavy end of the scale. Couples have a lighter phrase for everyday warmth, and te amo is saved for vows, anniversaries and moments that need weight; said too casually, it can sound like a line from a telenovela. Identical on the page, different in the mouth.",
+    "note": "The same two words, built the same way from the same Latin verb, and they still don't weigh the same. In Italian, ti amo is simply how partners say I love you: ordinary between couples, though never used for friends or family. In Spanish, te amo is the heavy end of the scale. A lighter phrase usually comes first, sometimes for months; te amo is the serious step, and once a couple gets there it becomes the ordinary thing to say. Identical on the page, different in the mouth.",
     "tags": [
       "false_friend",
       "register_differs"
     ],
     "interference": {
-      "es_to_it": "A Spanish speaker may hold ti amo back for a big moment, waiting for the weight te amo carries at home. In Italy that restraint reads as distance: between partners, ti amo is the normal thing to say.",
-      "it_to_es": "An Italian who says te amo early and often, the way ti amo is said at home, may come across as intense or theatrical. Spanish-speaking couples keep it for the moments that matter."
+      "es_to_it": "A Spanish speaker may hold ti amo back until the relationship feels serious enough. Italian partners say it readily, so that restraint can read as distance.",
+      "it_to_es": "An Italian who says te amo early, the way ti amo is said at home, may seem to be moving fast. In Spanish it marks the step into a serious relationship."
     }
   },
   "pin": null,
@@ -79,7 +79,7 @@
     "esReviewer": null,
     "itReviewer": null,
     "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16)."
+    "notes": "Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). 2026-12-31 jf: Spanish side softened after online check; te amo is the serious step, ordinary between established couples, not reserved for vows."
   },
   "createdOn": "2026-12-16",
   "retiredReason": null

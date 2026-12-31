@@ -27,13 +27,12 @@ Do not edit above the boxes, these files are generated.
 
 ---
 
-## Dated — a slot is running filler until these are approved (6)
+## Dated — a slot is running filler until these are approved (5)
 
 - **0326** needed by **2026-12-12**
 - **0351** needed by **2027-02-02**
 - **0352** needed by **2027-02-05**
 - **0276** needed by **2027-02-08**
-- **0353** needed by **2027-02-09**
 - **0350** needed by **2027-02-12**
 
 ### 0326 — Dall'Immacolata all'Epifania
@@ -54,12 +53,12 @@ Do not edit above the boxes, these files are generated.
 
 - **lit.** "a lightning strike"
 - **meaning:** Love at first sight: falling for someone instantly.
-- **example:** Il nostro è stato un colpo di fulmine: ci siamo conosciuti a un matrimonio e non ci siamo più lasciati.
-  — *Ours was love at first sight: we met at a wedding and never parted.*
+- **example:** È stato un colpo di fulmine: mi ha sorriso in fila al bar e da allora non penso ad altro.
+  — *It was love at first sight: they smiled at me in the coffee line and I haven't thought about anything else since.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
 - **source to verify:** De Mauro → https://dizionario.internazionale.it/parola/colpo-di-fulmine (headword: colpo di fulmine) — NOT YET OPENED BY A HUMAN
 - **trap when producing Italian:** Translating the arrow into Italian goes nowhere: 'un colpo di freccia' isn't said. The image Italians reach for is lightning.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -86,22 +85,8 @@ Do not edit above the boxes, these files are generated.
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/cuore/ (headword: cuore) — NOT YET OPENED BY A HUMAN
 - ⚑ **QUESTION:** (context: I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary.) does your side carry the other's sense at all? […]
-- **trap when producing Italian:** Do not use it to introduce a hard truth. 'Te lo dico col cuore in mano' will read as warmth rather than candour, so the frankness a Spanish speaker intends may not land at all. For speaking plainly Italian says 'a cuore aperto' or 'con franchezza'. Note also the contraction: con + il = col cuore in mano.
-- **notes:** REWORK (reviewer 2026-12-02): "I always used PARLARE CON IL CUORE IN MANO - to speak in a honest way". My meaning was generosity; the real sense is frankness, and the bridge rested on the generosity reading. The ES/IT split I drafted (ES=frankness, IT=generosity) is inverted. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 1, which already flagged 'nuance check'). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THE DIVERGENCE IS THE ENTRY AND IT IS UNVERIFIED. I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary. BOTH REVIEWERS: does your side carry the other's sense at all? If Italian 'col cuore in mano' can introduce a frank statement, or Spanish 'con el corazón en la mano' can describe a generous person, the divergence is softer than drafted and the false_friend tag is wrong. NOTE THE ASYMMETRIC CITATION FORMS: es.text is the speaking phrase (hablar con...), it.text is the having phrase (avere il cuore in mano), because that is how each language most naturally uses it. If reviewers prefer symmetric forms, use 'parlare col cuore in mano' — but confirm it is idiomatic first, since it may be a construction I built rather than one Italians say.
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
-
-### 0353 — Amo
-
-- **lit.** "(clipped from amore) love"
-- **meaning:** A pet name for a partner or close friend, cut short from amore; common in texts and speech.
-- **example:** Sto uscendo adesso, amo.
-  — *I'm heading out now, love.*
-- **register:** slang · **exam:** avoid_in_exam · **regions:** it · **status:** needs_review
-- **source to verify:** Treccani → https://www.treccani.it/vocabolario/amore/ (headword: amore) — NOT YET OPENED BY A HUMAN
-- ⚑ **QUESTION:** 's attestation can serve as the source authority. Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14).  (context: Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14).) confirm 'amo' between partners and friends, and the register.
-- **trap when producing Italian:** A Spanish speaker reading 'ok amo' in an Italian text may see 'OK, master' or 'I love'. It is neither: it's a pet name, like 'ok babe'. Note too that standard Italian amo, as a noun, is a fishhook.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). The clipped vocative 'amo' is unlikely to be lemmatised; per the 2026-11-28 decision, the IT reviewer's attestation can serve as the source authority. Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14). IT REVIEWER: confirm 'amo' between partners and friends, and the register. ES REVIEWER: confirm 'amo' reads as master/owner.
+- **trap when producing Italian:** It can work, but read the room. 'Col cuore in mano' most often describes generosity, so Italians may hear warmth before candour. It can carry sincerity too ('aveva il cuore in mano quando ha confessato'), but when the point is a hard truth, 'a cuore aperto' or 'con franchezza' leaves no doubt. Note also the contraction: con + il = col cuore in mano.
+- **notes:** REWORK (reviewer 2026-12-02): "I always used PARLARE CON IL CUORE IN MANO - to speak in a honest way". My meaning was generosity; the real sense is frankness, and the bridge rested on the generosity reading. The ES/IT split I drafted (ES=frankness, IT=generosity) is inverted. Drafted by Claude 2026-08-01, batch 7 (CANDIDATES.md Freebies 1, which already flagged 'nuance check'). SOURCES NOT HUMAN-VERIFIED — headword URLs, not opened. THE DIVERGENCE IS THE ENTRY AND IT IS UNVERIFIED. I have drafted ES=frankness against IT=generosity on the strength of the original candidate note plus my own reading, with no dictionary confirmation of either boundary. BOTH REVIEWERS: does your side carry the other's sense at all? If Italian 'col cuore in mano' can introduce a frank statement, or Spanish 'con el corazón en la mano' can describe a generous person, the divergence is softer than drafted and the false_friend tag is wrong. NOTE THE ASYMMETRIC CITATION FORMS: es.text is the speaking phrase (hablar con...), it.text is the having phrase (avere il cuore in mano), because that is how each language most naturally uses it. If reviewers prefer symmetric forms, use 'parlare col cuore in mano' — but confirm it is idiomatic first, since it may be a construction I built rather than one Italians say. 2026-12-31 jf: es_to_it softened; online check found Italian also allows a sincerity reading (Reverso), generosity remains the main sense.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -113,15 +98,15 @@ Do not edit above the boxes, these files are generated.
   — *After ten years together, I still love you.*
 - **register:** standard · **exam:** ok_in_exam · **regions:** it · **status:** needs_review
 - **source to verify:** Treccani → https://www.treccani.it/vocabolario/amare/ (headword: amare) — NOT YET OPENED BY A HUMAN
-- ⚑ **QUESTION:** confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16).
-- **trap when producing Italian:** A Spanish speaker may hold ti amo back for a big moment, waiting for the weight te amo carries at home. In Italy that restraint reads as distance: between partners, ti amo is the normal thing to say.
-- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16).
+- ⚑ **QUESTION:** confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). […]
+- **trap when producing Italian:** A Spanish speaker may hold ti amo back until the relationship feels serious enough. Italian partners say it readily, so that restraint can read as distance.
+- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). 2026-12-31 jf: Spanish side softened after online check; te amo is the serious step, ordinary between established couples, not reserved for vows.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
 ---
 
-## With a question for you (8)
+## With a question for you (9)
 
 Each of these has a QUESTION line. They are the entries where your answer changes the outcome.
 
@@ -209,6 +194,20 @@ ITALIAN REVIEWER 2026-12-02: headword ticked natural, but the EXAMPLE was marked
 - ⚑ **QUESTION:** 's objection was that 'Dall'Immacolata all'Epifania' is a correct sentence rather than a fixed expression, NOT that it is archaic.  confirm the Milan-only claim holds — I looked for a comparable event elsewhere in Italy and found none, but this wants a native check, not just a search result.
 - **trap when producing Italian:** A Spanish speaker expecting every Italian city to have its own cabalgata-equivalent on January 6th will find nothing outside Milan — and even the Milanese corteo doesn't hand out gifts; it's a historical pageant, not the vehicle for presents.
 - **notes:** HELD 2026-12-02 (Joe): do not retire yet — revisit once the Spanish reviewer has answered. The Spanish half 'El maratón Guadalupe-Reyes' is a real Mexican colloquialism and may carry an entry on its own, or pair with a different Italian expression. The Italian reviewer's objection was that 'Dall'Immacolata all'Epifania' is a correct sentence rather than a fixed expression, NOT that it is archaic. RETIRED 2026-12-02: Reviewer 2026-12-02: "Honestly never heard of it and never seen". The Milan-only claim fails even against a native. Drafted by Claude 2026-08-15 at Joe's suggestion, as a companion to 0312 (Los Reyes Magos / La Befana) rather than a duplicate of it — 0312 covers who the day belongs to; this one covers the specific parade event, which is its own fixed collocation in Spanish ('vamos a ver la cabalgata') with no equivalent phrase on the Italian side. SOURCES NOT HUMAN-VERIFIED: RAE 'cabalgata' and Treccani 'corteo' are the general dictionary words, read via search, not opened by a person — note that RAE's own student dictionary entry for cabalgata names 'la víspera de Reyes Magos' directly in its definition, which is unusually on-the-nose confirmation for a general headword. THE HISTORICAL CLAIMS (Alcoy 1866/1885, Mexico 1975/Irapuato, Milan 1336, the Cologne relic theft and 1903 partial return) come from municipal, heritage-registry, and press sources, not from RAE or Treccani themselves — flagging clearly so no one mistakes secondary sourcing for dictionary sourcing. ES REVIEWER: confirm regions — cabalgatas are also established in Venezuela (1959) and elsewhere; I kept it to mx/es deliberately narrow rather than guess at the full list. IT REVIEWER: confirm the Milan-only claim holds — I looked for a comparable event elsewhere in Italy and found none, but this wants a native check, not just a search result. PLACEMENT: pinWindow 01-05..01-06 rather than a hard pin on either date, since the two halves of the pairing actually fall on different days (cabalgata = evening of the 5th, corteo = the 6th itself). Because 0312 already holds a hard pin on 01-06, expect the scheduler to resolve this one to the 5th in practice — deliberate, not a bug.
+
+> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
+
+### 0353 — Amo
+
+- **lit.** "(clipped from amore) love"
+- **meaning:** A pet name for a partner or close friend, cut short from amore; common in texts and speech.
+- **example:** Sto uscendo adesso, amo.
+  — *I'm heading out now, love.*
+- **register:** slang · **exam:** avoid_in_exam · **regions:** it · **status:** needs_review
+- **source to verify:** Treccani → https://www.treccani.it/vocabolario/amore/ (headword: amore) — NOT YET OPENED BY A HUMAN
+- ⚑ **QUESTION:** 's attestation can serve as the source authority. Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14).  (context: Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14).) confirm 'amo' between partners and friends, and the register.
+- **trap when producing Italian:** A Spanish speaker reading 'ok amo' in an Italian text may see 'OK, master' or 'I love'. It is neither: it's a pet name, like 'ok babe'. Note too that standard Italian amo, as a noun, is a fishhook.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). The clipped vocative 'amo' is unlikely to be lemmatised; per the 2026-11-28 decision, the IT reviewer's attestation can serve as the source authority. Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14). IT REVIEWER: confirm 'amo' between partners and friends, and the register. ES REVIEWER: confirm 'amo' reads as master/owner. | 2026-12-31: dropped from the Valentine's run by Joe ('I don't understand that entry'); left unscheduled at needs_review. Candidate for a rewrite or retirement.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 

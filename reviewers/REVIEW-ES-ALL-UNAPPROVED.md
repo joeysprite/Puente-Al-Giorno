@@ -27,23 +27,22 @@ Do not edit above the boxes, these files are generated.
 
 ---
 
-## Dated — a slot is running filler until these are approved (4)
+## Dated — a slot is running filler until these are approved (3)
 
 - **0351** needed by **2027-02-02**
 - **0352** needed by **2027-02-05**
-- **0353** needed by **2027-02-09**
 - **0350** needed by **2027-02-12**
 
 ### 0351 — Un flechazo
 
 - **lit.** "an arrow-strike"
 - **meaning:** Love at first sight: falling for someone instantly.
-- **example:** Lo nuestro fue un flechazo: nos conocimos en una boda y no nos separamos más.
-  — *Ours was love at first sight: we met at a wedding and never parted.*
+- **example:** Fue un flechazo: me sonrió en la fila del café y desde entonces no pienso en otra cosa.
+  — *It was love at first sight: they smiled at me in the coffee line and I haven't thought about anything else since.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
 - **source to verify:** RAE (DLE) → https://dle.rae.es/flechazo (headword: flechazo) — NOT YET OPENED BY A HUMAN
 - **trap when producing Spanish:** Translating the lightning into Spanish ('un golpe de rayo') isn't idiomatic. Spanish shoots an arrow: un flechazo.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Italian source is De Mauro's own entry for the locution; Treccani covers it under 'coup de foudre'. 2026-12-31 jf: new example pair; the old Spanish example opened with the RAE's own example sentence.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -60,6 +59,26 @@ Do not edit above the boxes, these files are generated.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
+### 0350 — Te amo
+
+- **lit.** "I love you"
+- **meaning:** I love you — the serious step, said once a relationship is serious.
+- **example:** Después de diez años juntos, todavía te amo.
+  — *After ten years together, I still love you.*
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **source to verify:** RAE (DLE) → https://dle.rae.es/amar (headword: amar) — NOT YET OPENED BY A HUMAN
+- ⚑ **QUESTION:** (context: The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead.) confirm how heavy te amo feels in your variety, and the telenovela framing.
+- **trap when producing Spanish:** An Italian who says te amo early, the way ti amo is said at home, may seem to be moving fast. In Spanish it marks the step into a serious relationship.
+- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16). 2026-12-31 jf: Spanish side softened after online check; te amo is the serious step, ordinary between established couples, not reserved for vows.
+
+> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
+
+---
+
+## With a question for you (2)
+
+Each of these has a QUESTION line. They are the entries where your answer changes the outcome.
+
 ### 0353 — Amor
 
 - **lit.** "love"
@@ -68,31 +87,11 @@ Do not edit above the boxes, these files are generated.
   — *I'm heading out now, love.*
 - **register:** colloquial · **exam:** neutral · **regions:** mx, es, ar, co · **status:** needs_review
 - **source to verify:** RAE (DLE) → https://dle.rae.es/amor (headword: amor) — NOT YET OPENED BY A HUMAN
-- ⚑ **QUESTION:** confirm 'amo' reads as master/owner.
+- ⚑ **QUESTION:** confirm 'amo' reads as master/owner. | 2026-12-31: dropped from the Valentine's run by Joe ('I don't understand that entry'); left unscheduled at needs_review. Candidate for a rewrite or retirement.
 - **trap when producing Spanish:** An Italian who calls a Spanish-speaking partner 'amo' is, to Spanish ears, calling them 'master'. Use amor, or mi amor.
-- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). The clipped vocative 'amo' is unlikely to be lemmatised; per the 2026-11-28 decision, the IT reviewer's attestation can serve as the source authority. Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14). IT REVIEWER: confirm 'amo' between partners and friends, and the register. ES REVIEWER: confirm 'amo' reads as master/owner.
+- **notes:** Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). The clipped vocative 'amo' is unlikely to be lemmatised; per the 2026-11-28 decision, the IT reviewer's attestation can serve as the source authority. Candidate came from the @learnandloveitalian slang calendar (logged 2026-10-14). IT REVIEWER: confirm 'amo' between partners and friends, and the register. ES REVIEWER: confirm 'amo' reads as master/owner. | 2026-12-31: dropped from the Valentine's run by Joe ('I don't understand that entry'); left unscheduled at needs_review. Candidate for a rewrite or retirement.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
-
-### 0350 — Te amo
-
-- **lit.** "I love you"
-- **meaning:** I love you — the weighty declaration, kept for serious moments.
-- **example:** Después de diez años juntos, todavía te amo.
-  — *After ten years together, I still love you.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/amar (headword: amar) — NOT YET OPENED BY A HUMAN
-- ⚑ **QUESTION:** (context: The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead.) confirm how heavy te amo feels in your variety, and the telenovela framing.
-- **trap when producing Spanish:** An Italian who says te amo early and often, the way ti amo is said at home, may come across as intense or theatrical. Spanish-speaking couples keep it for the moments that matter.
-- **notes:** Drafted by Claude 2026-12-16 at Joe's request, as the companion Valentine's pair to the existing te quiero / ti voglio bene entry. SOURCES NOT HUMAN-VERIFIED. The bridge deliberately does not name the other pair's expressions (no-cross-reference rule); it says 'couples have a lighter phrase' instead. ES REVIEWER: confirm how heavy te amo feels in your variety, and the telenovela framing. IT REVIEWER: confirm ti amo is the ordinary partner phrase and is not used for friends or family. Soft-pinned 10-14 Feb so it lands in Valentine's week without displacing the te quiero entry on 12-14. | 2026-12-16: pinWindow set to 02-12 (Joe). Cross-reference with the te quiero entry allowed as a deliberate exception (Joe, 2026-12-16).
-
-> reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
-
----
-
-## With a question for you (1)
-
-Each of these has a QUESTION line. They are the entries where your answer changes the outcome.
 
 ### 0356 — Carnal
 
