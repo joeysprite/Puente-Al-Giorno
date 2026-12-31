@@ -28,11 +28,11 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "RAE (DLE)",
-        "url": "https://dle.rae.es/naranja",
-        "headword": "naranja",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "Mi media naranja",
+        "attestedBy": "native-mx-01",
+        "verifiedOn": "2026-12-31",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -50,11 +50,11 @@
     "regionNote": null,
     "sources": [
       {
-        "authority": "De Mauro",
-        "url": "https://dizionario.internazionale.it/parola/anima-gemella",
-        "headword": "anima gemella",
-        "verifiedOn": null,
-        "verifiedBy": null
+        "authority": "Native reviewer",
+        "headword": "La mia anima gemella",
+        "attestedBy": "native-it-03",
+        "verifiedOn": "2026-12-31",
+        "verifiedBy": "jf"
       }
     ]
   },
@@ -77,10 +77,10 @@
   "cefr": "B1",
   "difficulty": 2,
   "review": {
-    "status": "needs_review",
-    "esReviewer": null,
-    "itReviewer": null,
-    "reviewedOn": null,
-    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Joe calls this pairing well known and wants it treated as an easy approval. RAE DLE lists media naranja with both senses (perfect match; jokingly, spouse). Plato attribution is common lore, so the bridge says 'usually traced'. IT REVIEWER: confirm 'la mia dolce metà' for the joking spouse sense."
+    "status": "approved",
+    "esReviewer": "native-mx-01",
+    "itReviewer": "native-it-03",
+    "reviewedOn": "2026-12-31",
+    "notes": "Drafted by Claude 2026-12-16 for the Feb 1-14 Valentine's run, at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary entries found via search, not opened by a person). Joe calls this pairing well known and wants it treated as an easy approval. RAE DLE lists media naranja with both senses (perfect match; jokingly, spouse). Plato attribution is common lore, so the bridge says 'usually traced'. IT REVIEWER: confirm 'la mia dolce metà' for the joking spouse sense. | APPROVED 2026-12-31: Joe reports both sides approved (media naranja, anima gemella). Sources recorded as the reviewers' attestation, as for 0355/0357; dictionary references kept for the record: {\"es\": [{\"authority\": \"RAE (DLE)\", \"url\": \"https://dle.rae.es/naranja\", \"headword\": \"naranja\", \"verifiedOn\": null, \"verifiedBy\": null}], \"it\": [{\"authority\": \"De Mauro\", \"url\": \"https://dizionario.internazionale.it/parola/anima-gemella\", \"headword\": \"anima gemella\", \"verifiedOn\": null, \"verifiedBy\": null}]}"
   }
 }

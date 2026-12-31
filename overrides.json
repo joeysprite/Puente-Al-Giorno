@@ -727,8 +727,8 @@
       "reason": "Valentine's run — fallback, swap to 0276 once approved"
     },
     "2027-02-09": {
-      "id": "0239",
-      "reason": "Valentine's run — fallback, swap to 0353 once approved"
+      "id": "0058",
+      "reason": "Valentine's run — fallback, swap to 0353 once approved (Joe chose 0058 for Feb 9)"
     },
     "2027-02-10": {
       "id": "0325",
@@ -739,12 +739,12 @@
       "reason": "Valentine's run — fallback, swap to 0350 once approved"
     },
     "2027-02-13": {
-      "id": "0058",
-      "reason": "Valentine's run — on-theme fallback, swap to 0354 once approved"
+      "id": "0354",
+      "reason": "Valentine's run — soulmate (Joe, 2026-12-16); 0354 approved 2026-12-31"
     },
     "2027-02-14": {
-      "id": "0058",
-      "reason": "Valentine's run — on-theme fallback, swap to 0354 once approved"
+      "id": "0354",
+      "reason": "Valentine's run — soulmate (Joe, 2026-12-16); 0354 approved 2026-12-31"
     },
     "2027-02-15": {
       "id": "0243",
@@ -1269,6 +1269,10 @@
     "2027-06-30": {
       "id": "0242",
       "reason": "2027 slate — moved from the Valentine's weekend"
+    },
+    "2027-07-01": {
+      "id": "0239",
+      "reason": "2027 slate — moved from Feb 9"
     }
   }
 }
