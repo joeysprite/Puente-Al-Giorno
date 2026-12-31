@@ -923,8 +923,8 @@
       "reason": "2027 slate — approved, never posted"
     },
     "2027-04-01": {
-      "id": "0310",
-      "reason": "2027 slate — approved, never posted"
+      "id": "0328",
+      "reason": "Pesce d'aprile — repeat of the 2026-12-28 post (Joe, 2026-12-31)"
     },
     "2027-04-02": {
       "id": "0311",
@@ -1261,6 +1261,10 @@
     "2027-06-28": {
       "id": "0395",
       "reason": "2027 slate — approved, never posted"
+    },
+    "2027-06-29": {
+      "id": "0310",
+      "reason": "2027 slate — moved from 2027-04-01 for Pesce d'aprile"
     }
   }
 }
