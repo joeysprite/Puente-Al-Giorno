@@ -1819,12 +1819,12 @@ APPROVED 2026-12-30: Joe confirmed the example sentences and bridge ('approve al
 - **meaning:** You are judged by the company you keep.
 - **example:** No me gustan sus amigos. Dime con quién andas y te diré quién eres.
   — *I don't like his friends. You're known by the company you keep.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
-- **source to verify:** RAE (DLE) → https://dle.rae.es/andar (headword: andar) — NOT YET OPENED BY A HUMAN
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
+- **source to verify:** Native reviewer → — (headword: Dime con quién andas y te diré quién eres) ✓ verified
 - **trap when producing Spanish:** Italian goes (vai) and Spanish walks (andas). 'Dime con quién vas' is understood but isn't the fixed form.
 - **notes:** Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. BOTH REVIEWERS: confirm that andar con / andare con can mean dating in your variety, since the bridge rests on it.
 
-SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by native-mx-01 (2026-12-15), IT by native-it-03 (2026-12-02, real but 'just in movies or books', noted in the bridge per Joe's rule).
+SIGNED 2026-12-30: both expressions match candidate row 9 exactly; ES passed by native-mx-01 (2026-12-15), IT by native-it-03 (2026-12-02, real but 'just in movies or books', noted in the bridge per Joe's rule). Sources switched to the reviewers' attestations 2026-12-30 (proverb; Joe's rule 9). APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -2397,7 +2397,7 @@ CLEANED 2026-12-30 (Joe: nothing vulgar in rotation): published bridge/trap text
 - **trap when producing Spanish:** Spanish has the kitchen as well: salir de la sartén y caer en las brasas means the same thing. De Herodes a Pilato also covers it, and adds the sense of being passed from one office to another.
 - **notes:** ES side discovered in the Spanish idioms book Joe is reading, 2026-07-21 (discovery only; all glosses and examples authored fresh). IT counterpart from Claude's recall — UNVERIFIED. Scripture-vs-stove; note this is a THIRD 'bad to worse' entry (0099 estacada is unrelated; salir de Guatemala queued). Kept for the biblical/culinary contrast. | 2026-07-26: bridge reviewed and approved by Joe. Traps accepted as written. Entry remains draft — sources still unverified, which is a separate gate. | 2026-07-26: interference direction sharpened by Joe (bridge review). | 2026-07-26: APPROVED — sources confirmed by jf against source-checklist.md. Bridge was already reviewed and approved; this closes the second gate.
 
-CORRECTED 2026-12-16 (Joe): both traps were wrong. Italian has mandare da Erode a Pilato (Treccani: sent from office to office, nobody resolving the case), and Spanish has salir de la sartén y caer en las brasas, same bad-to-worse meaning. Bridge rewritten: the old 'scripture versus stove' framing rested on the same false claim. Bridge and traps are editorial, so no reviewer signature is affected.
+CORRECTED 2026-12-16 (Joe): both traps were wrong. Italian has mandare da Erode a Pilato (Treccani: sent from office to office, nobody resolving the case), and Spanish has salir de la sartén y caer en las brasas, same bad-to-worse meaning. Bridge rewritten: the old 'scripture versus stove' framing rested on the same false claim. Bridge and traps are editorial, so no reviewer signature is affected. 2026-12-30: Joe confirmed the source book spells it 'Pilato'; matches the headword.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
@@ -3598,14 +3598,14 @@ APPROVED 2026-12-30: all citations checked by jf; examples and bridges reviewed 
 - **meaning:** A true friend is worth a fortune.
 - **example:** Me ayudó a mudarme a las seis de la mañana. Quien encuentra un amigo, encuentra un tesoro.
   — *He helped me move at six in the morning. A true friend is worth a fortune.*
-- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** needs_review
+- **register:** standard · **exam:** ok_in_exam · **regions:** mx, es, ar, co · **status:** approved
 - **source to verify:** Native reviewer → — (headword: Quien encuentra un amigo, encuentra un tesoro) ✓ verified
 - **trap when producing Spanish:** Use quien, not 'que' or 'el que' at the start: quien encuentra un amigo, encuentra un tesoro.
 - **notes:** Drafted by Claude 2026-12-17 for the International Day of Friendship week (Jul 26 - Aug 1, 2027), at Joe's request. SOURCES NOT HUMAN-VERIFIED (dictionary headwords found via search, not opened by a person). From CANDIDATES.md. The candidate list logged the ES side as 'quien encuentra un amigo'; I drafted 'quien tiene un amigo, tiene un tesoro' as the more common Spanish form, and the bridge rests on that tener/trovare split. ES REVIEWER: confirm which form is usual in your variety. Sirach 6:14 attribution is common lore; the bridge does not quote it.
 
 SIGNED IT 2026-12-30: Italian matches candidate row 11. ES NOT signed: native-mx-01 approved 'quien encuentra un amigo, encuentra un tesoro'; this draft uses 'quien tiene...'. Joe to choose: switch to the approved 'encuentra' form (then sign) or send 'tiene' for review.
 
-SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from 'tiene' to the approved 'quien encuentra un amigo, encuentra un tesoro' (candidate row 11); bridge and traps rewritten, since the old ones rested on tiene vs trova. Source is now the reviewer's attestation. IT source switched to the reviewer's attestation, as for the batch 2 proverbs.
+SIGNED ES 2026-12-30: Joe ruled 'defer to the reviewer'. Spanish switched from 'tiene' to the approved 'quien encuentra un amigo, encuentra un tesoro' (candidate row 11); bridge and traps rewritten, since the old ones rested on tiene vs trova. Source is now the reviewer's attestation. IT source switched to the reviewer's attestation, as for the batch 2 proverbs. APPROVED 2026-12-30 by Joe.
 
 > reviewer: [ ] expression is natural  [ ] meaning accurate  [ ] example natural  [ ] register/regions right  [ ] source opened & confirms
 
